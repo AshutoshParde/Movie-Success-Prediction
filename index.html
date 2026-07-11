@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Movie Success Prediction</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="cinema-bg" aria-hidden="true">
+    <div class="orb orb1"></div><div class="orb orb2"></div><div class="orb orb3"></div><div class="orb orb4"></div>
+    <div class="stars" id="stars"></div>
+    <div class="city-left"></div><div class="city-right"></div>
+    <div class="beam beam1"></div><div class="beam beam2"></div><div class="beam beam3"></div>
+    <div class="reel reel-left"><div class="reel-inner"><div class="reel-hub"></div>
+      <div class="reel-spoke s1"></div><div class="reel-spoke s2"></div><div class="reel-spoke s3"></div>
+      <div class="reel-spoke s4"></div><div class="reel-spoke s5"></div><div class="reel-spoke s6"></div>
+      <div class="reel-hole rh1"></div><div class="reel-hole rh2"></div><div class="reel-hole rh3"></div><div class="reel-hole rh4"></div>
+    </div></div>
+    <div class="reel reel-right"><div class="reel-inner"><div class="reel-hub"></div>
+      <div class="reel-spoke s1"></div><div class="reel-spoke s2"></div><div class="reel-spoke s3"></div>
+      <div class="reel-spoke s4"></div><div class="reel-spoke s5"></div><div class="reel-spoke s6"></div>
+      <div class="reel-hole rh1"></div><div class="reel-hole rh2"></div><div class="reel-hole rh3"></div><div class="reel-hole rh4"></div>
+    </div></div>
+    <div class="marquee-lights"><span class="ml"></span><span class="ml"></span><span class="ml"></span><span class="ml"></span><span class="ml"></span><span class="ml"></span><span class="ml"></span><span class="ml"></span><span class="ml"></span><span class="ml"></span><span class="ml"></span><span class="ml"></span></div>
+  </div>
+  <div class="hero-ov"></div>
+  <div class="particles" aria-hidden="true">
+    <span class="pt" style="--x:8%;--y:30%;--s:5px;--d:0s"></span>
+    <span class="pt" style="--x:22%;--y:65%;--s:3px;--d:1.2s"></span>
+    <span class="pt" style="--x:45%;--y:18%;--s:7px;--d:2.1s"></span>
+    <span class="pt" style="--x:78%;--y:38%;--s:6px;--d:1.8s"></span>
+    <span class="pt" style="--x:90%;--y:20%;--s:4px;--d:3s"></span>
+  </div>
+  <div class="hero-content">
+    <div class="hero-badge"><span class="live-dot"></span>AI Model Active &nbsp;·&nbsp; 1300+ Films &nbsp;·&nbsp; Hollywood &amp; Bollywood</div>
+    <h1 class="hero-title">
+      <span class="ht-top">MOVIE</span>
+      <span class="ht-main">SUCCESS</span>
+      <span class="ht-sub">PREDICTION</span>
+    </h1>
+    <p class="hero-desc">Enter your film's cast &amp; details. Our Random Forest ML model predicts <strong>Hit</strong>, <strong>Average</strong>, or <strong>Flop</strong> — with full box office forecast in <strong>₹ Crore</strong>.</p>
+    <div class="hero-stats">
+      <div class="hst"><span class="hst-n">1300+</span><span class="hst-l">Films Trained</span></div>
+      <div class="hst-sep"></div>
+      <div class="hst"><span class="hst-n">92%</span><span class="hst-l">Test Accuracy</span></div>
+      <div class="hst-sep"></div>
+      <div class="hst"><span class="hst-n">13</span><span class="hst-l">ML Features</span></div>
+    </div>
+    <button class="hero-btn" onclick="document.getElementById('appSection').scrollIntoView({behavior:'smooth'})">
+      <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 3v12M4 11l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Start Prediction
+    </button>
+  </div>
+</section>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nb-in">
+    <div class="nb-logo">
+      <svg width="30" height="30" viewBox="0 0 30 30" fill="none"><rect width="30" height="30" rx="8" fill="#E8192C"/><rect x="4" y="11" width="22" height="13" rx="2.5" fill="none" stroke="white" stroke-width="1.6"/><path d="M4 16h22" stroke="white" stroke-width="1.6"/><path d="M9 11L11.5 6M15 11l2.5-5M20 11l2.5-5" stroke="white" stroke-width="1.6" stroke-linecap="round"/></svg>
+      Movie Success Prediction
+    </div>
+    <div class="nb-right">
+      <button class="nb-hist-btn" onclick="toggleHistory()">
+        <svg width="15" height="15" viewBox="0 0 15 15" fill="none"><circle cx="7.5" cy="7.5" r="6" stroke="currentColor" stroke-width="1.3"/><path d="M7.5 4.5v3l2 2" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+        History <span class="hist-count" id="histCount">0</span>
+      </button>
+      <div class="nb-status" id="apiStatus">
+        <svg width="8" height="8" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg>
+        <span id="apiTxt">Connecting…</span>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- APP SECTION -->
+<div id="appSection" class="app-section">
+  <div class="app-canvas" aria-hidden="true">
+    <canvas id="bgCanvas"></canvas>
+    <div class="app-strip as1"></div><div class="app-strip as2"></div><div class="app-strip as3"></div>
+    <div class="app-orb ao1"></div><div class="app-orb ao2"></div><div class="app-orb ao3"></div>
+    <div class="app-stars" id="appStars"></div>
+  </div>
+  <div class="app-wrap">
+  <div class="grid">
+
+    <!-- FORM -->
+    <div class="form-col">
+
+      <div class="card">
+        <div class="card-hd" style="--ca:#60A5FA"><div class="chl"><div class="stepn">01</div><div><p class="ct">Project Details</p><p class="cs">Title, genre &amp; runtime</p></div></div>
+          <div class="cico" style="background:rgba(96,165,250,.15);color:#60A5FA"><svg width="17" height="17" viewBox="0 0 17 17" fill="none"><rect x="1.5" y="2.5" width="14" height="12" rx="2" stroke="currentColor" stroke-width="1.4"/><path d="M5.5 2.5v12M1.5 6.5h4M1.5 10.5h4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><circle cx="11" cy="8.5" r="2.5" stroke="currentColor" stroke-width="1.3"/></svg></div>
+        </div>
+        <div class="card-bd">
+          <div class="fld"><label>Movie Title</label><input type="text" id="movieName" placeholder="e.g. Kal Ho Na Ho 2"/></div>
+          <div class="frow">
+            <div class="fld"><label>Genre</label><div class="selw"><select id="genre">
+              <option value="Action">Action</option><option value="Adventure">Adventure</option><option value="Animation">Animation</option><option value="Comedy">Comedy</option><option value="Crime">Crime</option><option value="Drama" selected>Drama</option><option value="Fantasy">Fantasy</option><option value="Horror">Horror</option><option value="Musical">Musical</option><option value="Mystery">Mystery</option><option value="Romance">Romance</option><option value="Sci-Fi">Sci-Fi</option><option value="Thriller">Thriller</option><option value="War">War</option><option value="Western">Western</option>
+            </select><svg class="sarr" width="11" height="7" viewBox="0 0 11 7"><path d="M1 1l4.5 4.5L10 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div></div>
+            <div class="fld"><label>Runtime <em>min</em></label><input type="number" id="runtime" value="130" min="60" max="300"/></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-hd" style="--ca:#A78BFA"><div class="chl"><div class="stepn">02</div><div><p class="ct">Director</p><p class="cs">Name used directly in ML model</p></div></div>
+          <div class="cico" style="background:rgba(167,139,250,.15);color:#A78BFA"><svg width="17" height="17" viewBox="0 0 17 17" fill="none"><circle cx="8.5" cy="5.5" r="3" stroke="currentColor" stroke-width="1.4"/><path d="M2 16c0-3.31 2.91-6 6.5-6s6.5 2.69 6.5 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></div>
+        </div>
+        <div class="card-bd">
+          <div class="fld"><label>Director Name</label>
+            <div class="acw"><svg class="ac-ico" width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="6" cy="6" r="4.5" stroke="currentColor" stroke-width="1.3"/><path d="M10 10l2.5 2.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+              <input type="text" id="directorName" placeholder="e.g. S S Rajamouli, Rajkumar Hirani" autocomplete="off"/>
+              <span class="actag" id="dirTag" hidden></span><ul class="acdrop" id="dirDrop"></ul>
+            </div>
+            <div class="known-line" id="dirKnown" hidden><svg width="11" height="11" viewBox="0 0 11 11" fill="none"><circle cx="5.5" cy="5.5" r="4.5" stroke="#10B981" stroke-width="1.2"/><path d="M3.5 5.5l1.5 1.5 2.5-3" stroke="#10B981" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="dirKnownTxt"></span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-hd" style="--ca:#FB923C"><div class="chl"><div class="stepn">03</div><div><p class="ct">Lead Actor / Actress</p><p class="cs">Name &amp; star power — both affect prediction</p></div></div>
+          <div class="cico" style="background:rgba(251,146,60,.15);color:#FB923C"><svg width="17" height="17" viewBox="0 0 17 17" fill="none"><path d="M8.5 1.5l2 4 4.4.64-3.18 3.1.75 4.38-3.97-2.09-3.97 2.09.75-4.38L2.1 6.14l4.4-.64L8.5 1.5z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg></div>
+        </div>
+        <div class="card-bd">
+          <div class="fld"><label>Actor / Actress Name</label>
+            <div class="acw"><svg class="ac-ico" width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="6" cy="6" r="4.5" stroke="currentColor" stroke-width="1.3"/><path d="M10 10l2.5 2.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+              <input type="text" id="actorName" placeholder="e.g. Shah Rukh Khan, Tom Cruise" autocomplete="off"/>
+              <span class="actag" id="actorTag" hidden></span><ul class="acdrop" id="actorDrop"></ul>
+            </div>
+            <div class="known-line" id="actorKnown" hidden><svg width="11" height="11" viewBox="0 0 11 11" fill="none"><circle cx="5.5" cy="5.5" r="4.5" stroke="#10B981" stroke-width="1.2"/><path d="M3.5 5.5l1.5 1.5 2.5-3" stroke="#10B981" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="actorKnownTxt"></span></div>
+          </div>
+          <div class="fld" style="margin-top:6px"><label>Star Power <em>select level</em></label>
+            <div class="sprow">
+              <button type="button" class="sp" data-v="1"><svg width="13" height="13" viewBox="0 0 13 13" fill="none"><path d="M6.5 1.5l1.3 2.6 2.87.42-2.08 2.03.49 2.86-2.58-1.35L3.92 9.41l.49-2.86L2.33 4.52l2.87-.42L6.5 1.5z" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/></svg><span>Unknown</span></button>
+              <button type="button" class="sp" data-v="2"><svg width="13" height="13" viewBox="0 0 13 13" fill="none"><path d="M6.5 1.5l1.3 2.6 2.87.42-2.08 2.03.49 2.86-2.58-1.35L3.92 9.41l.49-2.86L2.33 4.52l2.87-.42L6.5 1.5z" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round" fill="currentColor" opacity=".35"/></svg><span>Rising</span></button>
+              <button type="button" class="sp active" data-v="3"><svg width="13" height="13" viewBox="0 0 13 13" fill="none"><path d="M6.5 1.5l1.3 2.6 2.87.42-2.08 2.03.49 2.86-2.58-1.35L3.92 9.41l.49-2.86L2.33 4.52l2.87-.42L6.5 1.5z" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round" fill="currentColor" opacity=".65"/></svg><span>Known</span></button>
+              <button type="button" class="sp" data-v="4"><svg width="13" height="13" viewBox="0 0 13 13" fill="none"><path d="M6.5 1.5l1.3 2.6 2.87.42-2.08 2.03.49 2.86-2.58-1.35L3.92 9.41l.49-2.86L2.33 4.52l2.87-.42L6.5 1.5z" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round" fill="currentColor" opacity=".85"/></svg><span>Popular</span></button>
+              <button type="button" class="sp" data-v="5"><svg width="13" height="13" viewBox="0 0 13 13" fill="none"><path d="M6.5 1.5l1.3 2.6 2.87.42-2.08 2.03.49 2.86-2.58-1.35L3.92 9.41l.49-2.86L2.33 4.52l2.87-.42L6.5 1.5z" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round" fill="currentColor"/></svg><span>A-List</span></button>
+            </div>
+            <input type="hidden" id="actorPop" value="3"/>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-hd" style="--ca:#4ADE80"><div class="chl"><div class="stepn">04</div><div><p class="ct">Budget &amp; Finance</p><p class="cs">Production investment in Indian Rupees</p></div></div>
+          <div class="cico" style="background:rgba(74,222,128,.15);color:#4ADE80"><svg width="17" height="17" viewBox="0 0 17 17" fill="none"><path d="M3.5 4h10M3.5 7.5h10M7.5 7.5v7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M3.5 4c0 0 .5 3.5 4 3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></div>
+        </div>
+        <div class="card-bd">
+          <div class="fld"><label>Production Budget</label>
+            <div class="mfield"><span class="msym">₹</span><input type="number" id="budget" value="500000000" min="1000000" step="10000000" class="minp"/></div>
+            <div class="mhint" id="budgetHint">₹50.00 Crore</div>
+          </div>
+          <div class="presets">
+            <button type="button" class="pr" onclick="setBudget(10000000)"><b>₹1 Cr</b><small>Short</small></button>
+            <button type="button" class="pr" onclick="setBudget(100000000)"><b>₹10 Cr</b><small>Mid</small></button>
+            <button type="button" class="pr" onclick="setBudget(500000000)"><b>₹50 Cr</b><small>Studio</small></button>
+            <button type="button" class="pr" onclick="setBudget(2500000000)"><b>₹250 Cr</b><small>Big</small></button>
+            <button type="button" class="pr" onclick="setBudget(7000000000)"><b>₹700 Cr</b><small>Mega</small></button>
+          </div>
+          <div class="fld" style="margin-top:18px"><label>Expected Audience Votes <em>IMDb scale</em></label>
+            <input type="number" id="votes" value="250000" min="1000" step="10000"/>
+            <div class="mhint" id="votesHint">2,50,000 votes</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-hd" style="--ca:#FBBF24"><div class="chl"><div class="stepn">05</div><div><p class="ct">Critical Signals</p><p class="cs">Projected IMDb &amp; Metacritic scores</p></div></div>
+          <div class="cico" style="background:rgba(251,191,36,.15);color:#FBBF24"><svg width="17" height="17" viewBox="0 0 17 17" fill="none"><path d="M8.5 1.5l1.9 3.84 4.24.62-3.07 2.99.72 4.22L8.5 11.1l-3.79 1.99.72-4.22L2.36 5.96l4.24-.62L8.5 1.5z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg></div>
+        </div>
+        <div class="card-bd">
+          <div class="frow">
+            <div class="fld"><label>IMDb Rating <em>/ 10</em></label>
+              <div class="rwrap"><input type="number" id="imdbRating" value="7.5" min="1" max="10" step="0.1"/><span class="rbadge rb-imdb">IMDb</span></div>
+              <div class="rtrack"><div class="rfill rf-i" id="iBar" style="width:75%"></div></div>
+            </div>
+            <div class="fld"><label>Metacritic <em>/ 100</em></label>
+              <div class="rwrap"><input type="number" id="metaScore" value="65" min="0" max="100"/><span class="rbadge rb-meta">META</span></div>
+              <div class="rtrack"><div class="rfill rf-m" id="mBar" style="width:65%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-hd" style="--ca:#38BDF8"><div class="chl"><div class="stepn">06</div><div><p class="ct">Release Window</p><p class="cs">Select the release month</p></div></div>
+          <div class="cico" style="background:rgba(56,189,248,.15);color:#38BDF8"><svg width="17" height="17" viewBox="0 0 17 17" fill="none"><rect x="2" y="3" width="13" height="12" rx="2" stroke="currentColor" stroke-width="1.4"/><path d="M2 8h13M5.5 2v2M11.5 2v2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></div>
+        </div>
+        <div class="card-bd">
+          <div class="mog">
+            <button type="button" class="mo" data-m="1">Jan</button><button type="button" class="mo" data-m="2">Feb</button>
+            <button type="button" class="mo" data-m="3">Mar</button><button type="button" class="mo" data-m="4">Apr</button>
+            <button type="button" class="mo" data-m="5">May</button><button type="button" class="mo sel" data-m="6">Jun</button>
+            <button type="button" class="mo" data-m="7">Jul</button><button type="button" class="mo" data-m="8">Aug</button>
+            <button type="button" class="mo" data-m="9">Sep</button><button type="button" class="mo" data-m="10">Oct</button>
+            <button type="button" class="mo" data-m="11">Nov</button><button type="button" class="mo" data-m="12">Dec</button>
+          </div>
+          <input type="hidden" id="releaseMonth" value="6"/>
+          <div class="season-tag" id="seasonTag">
+            <svg width="13" height="13" viewBox="0 0 13 13" fill="none"><circle cx="6.5" cy="6.5" r="2.5" stroke="currentColor" stroke-width="1.2"/><path d="M6.5 1v1.5M6.5 10.5V12M1 6.5h1.5M10.5 6.5H12" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+            Summer Blockbuster Window (Jun–Aug)
+          </div>
+        </div>
+      </div>
+
+      <button class="pred-btn" id="predictBtn" onclick="runPrediction()">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2l2.4 4.85L18 7.64l-4 3.9.94 5.5L10 14.5l-4.94 2.54.94-5.5-4-3.9 5.6-.79L10 2z" fill="currentColor"/></svg>
+        <span id="btnTxt">Predict Movie Success</span>
+        <span id="btnSpin" hidden class="bspin"><svg class="spinning" width="17" height="17" viewBox="0 0 17 17" fill="none"><path d="M8.5 2v2M8.5 13v2M2 8.5h2M13 8.5h2M3.6 3.6l1.4 1.4M12 12l1.4 1.4M3.6 13.4l1.4-1.4M12 5l1.4-1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Analysing…</span>
+      </button>
+    </div>
+
+    <!-- RESULT -->
+    <div class="res-col">
+      <div class="idle-box" id="idleBox">
+        <div class="idle-anim"><div class="ia-r ia-r1"></div><div class="ia-r ia-r2"></div><div class="ia-r ia-r3"></div>
+          <div class="ia-center"><svg width="44" height="44" viewBox="0 0 44 44" fill="none"><path d="M22 5l3.3 6.7 7.4.74L27 18.2l1.74 8.58L22 23.2 14.26 26.78l1.74-8.58L10.3 12.44l7.4-.74L22 5z" stroke="#E8192C" stroke-width="1.8" stroke-linejoin="round" fill="rgba(232,25,44,.1)"/></svg></div>
+        </div>
+        <h3>Ready to Predict</h3>
+        <p>Fill in all 6 sections and click <strong>Predict Movie Success</strong>. Every prediction is auto-saved to history and can be downloaded as a PDF report.</p>
+        <div class="idle-chips">
+          <div class="ic"><svg width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M2 10l3-4 3 3 5-7" stroke="#4ADE80" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Hit / Average / Flop classification with confidence</span></div>
+          <div class="ic"><svg width="15" height="15" viewBox="0 0 15 15" fill="none"><rect x="1.5" y="3.5" width="12" height="9" rx="1.5" stroke="#60A5FA" stroke-width="1.3"/><path d="M5 3.5V2M10 3.5V2M1.5 7h12" stroke="#60A5FA" stroke-width="1.3" stroke-linecap="round"/></svg><span>Box office &amp; ROI forecast in ₹ Crore</span></div>
+          <div class="ic"><svg width="15" height="15" viewBox="0 0 15 15" fill="none"><circle cx="7.5" cy="7.5" r="6" stroke="#A78BFA" stroke-width="1.3"/><path d="M7.5 4.5v3l2 2" stroke="#A78BFA" stroke-width="1.3" stroke-linecap="round"/></svg><span>History saved locally — export to CSV anytime</span></div>
+          <div class="ic"><svg width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M7.5 2v8M5 8l2.5 3 2.5-3" stroke="#FBBF24" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M2 13h11" stroke="#FBBF24" stroke-width="1.4" stroke-linecap="round"/></svg><span>Download printable PDF report of each prediction</span></div>
+        </div>
+      </div>
+
+      <div class="res-panel" id="resPanel" hidden>
+        <div class="verd-hd" id="verdHd">
+          <div class="vhd-left">
+            <p class="vhd-for">Prediction for</p>
+            <p class="vhd-title" id="vhdTitle">—</p>
+            <p class="vhd-crew" id="vhdCrew">—</p>
+            <div class="vhd-pill" id="vhdPill">—</div>
+          </div>
+          <div class="vhd-ring">
+            <svg viewBox="0 0 100 100" width="90" height="90">
+              <circle cx="50" cy="50" r="42" fill="none" stroke="rgba(255,255,255,.1)" stroke-width="8"/>
+              <circle cx="50" cy="50" r="42" fill="none" stroke="white" stroke-width="8" stroke-dasharray="264" stroke-dashoffset="264" stroke-linecap="round" transform="rotate(-90 50 50)" id="confArc"/>
+            </svg>
+            <div class="vhd-ring-txt"><span class="vhd-pct" id="confPct">—</span><span class="vhd-lbl">conf.</span></div>
+          </div>
+        </div>
+        <div class="talent-row">
+          <div class="tb"><svg width="13" height="13" viewBox="0 0 13 13" fill="none"><circle cx="6.5" cy="4" r="2.5" stroke="currentColor" stroke-width="1.2"/><path d="M1.5 12c0-2.76 2.24-5 5-5s5 2.24 5 5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg><div><span class="tb-l">Director Hit Rate</span><span class="tb-v" id="dirHR">—</span></div></div>
+          <div class="tb-sep"></div>
+          <div class="tb"><svg width="13" height="13" viewBox="0 0 13 13" fill="none"><path d="M6.5 1.5l1.2 2.4 2.65.38-1.92 1.87.45 2.64L6.5 7.35l-2.38 1.24.45-2.64L2.65 4.28l2.65-.38L6.5 1.5z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg><div><span class="tb-l">Actor Hit Rate</span><span class="tb-v" id="actorHR">—</span></div></div>
+        </div>
+        <div class="rblock">
+          <p class="rblbl">Outcome Probability</p>
+          <div class="prow"><div class="phead"><span class="pname hit-c">Hit</span><span class="ppct" id="pHit">—</span></div><div class="ptrack"><div class="pfill pf-hit" id="bHit"></div></div></div>
+          <div class="prow"><div class="phead"><span class="pname avg-c">Average</span><span class="ppct" id="pAvg">—</span></div><div class="ptrack"><div class="pfill pf-avg" id="bAvg"></div></div></div>
+          <div class="prow"><div class="phead"><span class="pname flop-c">Flop</span><span class="ppct" id="pFlop">—</span></div><div class="ptrack"><div class="pfill pf-flop" id="bFlop"></div></div></div>
+        </div>
+        <div class="rblock">
+          <p class="rblbl">Financial Forecast (₹)</p>
+          <div class="fin-duo">
+            <div class="fc fc-blue"><p class="fc-hd"><svg width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M2 7a1 1 0 001-1V4.5a1 1 0 011-1h7a1 1 0 011 1V6a1 1 0 001 1v1.5a1 1 0 01-1 1V11a1 1 0 01-1 1H4a1 1 0 01-1-1V9.5a1 1 0 01-1-1V7z" stroke="currentColor" stroke-width="1.2"/></svg>Box Office</p><p class="fc-val" id="boxOfc">—</p><p class="fc-sub">Projected Revenue</p></div>
+            <div class="fc fc-green"><p class="fc-hd"><svg width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M2 11.5l3.5-4 3 3 4.5-7" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M10.5 3.5H13V6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>ROI</p><p class="fc-val" id="roiVal">—</p><p class="fc-sub">Return on Investment</p></div>
+          </div>
+        </div>
+        <div class="rblock">
+          <p class="rblbl">Score Projections</p>
+          <div class="gauges">
+            <div class="g-item"><svg class="g-svg" viewBox="0 0 80 50"><path d="M8 46 A 32 32 0 0 1 72 46" fill="none" stroke="#1e293b" stroke-width="7" stroke-linecap="round"/><path d="M8 46 A 32 32 0 0 1 72 46" fill="none" stroke="#E8192C" stroke-width="7" stroke-linecap="round" stroke-dasharray="101" stroke-dashoffset="101" id="gAud"/></svg><p class="g-val" id="audScore">—</p><p class="g-lbl">Audience</p></div>
+            <div class="g-sep"></div>
+            <div class="g-item"><svg class="g-svg" viewBox="0 0 80 50"><path d="M8 46 A 32 32 0 0 1 72 46" fill="none" stroke="#1e293b" stroke-width="7" stroke-linecap="round"/><path d="M8 46 A 32 32 0 0 1 72 46" fill="none" stroke="#818CF8" stroke-width="7" stroke-linecap="round" stroke-dasharray="101" stroke-dashoffset="101" id="gCri"/></svg><p class="g-val" id="criScore">—</p><p class="g-lbl">Critic</p></div>
+          </div>
+        </div>
+        <div class="download-row rblock">
+          <button class="dl-btn" onclick="downloadReport()">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 2v8M5 7l3 4 3-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M2 13h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            Download Prediction Report (PDF)
+          </button>
+        </div>
+        <p class="res-foot" id="resFoot">— release · Random Forest · scikit-learn</p>
+      </div>
+
+      <div class="err-box" id="errBox" hidden>
+        <svg width="38" height="38" viewBox="0 0 38 38" fill="none"><circle cx="19" cy="19" r="16" stroke="#F87171" stroke-width="1.5"/><path d="M19 11v9M19 24v1.5" stroke="#F87171" stroke-width="2" stroke-linecap="round"/></svg>
+        <h3>Prediction Failed</h3><p id="errMsg">Could not reach Flask backend on port 5000.</p>
+        <button onclick="showIdle()">Try Again</button>
+      </div>
+    </div>
+  </div>
+  </div>
+</div>
+
+<!-- HISTORY PANEL -->
+<div class="hist-panel" id="histPanel">
+  <div class="hist-header">
+    <div class="hist-title-row">
+      <div><h2 class="hist-title">Prediction History</h2><p class="hist-sub">All predictions saved in browser — <span id="histTotal">0</span> records</p></div>
+      <div class="hist-actions">
+        <button class="hist-act-btn" onclick="exportCSV()"><svg width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M7.5 2v7M5 7l2.5 3 2.5-3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M2 11h11" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>Export CSV</button>
+        <button class="hist-act-btn hist-clear" onclick="clearHistory()"><svg width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M3 4h9M6 4V2.5h3V4M5 4v7a1 1 0 001 1h3a1 1 0 001-1V4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>Clear All</button>
+        <button class="hist-close" onclick="toggleHistory()"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 4l10 10M14 4L4 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
+      </div>
+    </div>
+  </div>
+  <div class="hist-body">
+    <div class="hist-empty" id="histEmpty"><svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect x="8" y="10" width="24" height="22" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M14 18h12M14 23h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><p>No predictions yet</p><span>Make your first prediction above</span></div>
+    <div class="hist-table-wrap" id="histTableWrap" hidden>
+      <table class="hist-table" id="histTable">
+        <thead><tr><th>#</th><th>Movie</th><th>Director</th><th>Actor</th><th>Genre</th><th>Budget</th><th>IMDb</th><th>Result</th><th>Confidence</th><th>Box Office</th><th>ROI</th><th>Date &amp; Time</th><th>Report</th></tr></thead>
+        <tbody id="histBody"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="ft-in">
+    <div>
+      <div class="ft-brand"><svg width="22" height="22" viewBox="0 0 30 30" fill="none"><rect width="30" height="30" rx="8" fill="#E8192C"/><rect x="4" y="11" width="22" height="13" rx="2.5" fill="none" stroke="white" stroke-width="1.6"/><path d="M4 16h22" stroke="white" stroke-width="1.6"/><path d="M9 11L11.5 6M15 11l2.5-5M20 11l2.5-5" stroke="white" stroke-width="1.6" stroke-linecap="round"/></svg>Movie Success Prediction</div>
+      <p class="ft-desc">A machine learning web application that predicts box office outcome of a film before its release. Built using Random Forest classifier trained on 1300+ Hollywood &amp; Bollywood films.</p>
+      <div class="ft-tags"><span class="ft-tag">Python · Flask</span><span class="ft-tag">scikit-learn</span><span class="ft-tag">Random Forest</span><span class="ft-tag">1300+ Films</span></div>
+    </div>
+    <!-- <div class="ft-right">
+      <div class="ft-credit-block">
+        <p class="ft-credit-head">Designed &amp; Built by</p>
+        <p class="ft-credit-name">Ashutosh Parde</p>
+        <p class="ft-credit-sub">ML Engineer · Full Stack Developer</p>
+      </div>
+    </div> -->
+  </div>
+  <div class="ft-bottom"><p>© 2026 Movie Success Prediction &nbsp;·&nbsp;Designed & Build By <span class="addOn">ASHUTOSH PARDE</span></p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

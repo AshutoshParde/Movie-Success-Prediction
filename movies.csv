@@ -1,0 +1,1310 @@
+Movie_Name,Genre,Director,Cast,Runtime,IMDb_Rating,Meta_Score,Votes,Budget,Gross_Revenue,Release_Month,Success
+The Dark Knight,Action,Christopher Nolan,Christian Bale,152,9.0,84,2800000,185000000,1004558444,7,Hit
+Avengers Endgame,Action,Anthony Russo,Robert Downey Jr,181,8.4,78,1200000,356000000,2797800564,4,Hit
+Inception,Sci-Fi,Christopher Nolan,Leonardo DiCaprio,148,8.8,74,2400000,160000000,836800000,7,Hit
+The Lion King 2019,Animation,Jon Favreau,Donald Glover,118,6.9,55,280000,260000000,1656943394,7,Hit
+Joker,Drama,Todd Phillips,Joaquin Phoenix,122,8.4,59,680000,55000000,1078958671,10,Hit
+Spider-Man No Way Home,Action,Jon Watts,Tom Holland,148,8.3,71,820000,200000000,1901216740,12,Hit
+Top Gun Maverick,Action,Joseph Kosinski,Tom Cruise,130,8.3,78,680000,170000000,1491000000,5,Hit
+Doctor Strange,Action,Scott Derrickson,Benedict Cumberbatch,115,7.5,65,320000,165000000,677718395,11,Hit
+Black Panther,Action,Ryan Coogler,Chadwick Boseman,134,7.3,88,680000,200000000,1346913161,2,Hit
+The Revenant,Drama,Alejandro Inarritu,Leonardo DiCaprio,156,8.0,76,520000,135000000,532950503,1,Hit
+Interstellar,Sci-Fi,Christopher Nolan,Matthew McConaughey,169,8.7,74,1800000,165000000,701842557,11,Hit
+Mad Max Fury Road,Action,George Miller,Tom Hardy,120,8.1,90,460000,150000000,375400000,5,Hit
+The Martian,Sci-Fi,Ridley Scott,Matt Damon,144,8.0,80,580000,108000000,630161890,10,Hit
+Gravity,Sci-Fi,Alfonso Cuaron,Sandra Bullock,91,7.7,96,700000,100000000,723192705,10,Hit
+La La Land,Musical,Damien Chazelle,Ryan Gosling,128,8.0,93,580000,30000000,448900000,12,Hit
+Whiplash,Drama,Damien Chazelle,Miles Teller,107,8.5,88,420000,3300000,49000000,10,Hit
+Birdman,Drama,Alejandro Inarritu,Michael Keaton,119,7.7,88,320000,18000000,103215094,10,Hit
+The Grand Budapest Hotel,Comedy,Wes Anderson,Ralph Fiennes,99,8.1,88,380000,25000000,174800000,3,Hit
+Gone Girl,Thriller,David Fincher,Ben Affleck,149,8.1,79,580000,61000000,369330592,10,Hit
+The Social Network,Drama,David Fincher,Jesse Eisenberg,120,7.8,95,620000,40000000,224920315,10,Hit
+Parasite,Drama,Bong Joon Ho,Song Kang Ho,132,8.5,96,520000,11400000,258700000,5,Hit
+1917,War,Sam Mendes,George MacKay,119,8.3,78,460000,95000000,384882818,1,Hit
+Ford v Ferrari,Action,James Mangold,Matt Damon,152,8.1,81,440000,98000000,225500000,11,Hit
+Knives Out,Mystery,Rian Johnson,Daniel Craig,130,7.9,82,460000,40000000,312900000,11,Hit
+Once Upon a Time in Hollywood,Drama,Quentin Tarantino,Leonardo DiCaprio,161,7.6,83,400000,90000000,374300000,7,Hit
+The Irishman,Drama,Martin Scorsese,Robert De Niro,209,7.8,94,380000,159000000,8000000,11,Flop
+Marriage Story,Drama,Noah Baumbach,Adam Driver,137,7.9,94,280000,18000000,2300000,11,Flop
+Midsommar,Horror,Ari Aster,Florence Pugh,148,7.1,72,200000,9000000,18000000,7,Average
+Us,Horror,Jordan Peele,Lupita Nyongo,116,6.8,81,340000,20000000,255100000,3,Hit
+Get Out,Horror,Jordan Peele,Daniel Kaluuya,104,7.7,84,460000,4500000,255400000,2,Hit
+A Quiet Place,Horror,John Krasinski,Emily Blunt,90,7.5,82,360000,17000000,340900000,4,Hit
+IT,Horror,Andy Muschietti,Jaeden Martell,135,7.3,69,460000,35000000,700900000,9,Hit
+Bird Box,Thriller,Susanne Bier,Sandra Bullock,124,6.6,51,240000,19600000,80000000,12,Hit
+Aquaman,Action,James Wan,Jason Momoa,143,6.9,55,460000,160000000,1148528393,12,Hit
+Shazam,Action,David F Sandberg,Zachary Levi,132,7.0,71,360000,100000000,366000000,4,Hit
+Captain Marvel,Action,Anna Boden,Brie Larson,123,6.8,64,460000,152000000,1128462386,3,Hit
+Wonder Woman,Action,Patty Jenkins,Gal Gadot,141,7.4,76,520000,149000000,821900000,6,Hit
+Suicide Squad,Action,David Ayer,Will Smith,123,5.9,40,400000,175000000,746846894,8,Hit
+Batman v Superman,Action,Zack Snyder,Ben Affleck,151,6.4,44,440000,250000000,873637516,3,Hit
+Justice League,Action,Zack Snyder,Ben Affleck,120,6.1,45,340000,300000000,657924295,11,Hit
+Venom,Action,Ruben Fleischer,Tom Hardy,112,6.7,35,360000,100000000,856085151,10,Hit
+Morbius,Action,Daniel Espinosa,Jared Leto,104,5.2,35,160000,39000000,167500000,4,Hit
+Black Adam,Action,Jaume Collet Serra,Dwayne Johnson,125,6.3,41,280000,195000000,393300000,10,Hit
+The Flash,Action,Andy Muschietti,Ezra Miller,144,6.7,55,260000,220000000,271000000,6,Average
+Shazam Fury of the Gods,Action,David F Sandberg,Zachary Levi,130,6.0,47,180000,125000000,134000000,3,Average
+Avatar,Sci-Fi,James Cameron,Sam Worthington,162,7.9,83,680000,237000000,2923706026,12,Hit
+Avatar The Way of Water,Sci-Fi,James Cameron,Sam Worthington,192,7.6,67,460000,350000000,2320250281,12,Hit
+Titanic,Romance,James Cameron,Leonardo DiCaprio,194,7.9,75,520000,200000000,2264162353,12,Hit
+Pirates of the Caribbean,Adventure,Gore Verbinski,Johnny Depp,143,8.1,63,540000,140000000,654264015,7,Hit
+Transformers,Action,Michael Bay,Shia LaBeouf,144,7.0,61,300000,150000000,709709780,7,Hit
+Transformers Age of Extinction,Action,Michael Bay,Mark Wahlberg,165,5.7,32,220000,210000000,1104054072,6,Hit
+Baywatch,Comedy,Seth Gordon,Dwayne Johnson,116,5.4,37,140000,69000000,177700000,5,Hit
+CHiPs,Comedy,Dax Shepard,Dax Shepard,100,5.9,32,80000,25000000,18600000,3,Flop
+The Emoji Movie,Animation,Tony Leondis,T J Miller,86,3.3,12,60000,50000000,217300000,8,Hit
+Cats,Musical,Tom Hooper,Jennifer Hudson,110,2.7,32,100000,95000000,73300000,12,Flop
+Mortdecai,Comedy,David Koepp,Johnny Depp,107,5.8,27,100000,60000000,14900000,1,Flop
+Jupiter Ascending,Sci-Fi,Wachowski Sisters,Mila Kunis,127,5.3,40,120000,176000000,183900000,2,Average
+John Carter,Sci-Fi,Andrew Stanton,Taylor Kitsch,132,6.6,51,180000,250000000,284100000,3,Average
+Battleship,Action,Peter Berg,Taylor Kitsch,131,5.8,41,160000,209000000,303000000,5,Average
+Lone Ranger,Western,Gore Verbinski,Johnny Depp,150,6.5,37,160000,215000000,260500000,7,Average
+Jack and Jill,Comedy,Dennis Dugan,Adam Sandler,91,3.3,23,80000,79000000,149700000,11,Average
+Pixels,Comedy,Chris Columbus,Adam Sandler,106,5.6,27,100000,88000000,244900000,7,Hit
+The Ridiculous 6,Comedy,Frank Coraci,Adam Sandler,119,4.2,6,60000,60000000,0,12,Flop
+Sandy Wexler,Comedy,Steven Brill,Adam Sandler,131,5.6,0,40000,26000000,0,4,Flop
+Hubie Halloween,Comedy,Steve Brill,Adam Sandler,103,5.4,44,60000,0,0,10,Flop
+The Do Over,Comedy,Steven Brill,Adam Sandler,108,5.9,0,60000,0,0,5,Flop
+Grown Ups 2,Comedy,Dennis Dugan,Adam Sandler,101,5.4,8,100000,80000000,246984278,7,Hit
+Hotel Transylvania,Animation,Genndy Tartakovsky,Adam Sandler,91,7.1,47,160000,85000000,358375603,9,Hit
+Uncut Gems,Thriller,Safdie Brothers,Adam Sandler,135,7.4,91,340000,19000000,50000000,12,Hit
+Punch Drunk Love,Drama,Paul Thomas Anderson,Adam Sandler,95,7.3,78,280000,25000000,24700000,10,Flop
+Fury,War,David Ayer,Brad Pitt,134,7.6,64,400000,68000000,211800000,10,Hit
+Dunkirk,War,Christopher Nolan,Fionn Whitehead,106,7.9,94,800000,100000000,527600000,7,Hit
+Hacksaw Ridge,War,Mel Gibson,Andrew Garfield,139,8.1,71,500000,40000000,180000000,11,Hit
+Saving Private Ryan,War,Steven Spielberg,Tom Hanks,169,8.6,91,800000,70000000,481800000,7,Hit
+Full Metal Jacket,War,Stanley Kubrick,Matthew Modine,116,8.3,76,600000,17000000,46300000,6,Hit
+Platoon,War,Oliver Stone,Charlie Sheen,120,8.1,92,400000,6000000,138500000,2,Hit
+The Hurt Locker,War,Kathryn Bigelow,Jeremy Renner,131,7.6,94,260000,15000000,49000000,7,Hit
+Zero Dark Thirty,Thriller,Kathryn Bigelow,Jessica Chastain,157,7.4,95,360000,40000000,132800000,1,Hit
+Bridge of Spies,Drama,Steven Spielberg,Tom Hanks,141,7.6,81,500000,40000000,165400000,10,Hit
+Lincoln,Drama,Steven Spielberg,Daniel Day Lewis,150,7.4,86,520000,65000000,275300000,11,Hit
+Schindlers List,Drama,Steven Spielberg,Liam Neeson,195,9.0,94,840000,22000000,321300000,12,Hit
+Jurassic World,Sci-Fi,Colin Trevorrow,Chris Pratt,124,7.0,59,560000,150000000,1671700000,6,Hit
+Jurassic World Fallen Kingdom,Sci-Fi,Juan Antonio Bayona,Chris Pratt,128,6.2,51,420000,170000000,1309500000,6,Hit
+Jurassic World Dominion,Sci-Fi,Colin Trevorrow,Chris Pratt,147,5.6,38,300000,185000000,1001000000,6,Hit
+Fast Five,Action,Justin Lin,Vin Diesel,130,7.3,67,400000,125000000,626100000,4,Hit
+Fast and Furious 7,Action,James Wan,Vin Diesel,137,7.1,67,460000,190000000,1516045911,4,Hit
+The Fate of the Furious,Action,F Gary Gray,Vin Diesel,136,6.6,56,380000,250000000,1238764765,4,Hit
+Mission Impossible Fallout,Action,Christopher McQuarrie,Tom Cruise,147,7.7,86,600000,178000000,791115967,7,Hit
+Mission Impossible Rogue Nation,Action,Christopher McQuarrie,Tom Cruise,131,7.4,75,540000,150000000,682715856,7,Hit
+Edge of Tomorrow,Sci-Fi,Doug Liman,Tom Cruise,113,7.9,90,460000,178000000,370500000,6,Hit
+Oblivion,Sci-Fi,Joseph Kosinski,Tom Cruise,124,7.0,54,340000,120000000,286200000,4,Hit
+The Mummy 2017,Action,Alex Kurtzman,Tom Cruise,110,5.4,34,240000,195000000,409900000,6,Hit
+Rain Man,Drama,Barry Levinson,Dustin Hoffman,133,8.0,65,560000,25000000,354825435,12,Hit
+Forrest Gump,Drama,Robert Zemeckis,Tom Hanks,142,8.8,82,780000,55000000,678226133,7,Hit
+Cast Away,Drama,Robert Zemeckis,Tom Hanks,143,7.8,73,480000,90000000,429632142,12,Hit
+The Terminal,Comedy,Steven Spielberg,Tom Hanks,128,7.4,61,400000,60000000,219417255,6,Hit
+Catch Me If You Can,Crime,Steven Spielberg,Leonardo DiCaprio,141,8.1,75,600000,52000000,352100000,12,Hit
+Django Unchained,Western,Quentin Tarantino,Jamie Foxx,165,8.4,81,620000,100000000,425368238,12,Hit
+Pulp Fiction,Crime,Quentin Tarantino,John Travolta,154,8.9,94,800000,8500000,213928762,10,Hit
+Kill Bill Volume 1,Action,Quentin Tarantino,Uma Thurman,111,8.2,69,580000,30000000,180900000,10,Hit
+Inglourious Basterds,War,Quentin Tarantino,Brad Pitt,153,8.3,69,620000,70000000,321456689,8,Hit
+The Hateful Eight,Western,Quentin Tarantino,Samuel L Jackson,168,7.8,80,440000,44000000,155760117,12,Hit
+Dangal 1,Drama,Nitesh Tiwari,Aamir Khan,128,8.4,77,372300,3603504841,636468378,6,Flop
+Kalki 2898 AD 2,Sci-Fi,Nag Ashwin,Prabhas,121,8.2,65,301858,4772520905,13549739260,7,Hit
+Dangal 3,Drama,Nitesh Tiwari,Aamir Khan,157,5.6,94,117984,1853584548,2031187772,10,Average
+Kalki 2898 AD 4,Sci-Fi,Nag Ashwin,Prabhas,198,6.5,67,245422,3771663152,13631791218,3,Hit
+Drishyam 2 5,Thriller,Abhishek Pathak,Ajay Devgn,111,8.1,87,287841,1138637519,2539193363,10,Hit
+3 Idiots 6,Comedy,Rajkumar Hirani,Aamir Khan,168,7.9,66,57446,2153473686,12555337544,6,Hit
+Baahubali 2 7,Fantasy,S S Rajamouli,Prabhas,150,6.8,87,266765,1790169251,11228568884,5,Hit
+Pathaan 8,Action,Siddharth Anand,Shah Rukh Khan,188,9.0,78,207950,4798746417,3468103728,5,Flop
+Baahubali 2 9,Fantasy,S S Rajamouli,Prabhas,189,6.7,68,67189,4377349110,1810694666,2,Flop
+Animal 10,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,117,5.7,52,39182,4634874842,4301180390,10,Flop
+Pushpa 11,Action,Sukumar,Allu Arjun,192,5.9,58,445513,1804580493,13418154571,3,Hit
+Lagaan 12,Drama,Ashutosh Gowariker,Aamir Khan,191,5.5,86,242093,1868527373,11741405967,1,Hit
+Gully Boy 13,Drama,Zoya Akhtar,Ranveer Singh,135,6.2,89,207873,3814821043,12996693920,7,Hit
+PK 14,Comedy,Rajkumar Hirani,Aamir Khan,109,8.2,80,307483,2743178528,5332637168,2,Average
+KGF Chapter 2 15,Action,Prashanth Neel,Yash,176,8.4,85,340884,5767933248,10684360248,5,Average
+Pushpa 16,Action,Sukumar,Allu Arjun,162,8.3,79,427002,99707666,3989047455,8,Hit
+RRR 17,Action,S S Rajamouli,NTR Ram Charan,183,8.9,93,66616,5876408598,14870711548,5,Hit
+Drishyam 2 18,Thriller,Abhishek Pathak,Ajay Devgn,104,6.6,51,497287,1684293319,6743052732,10,Hit
+Pushpa 19,Action,Sukumar,Allu Arjun,166,6.8,71,363881,1137918210,13612379361,10,Hit
+Drishyam 2 20,Thriller,Abhishek Pathak,Ajay Devgn,190,6.8,73,171870,216118463,1096262124,7,Hit
+Drishyam 2 21,Thriller,Abhishek Pathak,Ajay Devgn,179,5.7,80,360209,4688849209,1594535572,4,Flop
+Pathaan 22,Action,Siddharth Anand,Shah Rukh Khan,205,5.8,94,38701,1020173625,14101826463,6,Hit
+PK 23,Comedy,Rajkumar Hirani,Aamir Khan,170,5.8,51,358617,3047125041,431429052,12,Flop
+Bajrangi Bhaijaan 24,Drama,Kabir Khan,Salman Khan,208,6.3,89,291324,1037070333,8025377119,9,Hit
+Pathaan 25,Action,Siddharth Anand,Shah Rukh Khan,171,8.0,72,477321,2977552182,5515642728,6,Average
+Dangal 26,Drama,Nitesh Tiwari,Aamir Khan,206,6.3,54,81747,598768389,14741924836,12,Hit
+Jawan 27,Action,Atlee,Shah Rukh Khan,183,5.7,89,414608,4231297774,4556534424,4,Average
+Jawan 28,Action,Atlee,Shah Rukh Khan,187,7.8,63,199692,4810442699,4046911706,10,Flop
+KGF Chapter 2 29,Action,Prashanth Neel,Yash,164,8.9,58,342409,5620813220,5616053637,6,Flop
+KGF Chapter 2 30,Action,Prashanth Neel,Yash,133,7.6,82,134827,531773731,4361761142,6,Hit
+Drishyam 2 31,Thriller,Abhishek Pathak,Ajay Devgn,205,6.4,60,242634,5769682507,6029947851,4,Average
+Bajrangi Bhaijaan 32,Drama,Kabir Khan,Salman Khan,141,7.3,82,147109,1886480852,3925456441,7,Hit
+Baahubali 2 33,Fantasy,S S Rajamouli,Prabhas,178,6.1,89,416662,1977568039,10463448195,12,Hit
+Animal 34,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,125,5.9,50,411687,5225981896,4659015224,3,Flop
+RRR 35,Action,S S Rajamouli,NTR Ram Charan,210,5.7,61,322401,812299680,13166653216,11,Hit
+RRR 36,Action,S S Rajamouli,NTR Ram Charan,209,8.8,88,62478,3029144274,695892123,7,Flop
+Drishyam 2 37,Thriller,Abhishek Pathak,Ajay Devgn,190,7.9,59,102928,71410704,1483982140,6,Hit
+Dangal 38,Drama,Nitesh Tiwari,Aamir Khan,179,7.2,87,309423,939684825,849180764,5,Flop
+Pushpa 39,Action,Sukumar,Allu Arjun,129,7.6,55,438401,5857171697,3558607299,8,Flop
+Jawan 40,Action,Atlee,Shah Rukh Khan,123,5.5,87,99742,2547902315,10090126033,3,Hit
+Dangal 41,Drama,Nitesh Tiwari,Aamir Khan,151,8.7,55,258437,3912576380,14100864185,2,Hit
+Drishyam 2 42,Thriller,Abhishek Pathak,Ajay Devgn,123,8.6,67,10097,2420257133,10333101915,7,Hit
+Baahubali 2 43,Fantasy,S S Rajamouli,Prabhas,103,5.6,88,108080,3374781710,9754446440,8,Hit
+KGF Chapter 2 44,Action,Prashanth Neel,Yash,117,6.0,91,358265,1066600170,2377647199,11,Hit
+Pushpa 45,Action,Sukumar,Allu Arjun,186,8.6,64,247874,746355837,4436358408,4,Hit
+Dangal 46,Drama,Nitesh Tiwari,Aamir Khan,204,6.2,74,317726,4537378849,13126422129,10,Hit
+Kalki 2898 AD 47,Sci-Fi,Nag Ashwin,Prabhas,122,6.2,84,493516,1643815391,1412706273,12,Flop
+KGF Chapter 2 48,Action,Prashanth Neel,Yash,156,7.9,55,149159,4111268600,5999639386,4,Average
+KGF Chapter 2 49,Action,Prashanth Neel,Yash,162,7.2,85,210339,3690438183,14252876156,2,Hit
+3 Idiots 50,Comedy,Rajkumar Hirani,Aamir Khan,192,7.1,60,41717,2462492243,12956790500,12,Hit
+3 Idiots 51,Comedy,Rajkumar Hirani,Aamir Khan,193,6.9,68,396698,5421169804,5598766651,6,Average
+KGF Chapter 2 52,Action,Prashanth Neel,Yash,120,8.4,75,234442,3778367564,7723025507,2,Hit
+KGF Chapter 2 53,Action,Prashanth Neel,Yash,167,8.9,60,297792,1826093399,10053652378,8,Hit
+Lagaan 54,Drama,Ashutosh Gowariker,Aamir Khan,197,6.5,71,433110,3374164567,9492054093,12,Hit
+Dangal 55,Drama,Nitesh Tiwari,Aamir Khan,201,6.8,82,77337,5615769296,10624010188,5,Average
+RRR 56,Action,S S Rajamouli,NTR Ram Charan,206,5.7,51,386965,3264181597,9701892955,2,Hit
+RRR 57,Action,S S Rajamouli,NTR Ram Charan,143,5.7,50,262128,493839545,10874534706,9,Hit
+Lagaan 58,Drama,Ashutosh Gowariker,Aamir Khan,206,7.0,79,393419,4905018448,11788207438,12,Hit
+Lagaan 59,Drama,Ashutosh Gowariker,Aamir Khan,145,9.0,74,168890,1551635697,7976245933,1,Hit
+RRR 60,Action,S S Rajamouli,NTR Ram Charan,136,6.0,84,305284,1987196544,1696600714,5,Flop
+Pushpa 61,Action,Sukumar,Allu Arjun,188,8.4,71,195471,5034061816,6697992225,2,Average
+KGF Chapter 2 62,Action,Prashanth Neel,Yash,105,8.4,82,467573,4807880078,14279027363,8,Hit
+PK 63,Comedy,Rajkumar Hirani,Aamir Khan,202,6.3,73,152755,4239324952,4198976199,11,Flop
+Jawan 64,Action,Atlee,Shah Rukh Khan,109,7.4,72,396240,2093443434,13122179164,6,Hit
+Kalki 2898 AD 65,Sci-Fi,Nag Ashwin,Prabhas,158,5.9,52,285421,3902484561,11375188289,4,Hit
+Lagaan 66,Drama,Ashutosh Gowariker,Aamir Khan,206,7.8,92,356461,1356350990,11107204060,4,Hit
+Baahubali 2 67,Fantasy,S S Rajamouli,Prabhas,180,8.3,61,155554,4737024680,14691447238,6,Hit
+Animal 68,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,165,6.8,60,278021,2610475366,5597966240,8,Hit
+Jawan 69,Action,Atlee,Shah Rukh Khan,149,8.9,70,47081,52453733,8556500604,11,Hit
+RRR 70,Action,S S Rajamouli,NTR Ram Charan,188,8.7,81,45933,1696270294,7243730727,2,Hit
+Jawan 71,Action,Atlee,Shah Rukh Khan,138,7.3,82,465011,1926211179,6872862326,7,Hit
+KGF Chapter 2 72,Action,Prashanth Neel,Yash,118,7.8,73,27502,3084298139,2982054244,5,Flop
+PK 73,Comedy,Rajkumar Hirani,Aamir Khan,200,8.9,67,172113,3328088382,5871235118,10,Average
+Kalki 2898 AD 74,Sci-Fi,Nag Ashwin,Prabhas,149,6.8,66,124077,5663272574,3989379849,5,Flop
+Jawan 75,Action,Atlee,Shah Rukh Khan,131,8.0,58,481595,1815140527,9423859851,8,Hit
+Baahubali 2 76,Fantasy,S S Rajamouli,Prabhas,209,8.1,76,401132,3904827327,10748766848,5,Hit
+Lagaan 77,Drama,Ashutosh Gowariker,Aamir Khan,210,8.3,58,192749,2511337764,3876544784,1,Average
+Jawan 78,Action,Atlee,Shah Rukh Khan,116,6.0,76,204791,5715009784,11473085547,3,Hit
+Pushpa 79,Action,Sukumar,Allu Arjun,156,5.8,53,164788,4519759728,7498531605,9,Average
+Drishyam 2 80,Thriller,Abhishek Pathak,Ajay Devgn,134,8.9,63,226057,788865469,1828421522,3,Hit
+Jawan 81,Action,Atlee,Shah Rukh Khan,172,8.9,72,376876,5236466635,2741610287,9,Flop
+Animal 82,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,107,8.1,66,253629,3872447227,5315471598,6,Average
+RRR 83,Action,S S Rajamouli,NTR Ram Charan,159,8.3,50,449134,2120949346,10822292182,1,Hit
+Gully Boy 84,Drama,Zoya Akhtar,Ranveer Singh,162,8.2,85,219343,5563411940,965130539,2,Flop
+3 Idiots 85,Comedy,Rajkumar Hirani,Aamir Khan,126,7.0,85,445236,5560976170,12719608089,4,Hit
+RRR 86,Action,S S Rajamouli,NTR Ram Charan,147,5.6,76,12845,5865082361,3770523083,4,Flop
+Dangal 87,Drama,Nitesh Tiwari,Aamir Khan,128,7.5,76,236056,4973140656,11329807112,8,Hit
+Jawan 88,Action,Atlee,Shah Rukh Khan,116,6.4,52,176856,4503208402,1293346079,7,Flop
+Jawan 89,Action,Atlee,Shah Rukh Khan,170,6.0,67,468083,2130882525,6002483085,4,Hit
+Kalki 2898 AD 90,Sci-Fi,Nag Ashwin,Prabhas,134,6.1,85,469663,2459561411,11086255031,8,Hit
+Drishyam 2 91,Thriller,Abhishek Pathak,Ajay Devgn,200,6.7,85,69823,4092262612,1590629554,11,Flop
+KGF Chapter 2 92,Action,Prashanth Neel,Yash,131,6.9,84,372003,5947111558,3412621339,1,Flop
+PK 93,Comedy,Rajkumar Hirani,Aamir Khan,133,8.9,66,313961,4777522616,4648315871,9,Flop
+Drishyam 2 94,Thriller,Abhishek Pathak,Ajay Devgn,145,7.0,50,51952,1178925946,2234281112,10,Average
+RRR 95,Action,S S Rajamouli,NTR Ram Charan,103,6.9,91,165398,5597695722,12029928465,5,Hit
+Gully Boy 96,Drama,Zoya Akhtar,Ranveer Singh,155,6.4,93,64118,2986485649,11344939942,4,Hit
+3 Idiots 97,Comedy,Rajkumar Hirani,Aamir Khan,110,8.4,86,69092,3563394024,1353936996,9,Flop
+Pushpa 98,Action,Sukumar,Allu Arjun,146,7.0,82,128542,5540307884,13840644361,2,Hit
+Gully Boy 99,Drama,Zoya Akhtar,Ranveer Singh,129,8.8,67,260116,2329980440,1687335538,7,Flop
+Drishyam 2 100,Thriller,Abhishek Pathak,Ajay Devgn,166,6.8,84,300799,1797529945,1814905607,8,Average
+Pushpa 101,Action,Sukumar,Allu Arjun,178,5.8,56,450851,3344500719,5507644746,10,Average
+Baahubali 2 102,Fantasy,S S Rajamouli,Prabhas,139,7.9,61,281131,5251375192,2652136291,12,Flop
+Bajrangi Bhaijaan 103,Drama,Kabir Khan,Salman Khan,168,8.2,70,92997,212823378,14339922611,10,Hit
+Jawan 104,Action,Atlee,Shah Rukh Khan,130,7.3,95,321192,796698124,9923325610,5,Hit
+Pushpa 105,Action,Sukumar,Allu Arjun,201,6.4,58,345745,3514960673,3033437841,8,Flop
+Pathaan 106,Action,Siddharth Anand,Shah Rukh Khan,193,6.8,59,136662,4174206169,12624924806,5,Hit
+Bajrangi Bhaijaan 107,Drama,Kabir Khan,Salman Khan,148,6.9,61,163112,3259830645,8108131735,9,Hit
+Kalki 2898 AD 108,Sci-Fi,Nag Ashwin,Prabhas,130,8.3,74,15767,3780734340,10157090698,5,Hit
+RRR 109,Action,S S Rajamouli,NTR Ram Charan,104,7.1,89,330338,3980827331,7593259963,3,Average
+Pathaan 110,Action,Siddharth Anand,Shah Rukh Khan,200,8.7,62,194466,4553675256,13430591643,6,Hit
+Bajrangi Bhaijaan 111,Drama,Kabir Khan,Salman Khan,135,7.5,50,490489,3961099573,13856296837,10,Hit
+Animal 112,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,193,8.9,53,46881,988682512,14676612999,4,Hit
+Jawan 113,Action,Atlee,Shah Rukh Khan,117,5.5,86,257085,1060550842,4679893824,5,Hit
+Baahubali 2 114,Fantasy,S S Rajamouli,Prabhas,109,5.5,90,415369,4094923600,10887929596,5,Hit
+Dangal 115,Drama,Nitesh Tiwari,Aamir Khan,114,6.0,85,257159,1462581104,7546905955,12,Hit
+RRR 116,Action,S S Rajamouli,NTR Ram Charan,204,8.7,62,334799,5714387482,9224761378,10,Average
+Dangal 117,Drama,Nitesh Tiwari,Aamir Khan,100,7.6,78,161616,4138906369,3027283513,10,Flop
+RRR 118,Action,S S Rajamouli,NTR Ram Charan,196,8.3,60,491417,2793242454,4918070334,12,Average
+Pathaan 119,Action,Siddharth Anand,Shah Rukh Khan,174,7.5,64,434324,2315607856,10563907149,12,Hit
+Pathaan 120,Action,Siddharth Anand,Shah Rukh Khan,176,6.0,86,428992,4049791844,5021548268,6,Average
+Baahubali 2 121,Fantasy,S S Rajamouli,Prabhas,176,8.8,76,128720,2288502292,13535126429,10,Hit
+Bajrangi Bhaijaan 122,Drama,Kabir Khan,Salman Khan,201,7.5,63,312441,3495663021,3880519130,2,Average
+Animal 123,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,141,6.8,70,55113,2737218608,13261129215,10,Hit
+PK 124,Comedy,Rajkumar Hirani,Aamir Khan,177,8.5,83,491774,1431784804,10996019877,11,Hit
+Bajrangi Bhaijaan 125,Drama,Kabir Khan,Salman Khan,114,7.3,62,171794,4904481993,5066747454,2,Average
+Bajrangi Bhaijaan 126,Drama,Kabir Khan,Salman Khan,162,6.5,55,296293,1288813985,934662977,11,Flop
+Pushpa 127,Action,Sukumar,Allu Arjun,129,7.6,77,325741,4613805136,1349021564,10,Flop
+Jawan 128,Action,Atlee,Shah Rukh Khan,202,6.1,93,223951,1128626802,7491239889,2,Hit
+KGF Chapter 2 129,Action,Prashanth Neel,Yash,122,8.2,65,229049,3205044466,10743049295,2,Hit
+3 Idiots 130,Comedy,Rajkumar Hirani,Aamir Khan,181,7.9,68,92482,2033434220,13505541924,5,Hit
+KGF Chapter 2 131,Action,Prashanth Neel,Yash,154,6.4,78,79988,3432427269,3888324326,6,Average
+Drishyam 2 132,Thriller,Abhishek Pathak,Ajay Devgn,183,6.2,84,132889,2502678023,1212055222,1,Flop
+Bajrangi Bhaijaan 133,Drama,Kabir Khan,Salman Khan,136,8.0,55,187551,3904240890,1900264391,2,Flop
+3 Idiots 134,Comedy,Rajkumar Hirani,Aamir Khan,204,6.3,94,309376,5081304867,5727896676,5,Average
+Kalki 2898 AD 135,Sci-Fi,Nag Ashwin,Prabhas,190,8.2,88,417098,2891068559,12445398874,9,Hit
+Bajrangi Bhaijaan 136,Drama,Kabir Khan,Salman Khan,120,8.5,74,267020,3189889524,6568995775,10,Hit
+Lagaan 137,Drama,Ashutosh Gowariker,Aamir Khan,183,8.6,91,491623,2247052720,14187380466,11,Hit
+RRR 138,Action,S S Rajamouli,NTR Ram Charan,185,6.4,67,187579,3836175323,12059222684,3,Hit
+RRR 139,Action,S S Rajamouli,NTR Ram Charan,140,7.7,89,465413,3110448504,7317396731,9,Hit
+Bajrangi Bhaijaan 140,Drama,Kabir Khan,Salman Khan,199,8.8,93,410260,2682533609,9627918518,10,Hit
+PK 141,Comedy,Rajkumar Hirani,Aamir Khan,153,6.0,75,242789,286657026,4667965536,1,Hit
+KGF Chapter 2 142,Action,Prashanth Neel,Yash,132,5.6,79,330979,5341115324,8687457857,7,Average
+Drishyam 2 143,Thriller,Abhishek Pathak,Ajay Devgn,180,7.2,65,174645,1825899179,14640946945,6,Hit
+KGF Chapter 2 144,Action,Prashanth Neel,Yash,168,6.5,93,48403,2601383548,440222797,7,Flop
+Lagaan 145,Drama,Ashutosh Gowariker,Aamir Khan,141,5.9,78,306117,1560354207,2455325338,7,Average
+Drishyam 2 146,Thriller,Abhishek Pathak,Ajay Devgn,161,6.9,95,99900,5278262031,7689110937,3,Average
+Kalki 2898 AD 147,Sci-Fi,Nag Ashwin,Prabhas,197,8.9,77,206313,4692737760,2889403612,12,Flop
+RRR 148,Action,S S Rajamouli,NTR Ram Charan,181,6.1,80,327455,5433026061,8060818167,7,Average
+Pathaan 149,Action,Siddharth Anand,Shah Rukh Khan,109,7.2,78,385445,1644656850,6480438404,11,Hit
+Baahubali 2 150,Fantasy,S S Rajamouli,Prabhas,199,5.9,64,23620,3832404467,8251763155,9,Hit
+Pathaan 151,Action,Siddharth Anand,Shah Rukh Khan,154,7.3,90,105324,3470802147,14266289013,2,Hit
+Jawan 152,Action,Atlee,Shah Rukh Khan,120,7.0,60,97547,919040021,4105614235,5,Hit
+3 Idiots 153,Comedy,Rajkumar Hirani,Aamir Khan,139,6.9,82,344889,2612924811,1743303379,4,Flop
+KGF Chapter 2 154,Action,Prashanth Neel,Yash,139,8.5,61,187955,3213542157,6652360292,8,Hit
+Bajrangi Bhaijaan 155,Drama,Kabir Khan,Salman Khan,192,7.9,79,498672,723643930,8347147335,4,Hit
+Pushpa 156,Action,Sukumar,Allu Arjun,185,8.2,83,249619,2979881171,14955142004,12,Hit
+Gully Boy 157,Drama,Zoya Akhtar,Ranveer Singh,102,7.1,50,274767,4059005859,2344242367,4,Flop
+Lagaan 158,Drama,Ashutosh Gowariker,Aamir Khan,185,7.1,75,400733,2028374876,2292517608,3,Average
+Pushpa 159,Action,Sukumar,Allu Arjun,178,6.3,50,455019,2099259262,516866359,3,Flop
+Baahubali 2 160,Fantasy,S S Rajamouli,Prabhas,138,7.4,55,13866,3817612397,14314753351,12,Hit
+KGF Chapter 2 161,Action,Prashanth Neel,Yash,118,7.4,81,419349,4683109904,10402308071,7,Hit
+Animal 162,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,122,9.0,71,249720,263567285,10753451594,5,Hit
+Lagaan 163,Drama,Ashutosh Gowariker,Aamir Khan,132,8.9,75,99524,319950310,13448437994,7,Hit
+Lagaan 164,Drama,Ashutosh Gowariker,Aamir Khan,165,5.7,60,85985,4128632354,5714126617,1,Average
+KGF Chapter 2 165,Action,Prashanth Neel,Yash,140,5.9,86,343515,5814783436,8195007979,1,Average
+Drishyam 2 166,Thriller,Abhishek Pathak,Ajay Devgn,202,7.6,94,170871,5910262860,4314469056,1,Flop
+Dangal 167,Drama,Nitesh Tiwari,Aamir Khan,148,7.6,77,309689,3844412952,5027031001,9,Average
+PK 168,Comedy,Rajkumar Hirani,Aamir Khan,170,5.5,90,193412,1097831496,1342221316,12,Average
+3 Idiots 169,Comedy,Rajkumar Hirani,Aamir Khan,173,5.9,71,407711,5147105370,10481072958,6,Hit
+Bajrangi Bhaijaan 170,Drama,Kabir Khan,Salman Khan,210,8.8,87,454218,906154047,11450698522,3,Hit
+Jawan 171,Action,Atlee,Shah Rukh Khan,201,8.8,85,259072,2403556897,2901301960,11,Average
+Jawan 172,Action,Atlee,Shah Rukh Khan,128,8.2,71,464494,4542996467,345172219,11,Flop
+Kalki 2898 AD 173,Sci-Fi,Nag Ashwin,Prabhas,172,6.9,91,394448,3800634975,3270919046,12,Flop
+3 Idiots 174,Comedy,Rajkumar Hirani,Aamir Khan,191,8.1,94,60917,3926149469,5677216535,5,Average
+Gully Boy 175,Drama,Zoya Akhtar,Ranveer Singh,184,8.9,67,91149,1726844324,12802957462,5,Hit
+Baahubali 2 176,Fantasy,S S Rajamouli,Prabhas,113,7.5,65,294644,578722475,7620127335,8,Hit
+Pushpa 177,Action,Sukumar,Allu Arjun,121,6.3,85,398824,2665193637,14146804910,7,Hit
+Kalki 2898 AD 178,Sci-Fi,Nag Ashwin,Prabhas,201,7.1,83,393900,903671807,5554766645,8,Hit
+RRR 179,Action,S S Rajamouli,NTR Ram Charan,150,6.8,50,287930,3892128224,6194620331,1,Average
+Pathaan 180,Action,Siddharth Anand,Shah Rukh Khan,100,5.5,65,367372,4467348980,12383812208,10,Hit
+Animal 181,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,167,6.6,74,488182,4388589117,2044924157,10,Flop
+3 Idiots 182,Comedy,Rajkumar Hirani,Aamir Khan,197,6.8,65,182131,5837745253,676538349,2,Flop
+Drishyam 2 183,Thriller,Abhishek Pathak,Ajay Devgn,165,7.7,55,132323,3939295876,9760417808,1,Hit
+Animal 184,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,198,5.6,62,31985,2386454816,1780674712,10,Flop
+Kalki 2898 AD 185,Sci-Fi,Nag Ashwin,Prabhas,178,9.0,54,245808,2403048869,10471176865,5,Hit
+Bajrangi Bhaijaan 186,Drama,Kabir Khan,Salman Khan,176,8.3,94,195923,4618621296,10424839587,8,Hit
+Jawan 187,Action,Atlee,Shah Rukh Khan,107,6.8,67,97035,1050678478,3787742551,8,Hit
+Lagaan 188,Drama,Ashutosh Gowariker,Aamir Khan,204,8.6,71,58737,5960035226,5494354611,8,Flop
+PK 189,Comedy,Rajkumar Hirani,Aamir Khan,104,6.2,91,298501,1221894598,2381502541,2,Average
+3 Idiots 190,Comedy,Rajkumar Hirani,Aamir Khan,202,6.0,95,300932,5577013610,1396288490,1,Flop
+Animal 191,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,174,8.2,68,446257,1754069699,951572015,5,Flop
+3 Idiots 192,Comedy,Rajkumar Hirani,Aamir Khan,115,7.6,59,182639,1661959378,7279773946,2,Hit
+Baahubali 2 193,Fantasy,S S Rajamouli,Prabhas,105,7.7,58,32500,3721142535,5071545413,7,Average
+Pushpa 194,Action,Sukumar,Allu Arjun,193,7.5,75,121650,5158480706,9341776915,6,Average
+3 Idiots 195,Comedy,Rajkumar Hirani,Aamir Khan,122,8.9,58,60880,3349593975,3963628185,12,Average
+Baahubali 2 196,Fantasy,S S Rajamouli,Prabhas,114,7.8,52,24217,4821773197,4383296404,8,Flop
+Bajrangi Bhaijaan 197,Drama,Kabir Khan,Salman Khan,104,6.4,53,50060,3478544941,2615664067,12,Flop
+Jawan 198,Action,Atlee,Shah Rukh Khan,120,6.0,89,252841,2413938633,3587956266,2,Average
+Pathaan 199,Action,Siddharth Anand,Shah Rukh Khan,172,8.4,88,235056,2434378764,14243905465,8,Hit
+Gully Boy 200,Drama,Zoya Akhtar,Ranveer Singh,174,8.2,78,258550,1878227839,9153300795,1,Hit
+Bajrangi Bhaijaan 201,Drama,Kabir Khan,Salman Khan,135,7.3,86,484125,1929564484,7652106668,12,Hit
+Animal 202,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,162,6.5,54,251225,5588226176,14702389188,9,Hit
+Jawan 203,Action,Atlee,Shah Rukh Khan,155,8.7,67,13142,3240581060,9768323854,8,Hit
+Drishyam 2 204,Thriller,Abhishek Pathak,Ajay Devgn,148,6.0,82,362172,2344190201,2189469829,11,Flop
+Bajrangi Bhaijaan 205,Drama,Kabir Khan,Salman Khan,182,6.2,55,338251,3027350911,11120425906,6,Hit
+3 Idiots 206,Comedy,Rajkumar Hirani,Aamir Khan,145,7.9,92,143896,2640613596,10307787164,4,Hit
+KGF Chapter 2 207,Action,Prashanth Neel,Yash,161,6.5,51,116075,3852689875,12300677502,4,Hit
+Kalki 2898 AD 208,Sci-Fi,Nag Ashwin,Prabhas,152,7.7,89,433054,4109283760,7609030328,6,Average
+Bajrangi Bhaijaan 209,Drama,Kabir Khan,Salman Khan,118,7.7,54,249665,4692436577,2638817035,9,Flop
+Gully Boy 210,Drama,Zoya Akhtar,Ranveer Singh,195,5.5,67,180629,2025380169,8891042597,4,Hit
+Pathaan 211,Action,Siddharth Anand,Shah Rukh Khan,155,7.8,69,428311,2585191645,5945017099,3,Hit
+3 Idiots 212,Comedy,Rajkumar Hirani,Aamir Khan,163,8.6,62,299922,3704457683,9444073075,12,Hit
+Lagaan 213,Drama,Ashutosh Gowariker,Aamir Khan,163,5.6,72,61014,3065561818,11956527606,4,Hit
+Animal 214,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,108,6.1,81,97650,4623485501,2097867807,2,Flop
+Lagaan 215,Drama,Ashutosh Gowariker,Aamir Khan,114,8.7,56,405873,473417176,2046843310,11,Hit
+Pathaan 216,Action,Siddharth Anand,Shah Rukh Khan,183,6.0,94,71120,4030436390,9593895198,5,Hit
+Dangal 217,Drama,Nitesh Tiwari,Aamir Khan,102,8.3,66,114072,3339477642,1391530381,7,Flop
+Lagaan 218,Drama,Ashutosh Gowariker,Aamir Khan,141,6.4,65,330006,3837076766,1803485442,1,Flop
+Gully Boy 219,Drama,Zoya Akhtar,Ranveer Singh,104,9.0,86,148671,2562721238,6976479430,11,Hit
+Jawan 220,Action,Atlee,Shah Rukh Khan,135,8.3,93,31883,1969857200,3106733236,8,Average
+Bajrangi Bhaijaan 221,Drama,Kabir Khan,Salman Khan,119,5.5,77,108354,4359385460,3786936342,10,Flop
+Gully Boy 222,Drama,Zoya Akhtar,Ranveer Singh,128,7.9,75,215588,5279684132,13430621103,10,Hit
+Animal 223,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,167,7.2,68,42547,487236939,5160394827,7,Hit
+Kalki 2898 AD 224,Sci-Fi,Nag Ashwin,Prabhas,171,5.7,55,92990,2432596590,642622569,1,Flop
+Baahubali 2 225,Fantasy,S S Rajamouli,Prabhas,127,8.6,87,71060,665706446,7714631489,5,Hit
+Gully Boy 226,Drama,Zoya Akhtar,Ranveer Singh,124,8.7,87,298643,3959680761,6340876742,1,Average
+PK 227,Comedy,Rajkumar Hirani,Aamir Khan,164,7.6,83,233226,3603902132,13048332350,11,Hit
+Drishyam 2 228,Thriller,Abhishek Pathak,Ajay Devgn,108,7.7,69,406994,3568900332,11536168614,4,Hit
+Bajrangi Bhaijaan 229,Drama,Kabir Khan,Salman Khan,114,5.8,58,104314,3712052074,6862034256,1,Average
+Dangal 230,Drama,Nitesh Tiwari,Aamir Khan,193,6.1,66,351116,2459192108,4011773424,5,Average
+Pushpa 231,Action,Sukumar,Allu Arjun,150,7.7,88,409318,1505362471,3169092198,11,Hit
+Baahubali 2 232,Fantasy,S S Rajamouli,Prabhas,133,7.3,72,468878,5636005912,1568331211,2,Flop
+Kalki 2898 AD 233,Sci-Fi,Nag Ashwin,Prabhas,158,7.1,62,110794,1509845103,6902689915,11,Hit
+Baahubali 2 234,Fantasy,S S Rajamouli,Prabhas,135,6.6,57,52172,1037888107,6726418280,4,Hit
+Dangal 235,Drama,Nitesh Tiwari,Aamir Khan,187,6.8,58,145577,3474044380,8626179125,2,Hit
+Pathaan 236,Action,Siddharth Anand,Shah Rukh Khan,200,5.5,83,473259,3221721150,13555411110,9,Hit
+KGF Chapter 2 237,Action,Prashanth Neel,Yash,120,8.4,52,427932,2093760721,7059986084,9,Hit
+Lagaan 238,Drama,Ashutosh Gowariker,Aamir Khan,196,6.4,57,409910,3445665154,7302548334,10,Hit
+3 Idiots 239,Comedy,Rajkumar Hirani,Aamir Khan,160,6.1,90,335397,5354550448,10970732446,2,Hit
+PK 240,Comedy,Rajkumar Hirani,Aamir Khan,152,8.5,76,174792,1902628112,7083345377,3,Hit
+Dangal 241,Drama,Nitesh Tiwari,Aamir Khan,189,6.3,61,57990,5227044727,2925881008,11,Flop
+Pathaan 242,Action,Siddharth Anand,Shah Rukh Khan,206,5.8,53,14379,1608783081,11634831297,8,Hit
+Animal 243,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,154,6.3,51,34883,1854613329,749859440,5,Flop
+Kalki 2898 AD 244,Sci-Fi,Nag Ashwin,Prabhas,101,7.8,63,422847,3650593646,11439819738,9,Hit
+Kalki 2898 AD 245,Sci-Fi,Nag Ashwin,Prabhas,129,9.0,65,323763,3473626596,6876359678,1,Average
+3 Idiots 246,Comedy,Rajkumar Hirani,Aamir Khan,174,8.1,81,107573,5075362100,10292107538,9,Hit
+Kalki 2898 AD 247,Sci-Fi,Nag Ashwin,Prabhas,191,7.0,75,416108,5927683622,12470229930,12,Hit
+Pushpa 248,Action,Sukumar,Allu Arjun,196,6.5,91,218565,3065834209,2024200150,4,Flop
+3 Idiots 249,Comedy,Rajkumar Hirani,Aamir Khan,119,6.9,62,392069,2973870254,14679163432,10,Hit
+RRR 250,Action,S S Rajamouli,NTR Ram Charan,185,6.5,85,62573,2596105429,11001801737,10,Hit
+Baahubali 2 251,Fantasy,S S Rajamouli,Prabhas,199,6.6,52,225899,2865363729,1694191775,11,Flop
+KGF Chapter 2 252,Action,Prashanth Neel,Yash,167,7.6,57,423953,3571275657,1854700000,2,Flop
+KGF Chapter 2 253,Action,Prashanth Neel,Yash,208,5.5,72,423051,807997456,2781102168,6,Hit
+3 Idiots 254,Comedy,Rajkumar Hirani,Aamir Khan,133,7.9,64,419482,2831901561,7316617406,11,Hit
+Bajrangi Bhaijaan 255,Drama,Kabir Khan,Salman Khan,194,5.5,54,400446,4295866371,5512927232,11,Average
+Gully Boy 256,Drama,Zoya Akhtar,Ranveer Singh,124,7.5,75,139164,4611488303,8197522033,3,Average
+Drishyam 2 257,Thriller,Abhishek Pathak,Ajay Devgn,159,7.3,91,32331,3806275516,10292417394,6,Hit
+Lagaan 258,Drama,Ashutosh Gowariker,Aamir Khan,129,6.6,50,276947,4089908476,3780718790,8,Flop
+3 Idiots 259,Comedy,Rajkumar Hirani,Aamir Khan,196,8.7,85,316357,4469217512,2612806129,10,Flop
+Animal 260,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,118,6.0,50,181992,5955858703,2935987917,10,Flop
+Bajrangi Bhaijaan 261,Drama,Kabir Khan,Salman Khan,199,6.7,79,42142,1425748256,10405351788,8,Hit
+Kalki 2898 AD 262,Sci-Fi,Nag Ashwin,Prabhas,114,8.2,86,72402,5456584632,8437864925,12,Average
+3 Idiots 263,Comedy,Rajkumar Hirani,Aamir Khan,159,6.5,78,322490,3169716856,13538910958,1,Hit
+Drishyam 2 264,Thriller,Abhishek Pathak,Ajay Devgn,189,5.9,87,146603,5759053453,520880069,2,Flop
+Drishyam 2 265,Thriller,Abhishek Pathak,Ajay Devgn,186,7.7,69,327385,2417098186,1757726119,7,Flop
+Bajrangi Bhaijaan 266,Drama,Kabir Khan,Salman Khan,131,6.0,54,289698,5062203670,6628796814,8,Average
+3 Idiots 267,Comedy,Rajkumar Hirani,Aamir Khan,169,8.2,80,191694,3127586922,10622291203,9,Hit
+PK 268,Comedy,Rajkumar Hirani,Aamir Khan,129,6.3,54,397942,3276715525,2312120882,7,Flop
+Dangal 269,Drama,Nitesh Tiwari,Aamir Khan,196,7.8,52,369049,5146027501,12160426548,10,Hit
+Dangal 270,Drama,Nitesh Tiwari,Aamir Khan,148,5.9,82,438361,1489242963,2205141930,3,Average
+Pathaan 271,Action,Siddharth Anand,Shah Rukh Khan,202,6.9,94,294932,1377825244,13280825036,3,Hit
+Lagaan 272,Drama,Ashutosh Gowariker,Aamir Khan,149,7.6,86,169715,3330498814,5742192642,8,Average
+Bajrangi Bhaijaan 273,Drama,Kabir Khan,Salman Khan,134,6.4,70,27732,3634878028,13162656739,12,Hit
+3 Idiots 274,Comedy,Rajkumar Hirani,Aamir Khan,135,8.2,57,496894,5272134287,13263619141,6,Hit
+RRR 275,Action,S S Rajamouli,NTR Ram Charan,190,7.6,77,373784,889548707,6163308503,5,Hit
+Jawan 276,Action,Atlee,Shah Rukh Khan,100,8.5,50,68635,1524239809,13118607160,2,Hit
+Dangal 277,Drama,Nitesh Tiwari,Aamir Khan,157,8.3,80,115057,2473095995,12972934039,12,Hit
+Kalki 2898 AD 278,Sci-Fi,Nag Ashwin,Prabhas,101,8.2,80,372648,3337275816,5907649010,7,Average
+Pushpa 279,Action,Sukumar,Allu Arjun,171,6.7,65,183517,259181028,14642650046,5,Hit
+Drishyam 2 280,Thriller,Abhishek Pathak,Ajay Devgn,188,6.9,77,495020,4611587399,545568108,5,Flop
+Drishyam 2 281,Thriller,Abhishek Pathak,Ajay Devgn,126,7.4,72,347188,5386146846,6272526551,1,Average
+3 Idiots 282,Comedy,Rajkumar Hirani,Aamir Khan,192,8.4,88,354496,1381640562,4825738022,11,Hit
+KGF Chapter 2 283,Action,Prashanth Neel,Yash,130,7.2,55,481062,98565271,13341110682,12,Hit
+Pathaan 284,Action,Siddharth Anand,Shah Rukh Khan,199,5.8,79,59824,3620363965,2545805235,2,Flop
+Baahubali 2 285,Fantasy,S S Rajamouli,Prabhas,174,8.8,84,91799,1070109835,3346154626,4,Hit
+Bajrangi Bhaijaan 286,Drama,Kabir Khan,Salman Khan,108,7.4,52,42603,1761438501,12450910338,11,Hit
+Kalki 2898 AD 287,Sci-Fi,Nag Ashwin,Prabhas,170,7.9,95,207277,5185155118,1424259884,5,Flop
+Pushpa 288,Action,Sukumar,Allu Arjun,190,5.8,71,173704,5280373767,11175302934,10,Hit
+3 Idiots 289,Comedy,Rajkumar Hirani,Aamir Khan,154,6.6,70,73492,4955648934,12599554907,3,Hit
+Bajrangi Bhaijaan 290,Drama,Kabir Khan,Salman Khan,181,6.0,68,489464,5235863727,10315841941,4,Average
+RRR 291,Action,S S Rajamouli,NTR Ram Charan,106,8.9,68,463501,4828237121,4033258789,2,Flop
+PK 292,Comedy,Rajkumar Hirani,Aamir Khan,162,8.8,69,116082,57166634,3185960832,11,Hit
+PK 293,Comedy,Rajkumar Hirani,Aamir Khan,162,8.7,74,121650,2048888509,11297034056,9,Hit
+PK 294,Comedy,Rajkumar Hirani,Aamir Khan,171,6.6,83,110602,5341016469,4776807850,9,Flop
+Pathaan 295,Action,Siddharth Anand,Shah Rukh Khan,199,8.3,66,392914,3905953458,712276331,10,Flop
+Lagaan 296,Drama,Ashutosh Gowariker,Aamir Khan,125,7.7,65,100714,4976683967,6261637634,2,Average
+Animal 297,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,185,6.1,71,185049,1528919288,9949813043,11,Hit
+KGF Chapter 2 298,Action,Prashanth Neel,Yash,136,7.3,81,287888,1682817513,3919922962,4,Hit
+PK 299,Comedy,Rajkumar Hirani,Aamir Khan,203,6.1,79,187797,5451593207,8996750164,3,Average
+Drishyam 2 300,Thriller,Abhishek Pathak,Ajay Devgn,135,7.0,80,223835,800234646,1796398283,11,Hit
+Baahubali 2 301,Fantasy,S S Rajamouli,Prabhas,119,6.0,93,126959,333583976,14130124706,4,Hit
+Jawan 302,Action,Atlee,Shah Rukh Khan,185,6.8,61,433874,5046849430,4253132065,3,Flop
+Animal 303,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,186,7.1,62,277949,3337569023,4619156608,3,Average
+KGF Chapter 2 304,Action,Prashanth Neel,Yash,131,5.6,90,448764,5654510869,4798760235,12,Flop
+Dangal 305,Drama,Nitesh Tiwari,Aamir Khan,148,6.8,61,257174,1212116658,5364299675,9,Hit
+3 Idiots 306,Comedy,Rajkumar Hirani,Aamir Khan,120,8.5,80,414955,1492684572,5454691155,2,Hit
+Drishyam 2 307,Thriller,Abhishek Pathak,Ajay Devgn,151,7.2,82,456884,4364165985,3024958205,8,Flop
+Dangal 308,Drama,Nitesh Tiwari,Aamir Khan,188,6.1,79,375602,1812578404,4690996879,6,Hit
+Dangal 309,Drama,Nitesh Tiwari,Aamir Khan,206,5.7,58,470371,4711746730,1755279249,4,Flop
+Jawan 310,Action,Atlee,Shah Rukh Khan,193,6.8,94,447072,5635014709,167334012,6,Flop
+Animal 311,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,169,8.4,81,326980,2153768265,880909656,1,Flop
+RRR 312,Action,S S Rajamouli,NTR Ram Charan,104,8.5,59,272512,606598762,10945206189,4,Hit
+Pathaan 313,Action,Siddharth Anand,Shah Rukh Khan,115,6.7,86,162390,4968887478,7355866944,3,Average
+Drishyam 2 314,Thriller,Abhishek Pathak,Ajay Devgn,120,8.8,67,112672,5658238593,10341169197,6,Average
+Pushpa 315,Action,Sukumar,Allu Arjun,115,7.0,55,14118,3385475813,5655662992,9,Average
+Lagaan 316,Drama,Ashutosh Gowariker,Aamir Khan,151,6.3,79,231941,5137600649,9829342483,1,Average
+Pushpa 317,Action,Sukumar,Allu Arjun,183,5.8,61,401915,3862110681,8148617227,10,Hit
+Animal 318,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,145,8.3,85,278025,2242491705,7445019082,1,Hit
+Baahubali 2 319,Fantasy,S S Rajamouli,Prabhas,164,8.5,80,78388,2216468639,2767006646,3,Average
+Bajrangi Bhaijaan 320,Drama,Kabir Khan,Salman Khan,109,6.0,85,336249,458168861,12605126551,12,Hit
+Drishyam 2 321,Thriller,Abhishek Pathak,Ajay Devgn,109,7.3,57,199903,5144774868,8720803122,9,Average
+Lagaan 322,Drama,Ashutosh Gowariker,Aamir Khan,124,8.1,94,468008,4607454157,3692955038,8,Flop
+RRR 323,Action,S S Rajamouli,NTR Ram Charan,140,7.0,77,495093,4640278160,13224712665,4,Hit
+3 Idiots 324,Comedy,Rajkumar Hirani,Aamir Khan,139,8.4,85,236499,4262592472,1685657872,3,Flop
+Dangal 325,Drama,Nitesh Tiwari,Aamir Khan,205,6.0,50,19808,4800785965,9051156116,7,Average
+Lagaan 326,Drama,Ashutosh Gowariker,Aamir Khan,191,7.9,72,391264,3983036978,9056169288,9,Hit
+Dangal 327,Drama,Nitesh Tiwari,Aamir Khan,108,8.3,75,130856,3469695114,10150226660,3,Hit
+Dangal 328,Drama,Nitesh Tiwari,Aamir Khan,142,5.6,81,150007,5043214808,8282505683,7,Average
+Drishyam 2 329,Thriller,Abhishek Pathak,Ajay Devgn,120,6.4,70,224948,2043911646,3155804959,5,Average
+Drishyam 2 330,Thriller,Abhishek Pathak,Ajay Devgn,199,7.0,52,400171,1679875626,9013737822,8,Hit
+Baahubali 2 331,Fantasy,S S Rajamouli,Prabhas,162,7.1,65,59539,4703066048,13513074123,5,Hit
+Dangal 332,Drama,Nitesh Tiwari,Aamir Khan,183,7.9,79,168409,3342030452,7656800346,4,Hit
+Drishyam 2 333,Thriller,Abhishek Pathak,Ajay Devgn,141,8.2,89,172939,527824742,5928087567,7,Hit
+Drishyam 2 334,Thriller,Abhishek Pathak,Ajay Devgn,198,5.8,83,100257,1268681736,1182140630,4,Flop
+Gully Boy 335,Drama,Zoya Akhtar,Ranveer Singh,170,7.8,91,216934,2112953207,2198529717,4,Average
+Lagaan 336,Drama,Ashutosh Gowariker,Aamir Khan,114,8.8,91,425655,4859075681,11298008896,7,Hit
+Baahubali 2 337,Fantasy,S S Rajamouli,Prabhas,179,7.9,78,367226,332259475,12636135043,3,Hit
+Baahubali 2 338,Fantasy,S S Rajamouli,Prabhas,149,6.8,50,282297,499267033,2668107789,8,Hit
+Gully Boy 339,Drama,Zoya Akhtar,Ranveer Singh,210,8.8,62,448683,5574634196,1573654636,7,Flop
+Drishyam 2 340,Thriller,Abhishek Pathak,Ajay Devgn,135,7.9,81,315090,544522609,6617507506,11,Hit
+PK 341,Comedy,Rajkumar Hirani,Aamir Khan,165,7.7,94,357868,850696810,7087947868,1,Hit
+Drishyam 2 342,Thriller,Abhishek Pathak,Ajay Devgn,181,9.0,83,425498,2787230518,9000315936,5,Hit
+Bajrangi Bhaijaan 343,Drama,Kabir Khan,Salman Khan,119,7.3,68,100849,603051962,1495293097,5,Hit
+Kalki 2898 AD 344,Sci-Fi,Nag Ashwin,Prabhas,113,7.8,50,100626,4049807575,12049688304,8,Hit
+Pathaan 345,Action,Siddharth Anand,Shah Rukh Khan,136,8.4,73,100455,3443887747,14506352832,5,Hit
+Bajrangi Bhaijaan 346,Drama,Kabir Khan,Salman Khan,162,7.1,68,58938,180058305,3139022560,3,Hit
+Gully Boy 347,Drama,Zoya Akhtar,Ranveer Singh,118,6.6,95,154503,1073975402,10842730141,10,Hit
+Jawan 348,Action,Atlee,Shah Rukh Khan,151,7.5,65,66616,4687678072,13304489517,7,Hit
+Gully Boy 349,Drama,Zoya Akhtar,Ranveer Singh,186,7.7,92,188045,5368421372,10422626213,1,Average
+Animal 350,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,116,7.1,61,142131,630936734,11200555651,2,Hit
+Baahubali 2 351,Fantasy,S S Rajamouli,Prabhas,114,6.8,53,256908,926938728,4292863721,8,Hit
+3 Idiots 352,Comedy,Rajkumar Hirani,Aamir Khan,113,6.6,90,472695,524724500,4409224642,7,Hit
+Kalki 2898 AD 353,Sci-Fi,Nag Ashwin,Prabhas,110,7.9,59,419848,1473071706,2451709145,9,Average
+PK 354,Comedy,Rajkumar Hirani,Aamir Khan,112,5.6,87,405642,3655004450,10572519685,9,Hit
+3 Idiots 355,Comedy,Rajkumar Hirani,Aamir Khan,200,5.7,56,371234,3466117996,4929650690,10,Average
+Pathaan 356,Action,Siddharth Anand,Shah Rukh Khan,122,8.0,94,284318,3566948111,9844579358,3,Hit
+3 Idiots 357,Comedy,Rajkumar Hirani,Aamir Khan,127,8.6,78,490892,5156128624,6352160953,4,Average
+Lagaan 358,Drama,Ashutosh Gowariker,Aamir Khan,126,7.9,59,33031,3908915855,3763962365,1,Flop
+KGF Chapter 2 359,Action,Prashanth Neel,Yash,135,5.6,60,287751,1670980396,5997991446,12,Hit
+Pushpa 360,Action,Sukumar,Allu Arjun,173,8.4,61,238092,4635431852,13991900921,7,Hit
+Kalki 2898 AD 361,Sci-Fi,Nag Ashwin,Prabhas,166,8.5,92,280499,4020530748,12491916375,11,Hit
+Kalki 2898 AD 362,Sci-Fi,Nag Ashwin,Prabhas,131,7.5,82,484007,3842960555,9759827203,5,Hit
+Drishyam 2 363,Thriller,Abhishek Pathak,Ajay Devgn,131,7.5,71,480930,4030866277,13221265561,3,Hit
+Baahubali 2 364,Fantasy,S S Rajamouli,Prabhas,151,8.9,92,124881,5322482370,7781948862,6,Average
+RRR 365,Action,S S Rajamouli,NTR Ram Charan,130,5.9,94,481514,2137978810,5803764580,5,Hit
+KGF Chapter 2 366,Action,Prashanth Neel,Yash,162,6.1,67,488709,5836752414,11579856162,6,Average
+PK 367,Comedy,Rajkumar Hirani,Aamir Khan,209,5.9,87,420748,1172622907,2157869004,10,Average
+KGF Chapter 2 368,Action,Prashanth Neel,Yash,108,8.4,51,219356,1237418512,7096087493,7,Hit
+Lagaan 369,Drama,Ashutosh Gowariker,Aamir Khan,129,6.5,53,59718,3705047413,9745842942,1,Hit
+Drishyam 2 370,Thriller,Abhishek Pathak,Ajay Devgn,171,6.2,58,146700,5736687500,9808733028,10,Average
+KGF Chapter 2 371,Action,Prashanth Neel,Yash,200,6.7,74,157302,5266980737,3848237695,7,Flop
+Bajrangi Bhaijaan 372,Drama,Kabir Khan,Salman Khan,131,5.9,62,191516,3513492196,9063566019,5,Hit
+Jawan 373,Action,Atlee,Shah Rukh Khan,117,6.3,55,420087,1160665030,10070949441,12,Hit
+Kalki 2898 AD 374,Sci-Fi,Nag Ashwin,Prabhas,170,8.3,81,226712,5563469150,5126660638,7,Flop
+Lagaan 375,Drama,Ashutosh Gowariker,Aamir Khan,160,8.8,90,267206,5198639381,2571195733,1,Flop
+Dangal 376,Drama,Nitesh Tiwari,Aamir Khan,141,6.5,56,65152,3672445947,14351665710,4,Hit
+Drishyam 2 377,Thriller,Abhishek Pathak,Ajay Devgn,144,7.3,70,148380,5785211474,14663272344,1,Hit
+Lagaan 378,Drama,Ashutosh Gowariker,Aamir Khan,160,7.5,87,70655,3386423671,2521966543,6,Flop
+Drishyam 2 379,Thriller,Abhishek Pathak,Ajay Devgn,189,7.1,89,291370,2267629633,11399507953,6,Hit
+RRR 380,Action,S S Rajamouli,NTR Ram Charan,121,7.2,95,447679,2130944009,7289421700,4,Hit
+KGF Chapter 2 381,Action,Prashanth Neel,Yash,139,8.7,82,160240,574247408,2462717120,11,Hit
+Pushpa 382,Action,Sukumar,Allu Arjun,184,5.8,86,26831,90292584,11619298877,8,Hit
+Kalki 2898 AD 383,Sci-Fi,Nag Ashwin,Prabhas,129,6.4,93,443631,3366614307,7628867502,8,Hit
+Pathaan 384,Action,Siddharth Anand,Shah Rukh Khan,142,5.8,65,380586,2786109259,9400444532,12,Hit
+Animal 385,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,204,5.7,67,328666,5471495757,12888431049,6,Hit
+Kalki 2898 AD 386,Sci-Fi,Nag Ashwin,Prabhas,192,7.6,66,99432,3751106775,12085751456,2,Hit
+3 Idiots 387,Comedy,Rajkumar Hirani,Aamir Khan,208,7.2,77,110230,5724486258,1227320934,2,Flop
+Kalki 2898 AD 388,Sci-Fi,Nag Ashwin,Prabhas,115,6.0,71,176630,286341900,14833664539,3,Hit
+RRR 389,Action,S S Rajamouli,NTR Ram Charan,152,7.9,70,60345,1239190263,14148339876,3,Hit
+3 Idiots 390,Comedy,Rajkumar Hirani,Aamir Khan,192,7.8,73,195166,5864375851,4432019928,12,Flop
+Lagaan 391,Drama,Ashutosh Gowariker,Aamir Khan,151,8.1,89,239682,190839716,5786584589,9,Hit
+Baahubali 2 392,Fantasy,S S Rajamouli,Prabhas,133,7.3,66,180339,5113476778,8015302295,11,Average
+Bajrangi Bhaijaan 393,Drama,Kabir Khan,Salman Khan,202,7.1,54,191114,5379157701,12539679454,5,Hit
+Drishyam 2 394,Thriller,Abhishek Pathak,Ajay Devgn,118,7.2,76,475067,4658349066,2150857131,1,Flop
+3 Idiots 395,Comedy,Rajkumar Hirani,Aamir Khan,117,6.5,64,368985,4080372147,11982895658,7,Hit
+Kalki 2898 AD 396,Sci-Fi,Nag Ashwin,Prabhas,135,6.6,82,411041,3328227697,2180938098,4,Flop
+Kalki 2898 AD 397,Sci-Fi,Nag Ashwin,Prabhas,150,6.3,59,276584,3830671743,14011146121,9,Hit
+KGF Chapter 2 398,Action,Prashanth Neel,Yash,128,7.1,61,209594,1050251979,11870970938,3,Hit
+Gully Boy 399,Drama,Zoya Akhtar,Ranveer Singh,190,8.3,66,174896,5372060168,1785844375,7,Flop
+Animal 400,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,128,7.6,53,51955,4126511948,14038576700,5,Hit
+Gully Boy 401,Drama,Zoya Akhtar,Ranveer Singh,141,7.9,70,363530,2026097752,6700216041,11,Hit
+RRR 402,Action,S S Rajamouli,NTR Ram Charan,118,7.9,77,409702,787676085,1107844823,4,Average
+Baahubali 2 403,Fantasy,S S Rajamouli,Prabhas,131,7.8,71,333437,3768116881,1997644036,3,Flop
+Baahubali 2 404,Fantasy,S S Rajamouli,Prabhas,160,6.5,84,297470,1361519313,5802567553,6,Hit
+Bajrangi Bhaijaan 405,Drama,Kabir Khan,Salman Khan,138,6.0,69,159909,5869528652,8082057140,7,Average
+Jawan 406,Action,Atlee,Shah Rukh Khan,170,8.4,74,49580,866464270,10962928827,2,Hit
+Bajrangi Bhaijaan 407,Drama,Kabir Khan,Salman Khan,118,5.7,67,455311,2243203950,5124326870,6,Hit
+Pathaan 408,Action,Siddharth Anand,Shah Rukh Khan,118,5.8,90,304338,1888342346,10116241618,4,Hit
+Baahubali 2 409,Fantasy,S S Rajamouli,Prabhas,172,8.5,94,357009,1235216017,5844529840,12,Hit
+Lagaan 410,Drama,Ashutosh Gowariker,Aamir Khan,200,6.5,58,118056,5587068816,278215157,8,Flop
+Kalki 2898 AD 411,Sci-Fi,Nag Ashwin,Prabhas,162,7.8,64,179230,1462524698,1173960848,8,Flop
+Pathaan 412,Action,Siddharth Anand,Shah Rukh Khan,155,8.9,62,202594,4283339790,5336220604,2,Average
+Pathaan 413,Action,Siddharth Anand,Shah Rukh Khan,151,6.9,75,60242,4376392069,8030992148,6,Average
+Pathaan 414,Action,Siddharth Anand,Shah Rukh Khan,184,6.2,61,353559,1343064331,5487799428,2,Hit
+Lagaan 415,Drama,Ashutosh Gowariker,Aamir Khan,134,5.6,58,242585,2012456627,2688865059,5,Average
+3 Idiots 416,Comedy,Rajkumar Hirani,Aamir Khan,113,7.1,93,399277,3558805853,9756570864,11,Hit
+Lagaan 417,Drama,Ashutosh Gowariker,Aamir Khan,140,5.8,91,484944,1572792904,1134825408,5,Flop
+Bajrangi Bhaijaan 418,Drama,Kabir Khan,Salman Khan,210,6.6,95,216192,1485469058,11671058662,4,Hit
+Pushpa 419,Action,Sukumar,Allu Arjun,133,7.9,59,192016,1399884971,6381083425,3,Hit
+KGF Chapter 2 420,Action,Prashanth Neel,Yash,193,6.0,74,22276,4435777038,13527961078,8,Hit
+Pathaan 421,Action,Siddharth Anand,Shah Rukh Khan,119,6.9,61,372296,3763684914,11757495038,2,Hit
+KGF Chapter 2 422,Action,Prashanth Neel,Yash,113,7.9,90,421660,589150967,4944056082,11,Hit
+Bajrangi Bhaijaan 423,Drama,Kabir Khan,Salman Khan,105,8.1,67,458763,2821751916,9135301902,7,Hit
+Baahubali 2 424,Fantasy,S S Rajamouli,Prabhas,126,6.1,83,125401,5718450072,9755929747,2,Average
+Pushpa 425,Action,Sukumar,Allu Arjun,103,7.2,78,245772,1632423009,14362103043,2,Hit
+3 Idiots 426,Comedy,Rajkumar Hirani,Aamir Khan,108,8.4,78,292703,2609804643,6227674074,10,Hit
+Pushpa 427,Action,Sukumar,Allu Arjun,172,5.7,56,383319,4295989198,13263815016,5,Hit
+3 Idiots 428,Comedy,Rajkumar Hirani,Aamir Khan,159,5.6,82,220047,570551349,2964727194,2,Hit
+Dangal 429,Drama,Nitesh Tiwari,Aamir Khan,161,6.9,73,174212,5382354810,5856779022,11,Average
+Lagaan 430,Drama,Ashutosh Gowariker,Aamir Khan,204,5.6,81,489026,474244201,13148358948,11,Hit
+Gully Boy 431,Drama,Zoya Akhtar,Ranveer Singh,142,6.5,71,472151,2403041452,5907169593,3,Hit
+Baahubali 2 432,Fantasy,S S Rajamouli,Prabhas,147,8.0,78,70827,5448401876,3856633775,1,Flop
+Baahubali 2 433,Fantasy,S S Rajamouli,Prabhas,197,8.3,55,219925,5714718246,1467675897,12,Flop
+Baahubali 2 434,Fantasy,S S Rajamouli,Prabhas,108,7.2,66,51343,4663457779,9284259908,7,Average
+KGF Chapter 2 435,Action,Prashanth Neel,Yash,185,7.2,83,311493,3089804569,10356580463,9,Hit
+Pushpa 436,Action,Sukumar,Allu Arjun,120,5.7,66,474201,5992495779,10276484537,9,Average
+Drishyam 2 437,Thriller,Abhishek Pathak,Ajay Devgn,121,8.0,91,134038,3987084925,3381378295,6,Flop
+Pushpa 438,Action,Sukumar,Allu Arjun,146,8.9,60,256605,5239133382,9438505691,8,Average
+KGF Chapter 2 439,Action,Prashanth Neel,Yash,158,6.0,54,194851,2736246401,2527085954,5,Flop
+Animal 440,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,192,6.7,52,399145,1185408820,10639412745,8,Hit
+Gully Boy 441,Drama,Zoya Akhtar,Ranveer Singh,195,7.6,60,402330,3094559362,4908846788,1,Average
+PK 442,Comedy,Rajkumar Hirani,Aamir Khan,137,6.6,86,292036,4748586982,9890736469,8,Hit
+KGF Chapter 2 443,Action,Prashanth Neel,Yash,138,7.5,85,447896,3393603637,10083740658,5,Hit
+3 Idiots 444,Comedy,Rajkumar Hirani,Aamir Khan,191,7.6,79,25599,5232992893,4949965288,5,Flop
+Pathaan 445,Action,Siddharth Anand,Shah Rukh Khan,112,7.5,81,187805,5081302420,13387765218,12,Hit
+PK 446,Comedy,Rajkumar Hirani,Aamir Khan,174,7.7,70,142829,5424456587,8107274326,12,Average
+Pushpa 447,Action,Sukumar,Allu Arjun,124,8.9,86,419732,3637851169,8711362167,10,Hit
+PK 448,Comedy,Rajkumar Hirani,Aamir Khan,158,6.0,60,191043,4804271863,11728574481,10,Hit
+PK 449,Comedy,Rajkumar Hirani,Aamir Khan,112,8.7,85,182458,740561618,5292956025,5,Hit
+3 Idiots 450,Comedy,Rajkumar Hirani,Aamir Khan,134,8.1,90,467093,3760514759,11258757420,8,Hit
+KGF Chapter 2 451,Action,Prashanth Neel,Yash,120,6.0,88,471530,4865856584,13500186754,11,Hit
+Animal 452,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,107,8.2,81,226790,906795122,6991524798,7,Hit
+Bajrangi Bhaijaan 453,Drama,Kabir Khan,Salman Khan,204,8.8,81,241508,1866846808,2893572366,3,Average
+Drishyam 2 454,Thriller,Abhishek Pathak,Ajay Devgn,192,6.8,80,33113,1042910471,13754309391,1,Hit
+Animal 455,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,151,7.8,90,86100,4345312153,11520129208,5,Hit
+Lagaan 456,Drama,Ashutosh Gowariker,Aamir Khan,190,6.2,55,285172,388363286,13172794286,12,Hit
+Pathaan 457,Action,Siddharth Anand,Shah Rukh Khan,102,5.8,78,241856,1419244646,6075184651,12,Hit
+Animal 458,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,172,7.4,92,385729,334491420,9034939738,5,Hit
+RRR 459,Action,S S Rajamouli,NTR Ram Charan,200,7.4,79,185274,5519144046,5157755437,5,Flop
+Gully Boy 460,Drama,Zoya Akhtar,Ranveer Singh,204,8.7,71,136179,5679887945,9607661444,3,Average
+RRR 461,Action,S S Rajamouli,NTR Ram Charan,181,6.2,71,243452,1352448809,7814345192,9,Hit
+Pushpa 462,Action,Sukumar,Allu Arjun,119,7.8,75,483285,4453577338,1409019666,1,Flop
+Animal 463,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,167,8.0,72,217262,2916040178,14622241166,4,Hit
+RRR 464,Action,S S Rajamouli,NTR Ram Charan,121,5.8,70,99833,2664280024,1068124457,4,Flop
+KGF Chapter 2 465,Action,Prashanth Neel,Yash,189,7.8,59,396406,3256560185,333757172,12,Flop
+Drishyam 2 466,Thriller,Abhishek Pathak,Ajay Devgn,132,6.2,69,423819,3546662557,4833796432,1,Average
+Lagaan 467,Drama,Ashutosh Gowariker,Aamir Khan,117,8.6,62,267328,2769008249,6835840732,10,Hit
+Animal 468,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,194,6.0,60,271423,5353090412,5809040762,1,Average
+Baahubali 2 469,Fantasy,S S Rajamouli,Prabhas,125,7.5,94,435512,1884551873,3421341708,1,Average
+RRR 470,Action,S S Rajamouli,NTR Ram Charan,118,8.5,54,360206,2940736943,11408550726,5,Hit
+Animal 471,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,161,7.6,66,16536,4351849004,9067791702,6,Hit
+Dangal 472,Drama,Nitesh Tiwari,Aamir Khan,205,7.2,90,86631,1629480315,13760128300,9,Hit
+Kalki 2898 AD 473,Sci-Fi,Nag Ashwin,Prabhas,166,8.2,50,354878,3345981778,5953995868,1,Average
+Gully Boy 474,Drama,Zoya Akhtar,Ranveer Singh,170,5.8,74,466354,363832070,6612910385,3,Hit
+Gully Boy 475,Drama,Zoya Akhtar,Ranveer Singh,148,6.4,52,365903,5245435076,3202589458,2,Flop
+Bajrangi Bhaijaan 476,Drama,Kabir Khan,Salman Khan,190,7.8,65,371302,654907311,456075019,1,Flop
+Gully Boy 477,Drama,Zoya Akhtar,Ranveer Singh,146,7.7,60,207735,4064218093,4818935883,5,Average
+Gully Boy 478,Drama,Zoya Akhtar,Ranveer Singh,122,8.6,91,449412,391166822,2730679916,1,Hit
+PK 479,Comedy,Rajkumar Hirani,Aamir Khan,167,7.2,58,65431,2036480073,10619696542,12,Hit
+Jawan 480,Action,Atlee,Shah Rukh Khan,173,8.4,53,256572,4092336238,6841208932,4,Average
+3 Idiots 481,Comedy,Rajkumar Hirani,Aamir Khan,190,8.1,58,418324,93019389,7738527061,12,Hit
+RRR 482,Action,S S Rajamouli,NTR Ram Charan,137,9.0,91,366597,4638619261,4661720645,3,Average
+PK 483,Comedy,Rajkumar Hirani,Aamir Khan,145,8.7,92,376867,4870269930,8878591401,3,Average
+Bajrangi Bhaijaan 484,Drama,Kabir Khan,Salman Khan,210,8.9,57,365454,2645825665,14735371959,1,Hit
+Gully Boy 485,Drama,Zoya Akhtar,Ranveer Singh,108,6.8,67,471991,4986945215,14749783298,7,Hit
+KGF Chapter 2 486,Action,Prashanth Neel,Yash,154,9.0,64,353424,2729928547,13066170261,7,Hit
+Animal 487,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,122,6.5,80,146459,3361933913,11167110212,2,Hit
+Jawan 488,Action,Atlee,Shah Rukh Khan,124,6.3,55,18494,766944358,5643385993,8,Hit
+Gully Boy 489,Drama,Zoya Akhtar,Ranveer Singh,124,8.7,51,250708,4750806704,9409855036,1,Average
+Bajrangi Bhaijaan 490,Drama,Kabir Khan,Salman Khan,186,8.0,74,293316,1162670648,221966795,7,Flop
+Lagaan 491,Drama,Ashutosh Gowariker,Aamir Khan,114,7.3,75,67676,3485467753,4489961989,3,Average
+Dangal 492,Drama,Nitesh Tiwari,Aamir Khan,164,7.7,93,194677,301359492,6275283521,1,Hit
+Jawan 493,Action,Atlee,Shah Rukh Khan,194,6.4,86,23978,4916348943,2755893911,9,Flop
+Jawan 494,Action,Atlee,Shah Rukh Khan,123,8.4,94,15623,4015824554,3229281746,4,Flop
+Animal 495,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,138,5.6,62,466715,2901789372,8985499070,10,Hit
+Kalki 2898 AD 496,Sci-Fi,Nag Ashwin,Prabhas,206,5.7,65,334631,4453237125,7297530087,9,Average
+Lagaan 497,Drama,Ashutosh Gowariker,Aamir Khan,114,5.6,71,468461,5086971333,10230625077,7,Hit
+3 Idiots 498,Comedy,Rajkumar Hirani,Aamir Khan,163,7.6,91,422032,4867674615,12909527706,8,Hit
+Pathaan 499,Action,Siddharth Anand,Shah Rukh Khan,206,5.8,50,327285,2912282705,1907617672,1,Flop
+RRR 500,Action,S S Rajamouli,NTR Ram Charan,110,8.6,66,449222,4223783479,9235433799,7,Hit
+Baahubali 2 501,Fantasy,S S Rajamouli,Prabhas,186,7.1,58,97843,2014273957,872264265,6,Flop
+Gully Boy 502,Drama,Zoya Akhtar,Ranveer Singh,133,6.5,93,150835,316324135,2089043211,10,Hit
+3 Idiots 503,Comedy,Rajkumar Hirani,Aamir Khan,120,7.7,52,496208,2093988782,917338240,8,Flop
+RRR 504,Action,S S Rajamouli,NTR Ram Charan,112,9.0,79,273478,2897292924,4655852204,1,Average
+Pathaan 505,Action,Siddharth Anand,Shah Rukh Khan,198,6.6,60,292599,5264521847,1092308011,2,Flop
+Dangal 506,Drama,Nitesh Tiwari,Aamir Khan,133,6.6,77,139769,3910048674,1063037559,8,Flop
+Drishyam 2 507,Thriller,Abhishek Pathak,Ajay Devgn,149,7.6,70,191285,1282082482,661191524,12,Flop
+3 Idiots 508,Comedy,Rajkumar Hirani,Aamir Khan,184,8.1,72,39420,1121943354,9633987915,7,Hit
+Pushpa 509,Action,Sukumar,Allu Arjun,167,8.2,69,38196,3249941793,12465034627,9,Hit
+Baahubali 2 510,Fantasy,S S Rajamouli,Prabhas,143,8.8,67,247135,2582135425,800955432,5,Flop
+Lagaan 511,Drama,Ashutosh Gowariker,Aamir Khan,142,6.0,71,81101,3412446705,1850917552,11,Flop
+KGF Chapter 2 512,Action,Prashanth Neel,Yash,195,8.9,52,103383,1812338563,2844679542,11,Average
+Drishyam 2 513,Thriller,Abhishek Pathak,Ajay Devgn,176,5.7,63,40184,1978692791,9335159518,9,Hit
+RRR 514,Action,S S Rajamouli,NTR Ram Charan,156,5.5,66,299739,2311638492,12516539659,10,Hit
+Pathaan 515,Action,Siddharth Anand,Shah Rukh Khan,144,6.8,70,105613,5660225377,3558068182,10,Flop
+Pathaan 516,Action,Siddharth Anand,Shah Rukh Khan,155,6.6,51,302435,1255223731,10739826154,5,Hit
+RRR 517,Action,S S Rajamouli,NTR Ram Charan,171,7.9,94,385574,65625781,4628119907,1,Hit
+Drishyam 2 518,Thriller,Abhishek Pathak,Ajay Devgn,208,7.2,66,146800,5064454394,3853708839,10,Flop
+Bajrangi Bhaijaan 519,Drama,Kabir Khan,Salman Khan,210,6.9,59,422296,4981156833,12752905954,11,Hit
+Lagaan 520,Drama,Ashutosh Gowariker,Aamir Khan,160,7.9,92,496362,834066219,11884181125,5,Hit
+Dangal 521,Drama,Nitesh Tiwari,Aamir Khan,138,8.3,91,168605,369047275,14242189499,7,Hit
+Baahubali 2 522,Fantasy,S S Rajamouli,Prabhas,208,8.7,84,371404,4833321549,6225544717,6,Average
+Kalki 2898 AD 523,Sci-Fi,Nag Ashwin,Prabhas,144,7.0,57,126024,5382289719,2916521973,2,Flop
+Dangal 524,Drama,Nitesh Tiwari,Aamir Khan,187,8.2,94,233010,3054176222,11949649003,1,Hit
+Pushpa 525,Action,Sukumar,Allu Arjun,162,8.3,90,464457,5566771309,11000769671,9,Average
+Kalki 2898 AD 526,Sci-Fi,Nag Ashwin,Prabhas,185,8.0,56,411205,2861981366,9126413588,4,Hit
+KGF Chapter 2 527,Action,Prashanth Neel,Yash,183,5.9,50,361815,2475140204,9151887567,12,Hit
+Animal 528,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,123,5.7,51,91313,4767836856,13780393873,6,Hit
+3 Idiots 529,Comedy,Rajkumar Hirani,Aamir Khan,182,7.2,69,110649,1193144595,12060636804,11,Hit
+Bajrangi Bhaijaan 530,Drama,Kabir Khan,Salman Khan,128,8.1,93,473276,2884067403,7094690706,12,Hit
+Baahubali 2 531,Fantasy,S S Rajamouli,Prabhas,126,7.6,90,432708,5974077701,8213116592,8,Average
+PK 532,Comedy,Rajkumar Hirani,Aamir Khan,209,7.1,60,337286,3944697857,11490435002,5,Hit
+Animal 533,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,202,6.3,65,415200,4299469475,12592213990,1,Hit
+Gully Boy 534,Drama,Zoya Akhtar,Ranveer Singh,188,7.6,58,427458,3881436997,11181100156,11,Hit
+Pushpa 535,Action,Sukumar,Allu Arjun,197,6.9,82,342971,1617483619,7982861106,10,Hit
+KGF Chapter 2 536,Action,Prashanth Neel,Yash,178,5.5,62,92199,761746212,14227357931,10,Hit
+Kalki 2898 AD 537,Sci-Fi,Nag Ashwin,Prabhas,194,5.9,74,99043,1359189065,5077511779,9,Hit
+Jawan 538,Action,Atlee,Shah Rukh Khan,141,5.9,72,497627,2257960023,6201610028,12,Hit
+Pushpa 539,Action,Sukumar,Allu Arjun,126,6.6,52,164351,3947591499,7175441523,6,Average
+Drishyam 2 540,Thriller,Abhishek Pathak,Ajay Devgn,157,7.8,55,428093,3950614936,3916673659,1,Flop
+Baahubali 2 541,Fantasy,S S Rajamouli,Prabhas,120,7.8,54,283418,2713748636,5297238412,9,Average
+Jawan 542,Action,Atlee,Shah Rukh Khan,137,5.9,69,464485,667385303,5034193479,8,Hit
+KGF Chapter 2 543,Action,Prashanth Neel,Yash,134,5.9,60,366877,891982002,8638993425,7,Hit
+Baahubali 2 544,Fantasy,S S Rajamouli,Prabhas,168,7.0,72,56171,3573264903,2568078652,4,Flop
+RRR 545,Action,S S Rajamouli,NTR Ram Charan,137,8.9,67,70901,4699826087,2578782756,3,Flop
+RRR 546,Action,S S Rajamouli,NTR Ram Charan,110,6.7,74,236803,1359204603,13890202147,8,Hit
+Pushpa 547,Action,Sukumar,Allu Arjun,151,8.3,89,411761,2216090989,14382292261,7,Hit
+Jawan 548,Action,Atlee,Shah Rukh Khan,121,8.3,51,183253,4303534358,3706393478,2,Flop
+Pushpa 549,Action,Sukumar,Allu Arjun,206,5.9,83,471521,4068928406,12395898163,10,Hit
+Lagaan 550,Drama,Ashutosh Gowariker,Aamir Khan,108,7.7,80,46789,604472211,7539099741,6,Hit
+Bajrangi Bhaijaan 551,Drama,Kabir Khan,Salman Khan,162,5.8,84,236119,5919440552,6561421947,2,Average
+RRR 552,Action,S S Rajamouli,NTR Ram Charan,161,5.6,58,172433,2797498395,3864413857,1,Average
+Jawan 553,Action,Atlee,Shah Rukh Khan,183,6.8,89,466105,97209189,4587867663,5,Hit
+Pushpa 554,Action,Sukumar,Allu Arjun,147,7.3,83,461599,614896821,4794657095,2,Hit
+3 Idiots 555,Comedy,Rajkumar Hirani,Aamir Khan,186,7.4,84,174540,4140971019,14088417657,12,Hit
+Lagaan 556,Drama,Ashutosh Gowariker,Aamir Khan,185,8.7,78,223790,2821546503,13747435875,5,Hit
+Gully Boy 557,Drama,Zoya Akhtar,Ranveer Singh,145,6.4,72,146418,5890344545,14352181146,8,Hit
+PK 558,Comedy,Rajkumar Hirani,Aamir Khan,131,6.3,68,144558,5918845058,14731132816,7,Hit
+Pathaan 559,Action,Siddharth Anand,Shah Rukh Khan,178,7.0,69,344516,4523584846,1862128165,7,Flop
+Gully Boy 560,Drama,Zoya Akhtar,Ranveer Singh,166,8.4,85,132933,3679878592,1102992123,7,Flop
+Drishyam 2 561,Thriller,Abhishek Pathak,Ajay Devgn,182,5.6,71,266482,1181533465,8546586329,10,Hit
+Drishyam 2 562,Thriller,Abhishek Pathak,Ajay Devgn,177,6.3,76,349487,4819645391,5519991137,7,Average
+Kalki 2898 AD 563,Sci-Fi,Nag Ashwin,Prabhas,130,8.4,71,31896,272737213,8412295665,6,Hit
+3 Idiots 564,Comedy,Rajkumar Hirani,Aamir Khan,119,7.2,59,94023,3427348176,11297928497,1,Hit
+Gully Boy 565,Drama,Zoya Akhtar,Ranveer Singh,141,6.4,85,235774,3265848824,444544086,10,Flop
+Jawan 566,Action,Atlee,Shah Rukh Khan,140,7.0,77,349265,3849910532,757781000,1,Flop
+PK 567,Comedy,Rajkumar Hirani,Aamir Khan,100,6.6,71,146989,2434200126,8223017363,5,Hit
+RRR 568,Action,S S Rajamouli,NTR Ram Charan,117,8.9,82,381020,4175902542,884616987,2,Flop
+3 Idiots 569,Comedy,Rajkumar Hirani,Aamir Khan,199,5.5,67,122490,3838274835,9449263214,2,Hit
+Animal 570,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,141,7.5,52,253441,1115073611,11271412352,11,Hit
+Dangal 571,Drama,Nitesh Tiwari,Aamir Khan,149,7.7,60,291618,2346124410,11237337955,1,Hit
+3 Idiots 572,Comedy,Rajkumar Hirani,Aamir Khan,191,7.6,59,65792,3636905456,4633111911,10,Average
+Kalki 2898 AD 573,Sci-Fi,Nag Ashwin,Prabhas,106,7.9,89,322731,3166551783,7666674026,6,Hit
+Pushpa 574,Action,Sukumar,Allu Arjun,168,6.3,66,84730,2786692253,6929316172,10,Hit
+Baahubali 2 575,Fantasy,S S Rajamouli,Prabhas,194,6.4,56,337174,3441158642,14335736631,11,Hit
+Kalki 2898 AD 576,Sci-Fi,Nag Ashwin,Prabhas,205,5.6,79,349402,2770192846,776815869,2,Flop
+KGF Chapter 2 577,Action,Prashanth Neel,Yash,121,5.6,72,204103,2522055446,10957013794,2,Hit
+Kalki 2898 AD 578,Sci-Fi,Nag Ashwin,Prabhas,180,8.6,82,93310,2449149031,4462171179,1,Average
+PK 579,Comedy,Rajkumar Hirani,Aamir Khan,123,8.1,82,90363,2454192065,9742939453,10,Hit
+Jawan 580,Action,Atlee,Shah Rukh Khan,177,7.1,70,292533,3065921124,1168789839,2,Flop
+Dangal 581,Drama,Nitesh Tiwari,Aamir Khan,113,6.3,88,303961,1001883179,912766858,5,Flop
+Jawan 582,Action,Atlee,Shah Rukh Khan,185,6.6,79,304224,3436469827,5660826664,12,Average
+3 Idiots 583,Comedy,Rajkumar Hirani,Aamir Khan,129,7.8,92,314378,3434504034,11956725475,4,Hit
+Jawan 584,Action,Atlee,Shah Rukh Khan,154,5.6,57,320454,2029440547,13396830071,11,Hit
+Pushpa 585,Action,Sukumar,Allu Arjun,209,6.2,56,255899,2646458365,13679216095,3,Hit
+3 Idiots 586,Comedy,Rajkumar Hirani,Aamir Khan,102,6.5,59,26347,2736775359,9964447547,4,Hit
+Kalki 2898 AD 587,Sci-Fi,Nag Ashwin,Prabhas,122,8.4,69,91309,1779754181,13652586229,7,Hit
+Baahubali 2 588,Fantasy,S S Rajamouli,Prabhas,137,7.9,84,470517,594057995,10915363499,12,Hit
+Bajrangi Bhaijaan 589,Drama,Kabir Khan,Salman Khan,205,5.6,60,360344,476198459,12657862595,5,Hit
+RRR 590,Action,S S Rajamouli,NTR Ram Charan,169,6.0,76,402959,4139771748,2257109100,2,Flop
+Kalki 2898 AD 591,Sci-Fi,Nag Ashwin,Prabhas,127,6.2,80,440303,3257784963,6177564187,8,Average
+Kalki 2898 AD 592,Sci-Fi,Nag Ashwin,Prabhas,157,6.1,85,336929,920491789,5409439204,4,Hit
+Pushpa 593,Action,Sukumar,Allu Arjun,149,8.0,53,442072,3929389805,8115638125,2,Hit
+RRR 594,Action,S S Rajamouli,NTR Ram Charan,184,7.4,86,269373,5380473775,1048276750,6,Flop
+Gully Boy 595,Drama,Zoya Akhtar,Ranveer Singh,108,6.2,80,20782,2180251521,10361784828,3,Hit
+Dangal 596,Drama,Nitesh Tiwari,Aamir Khan,113,7.0,71,466050,1710890977,8354803459,10,Hit
+KGF Chapter 2 597,Action,Prashanth Neel,Yash,123,8.5,53,171234,4369014082,1627430168,3,Flop
+Lagaan 598,Drama,Ashutosh Gowariker,Aamir Khan,195,8.5,86,476928,2038884464,1859944851,11,Flop
+Kalki 2898 AD 599,Sci-Fi,Nag Ashwin,Prabhas,154,7.4,84,319215,3950877013,2202409815,9,Flop
+PK 600,Comedy,Rajkumar Hirani,Aamir Khan,200,6.9,51,240330,5290890117,13428264425,10,Hit
+KGF Chapter 2 601,Action,Prashanth Neel,Yash,187,8.6,67,70855,2019506620,13637327313,9,Hit
+RRR 602,Action,S S Rajamouli,NTR Ram Charan,106,8.4,52,138858,1146715467,8695754670,9,Hit
+Pushpa 603,Action,Sukumar,Allu Arjun,137,8.2,95,218549,4410447347,6833445183,9,Average
+3 Idiots 604,Comedy,Rajkumar Hirani,Aamir Khan,161,8.5,65,444157,98179807,12927795406,3,Hit
+RRR 605,Action,S S Rajamouli,NTR Ram Charan,175,6.0,74,362812,4811314636,12917950223,6,Hit
+Jawan 606,Action,Atlee,Shah Rukh Khan,180,5.6,57,259072,3067528385,1605176873,4,Flop
+PK 607,Comedy,Rajkumar Hirani,Aamir Khan,151,5.8,63,343179,3544524877,13090976433,7,Hit
+Bajrangi Bhaijaan 608,Drama,Kabir Khan,Salman Khan,104,5.8,65,146730,3693222241,10602243820,3,Hit
+Animal 609,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,191,8.5,87,232288,1889694866,13120346283,12,Hit
+Animal 610,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,199,6.5,50,333241,3919088509,3601174295,8,Flop
+Pathaan 611,Action,Siddharth Anand,Shah Rukh Khan,175,6.4,62,164546,3960530505,14864539513,6,Hit
+Kalki 2898 AD 612,Sci-Fi,Nag Ashwin,Prabhas,189,6.4,65,66469,905594494,5514574036,8,Hit
+Pathaan 613,Action,Siddharth Anand,Shah Rukh Khan,105,6.1,56,117209,2164423169,9056556181,2,Hit
+3 Idiots 614,Comedy,Rajkumar Hirani,Aamir Khan,182,7.2,52,236837,965821937,4592421701,6,Hit
+Baahubali 2 615,Fantasy,S S Rajamouli,Prabhas,202,6.3,72,396774,5275404267,2616653382,7,Flop
+Dangal 616,Drama,Nitesh Tiwari,Aamir Khan,201,6.1,94,375821,1334836739,10381672355,11,Hit
+Kalki 2898 AD 617,Sci-Fi,Nag Ashwin,Prabhas,122,6.4,81,369373,2480432856,2028831680,9,Flop
+KGF Chapter 2 618,Action,Prashanth Neel,Yash,143,6.2,85,484395,4260552282,5387216572,1,Average
+Gully Boy 619,Drama,Zoya Akhtar,Ranveer Singh,136,7.6,52,24291,2359166550,7953121928,9,Hit
+Lagaan 620,Drama,Ashutosh Gowariker,Aamir Khan,118,8.1,86,125709,1651416294,12007464935,3,Hit
+Bajrangi Bhaijaan 621,Drama,Kabir Khan,Salman Khan,160,5.5,53,480220,166082603,8719521250,6,Hit
+Pathaan 622,Action,Siddharth Anand,Shah Rukh Khan,139,8.8,52,233539,5679872541,10484727390,1,Average
+Drishyam 2 623,Thriller,Abhishek Pathak,Ajay Devgn,117,7.6,81,336402,2504242885,160263627,3,Flop
+Lagaan 624,Drama,Ashutosh Gowariker,Aamir Khan,123,8.7,80,328965,677367779,4902645007,6,Hit
+Baahubali 2 625,Fantasy,S S Rajamouli,Prabhas,128,8.1,53,83259,944420998,10887158143,6,Hit
+Baahubali 2 626,Fantasy,S S Rajamouli,Prabhas,134,7.9,53,445455,926513189,1626456361,12,Average
+Animal 627,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,205,6.1,66,197018,4123585071,7545100034,2,Average
+Drishyam 2 628,Thriller,Abhishek Pathak,Ajay Devgn,145,7.4,88,224388,1805517394,5553978206,4,Hit
+RRR 629,Action,S S Rajamouli,NTR Ram Charan,172,8.9,85,114286,4439433049,3941157844,9,Flop
+3 Idiots 630,Comedy,Rajkumar Hirani,Aamir Khan,209,5.9,54,359813,3179205002,4353559469,11,Average
+Dangal 631,Drama,Nitesh Tiwari,Aamir Khan,142,6.7,88,121964,3522105090,11760241273,10,Hit
+3 Idiots 632,Comedy,Rajkumar Hirani,Aamir Khan,129,7.3,58,275690,4925845124,6552219470,8,Average
+Pathaan 633,Action,Siddharth Anand,Shah Rukh Khan,105,6.9,58,53019,4153394675,1474933337,11,Flop
+Gully Boy 634,Drama,Zoya Akhtar,Ranveer Singh,117,9.0,55,278318,5673714449,10690847497,6,Average
+Pathaan 635,Action,Siddharth Anand,Shah Rukh Khan,180,6.7,82,190008,5888156513,10482302040,12,Average
+KGF Chapter 2 636,Action,Prashanth Neel,Yash,175,8.0,65,54829,3227703907,14693405833,6,Hit
+RRR 637,Action,S S Rajamouli,NTR Ram Charan,109,8.3,71,151118,5705999677,8556210305,10,Average
+Gully Boy 638,Drama,Zoya Akhtar,Ranveer Singh,129,6.0,93,230933,5829705926,6066131458,2,Average
+Pathaan 639,Action,Siddharth Anand,Shah Rukh Khan,118,5.9,93,169763,5274695238,1675524182,7,Flop
+Drishyam 2 640,Thriller,Abhishek Pathak,Ajay Devgn,135,7.5,73,388557,3819664095,12290760907,4,Hit
+Jawan 641,Action,Atlee,Shah Rukh Khan,180,8.4,87,347483,5107102861,5683916142,12,Average
+Drishyam 2 642,Thriller,Abhishek Pathak,Ajay Devgn,153,7.9,86,43162,302483453,11919046573,3,Hit
+Kalki 2898 AD 643,Sci-Fi,Nag Ashwin,Prabhas,185,6.7,53,387377,4066587991,7999026477,3,Average
+Drishyam 2 644,Thriller,Abhishek Pathak,Ajay Devgn,103,6.6,59,197087,5468740358,1240048906,2,Flop
+Dangal 645,Drama,Nitesh Tiwari,Aamir Khan,146,8.8,58,313832,5253592422,10745513674,3,Hit
+Pushpa 646,Action,Sukumar,Allu Arjun,198,8.6,61,493286,1762011307,8021126226,1,Hit
+Drishyam 2 647,Thriller,Abhishek Pathak,Ajay Devgn,150,6.9,88,113095,2171833070,8463642745,7,Hit
+Lagaan 648,Drama,Ashutosh Gowariker,Aamir Khan,179,6.4,73,219921,1438545436,10238534408,9,Hit
+Pathaan 649,Action,Siddharth Anand,Shah Rukh Khan,170,8.1,68,494534,1386931824,1733107205,8,Average
+Dangal 650,Drama,Nitesh Tiwari,Aamir Khan,166,7.9,50,222993,1107117668,11189087830,9,Hit
+Lagaan 651,Drama,Ashutosh Gowariker,Aamir Khan,114,7.3,81,32210,5810289846,1969432133,2,Flop
+Animal 652,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,149,7.3,80,364676,3955662117,7652822301,6,Average
+Lagaan 653,Drama,Ashutosh Gowariker,Aamir Khan,137,5.5,65,274979,5428389495,5430542291,12,Average
+Jawan 654,Action,Atlee,Shah Rukh Khan,182,7.4,64,52946,3843489766,6352961939,2,Average
+3 Idiots 655,Comedy,Rajkumar Hirani,Aamir Khan,186,7.2,55,430087,3445064393,5563962409,12,Average
+Gully Boy 656,Drama,Zoya Akhtar,Ranveer Singh,137,7.5,73,416365,1338069849,3479080930,6,Hit
+Dangal 657,Drama,Nitesh Tiwari,Aamir Khan,204,8.6,88,66464,5604023674,1663375200,1,Flop
+Jawan 658,Action,Atlee,Shah Rukh Khan,151,6.8,95,370949,1442761048,13061294293,2,Hit
+Drishyam 2 659,Thriller,Abhishek Pathak,Ajay Devgn,140,6.2,58,352332,180871861,10555011263,8,Hit
+Dangal 660,Drama,Nitesh Tiwari,Aamir Khan,165,6.7,89,494177,5970279336,6020673925,8,Average
+Baahubali 2 661,Fantasy,S S Rajamouli,Prabhas,175,6.0,68,273954,5174546516,9307225058,11,Average
+RRR 662,Action,S S Rajamouli,NTR Ram Charan,164,6.5,61,174455,4186760097,9936093316,10,Hit
+KGF Chapter 2 663,Action,Prashanth Neel,Yash,155,7.3,76,120144,1001349778,6787143899,8,Hit
+Kalki 2898 AD 664,Sci-Fi,Nag Ashwin,Prabhas,161,8.3,66,164727,4229260570,1099970693,2,Flop
+Kalki 2898 AD 665,Sci-Fi,Nag Ashwin,Prabhas,164,8.2,86,411776,2745135618,4656311588,3,Average
+Gully Boy 666,Drama,Zoya Akhtar,Ranveer Singh,136,6.1,54,189226,3188487446,12872914063,2,Hit
+KGF Chapter 2 667,Action,Prashanth Neel,Yash,210,6.0,57,118401,4541557382,1866866083,7,Flop
+Animal 668,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,186,6.7,94,232983,3611117942,13788688641,4,Hit
+RRR 669,Action,S S Rajamouli,NTR Ram Charan,195,6.6,70,357698,2223997800,9393495633,1,Hit
+Lagaan 670,Drama,Ashutosh Gowariker,Aamir Khan,205,6.8,76,325013,3629166897,14260566015,1,Hit
+Lagaan 671,Drama,Ashutosh Gowariker,Aamir Khan,129,7.6,74,265186,769491609,3195400223,10,Hit
+Pushpa 672,Action,Sukumar,Allu Arjun,185,7.2,82,229808,4645779550,13769561947,6,Hit
+Drishyam 2 673,Thriller,Abhishek Pathak,Ajay Devgn,115,7.5,72,18893,2457024770,11519252343,10,Hit
+Animal 674,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,129,7.0,68,390539,983907221,3585232711,1,Hit
+Animal 675,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,184,8.2,65,208939,2045441790,13939500200,1,Hit
+Jawan 676,Action,Atlee,Shah Rukh Khan,130,8.9,55,227206,3356327593,7373288912,5,Hit
+Lagaan 677,Drama,Ashutosh Gowariker,Aamir Khan,144,6.6,94,487790,5160498116,6968091432,9,Average
+3 Idiots 678,Comedy,Rajkumar Hirani,Aamir Khan,161,7.0,65,287984,3851070090,4013730868,7,Average
+Gully Boy 679,Drama,Zoya Akhtar,Ranveer Singh,116,5.9,79,181780,5895134009,3656685561,5,Flop
+RRR 680,Action,S S Rajamouli,NTR Ram Charan,170,5.7,72,402540,5358741751,9533039045,5,Average
+Lagaan 681,Drama,Ashutosh Gowariker,Aamir Khan,175,8.2,75,184974,5002914882,1120798829,6,Flop
+Lagaan 682,Drama,Ashutosh Gowariker,Aamir Khan,184,6.1,83,140349,489216390,697944440,7,Average
+Baahubali 2 683,Fantasy,S S Rajamouli,Prabhas,180,8.7,76,218284,5693684329,3457323320,3,Flop
+Jawan 684,Action,Atlee,Shah Rukh Khan,187,6.3,67,63303,1113697627,6660717275,2,Hit
+Kalki 2898 AD 685,Sci-Fi,Nag Ashwin,Prabhas,112,6.4,70,201933,3773557361,14069818507,7,Hit
+Animal 686,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,156,8.0,94,388189,5578149033,7542220957,4,Average
+3 Idiots 687,Comedy,Rajkumar Hirani,Aamir Khan,122,8.9,69,161234,5755331924,12375284371,11,Hit
+3 Idiots 688,Comedy,Rajkumar Hirani,Aamir Khan,101,8.3,70,376945,993005397,5328696522,12,Hit
+Baahubali 2 689,Fantasy,S S Rajamouli,Prabhas,162,8.0,73,321943,4174810282,10418312164,1,Hit
+RRR 690,Action,S S Rajamouli,NTR Ram Charan,185,6.2,82,109557,1864403640,11204603176,7,Hit
+RRR 691,Action,S S Rajamouli,NTR Ram Charan,189,6.8,59,159687,5040940397,14546843243,11,Hit
+Jawan 692,Action,Atlee,Shah Rukh Khan,141,7.1,63,393433,461767374,14855261036,12,Hit
+KGF Chapter 2 693,Action,Prashanth Neel,Yash,159,7.0,52,130024,1672253849,3615797058,2,Hit
+3 Idiots 694,Comedy,Rajkumar Hirani,Aamir Khan,147,8.2,83,88270,4242703592,13596101436,1,Hit
+Gully Boy 695,Drama,Zoya Akhtar,Ranveer Singh,100,5.8,83,337077,312747817,13713743981,6,Hit
+Bajrangi Bhaijaan 696,Drama,Kabir Khan,Salman Khan,149,8.7,80,207115,894074820,11065024490,10,Hit
+Pathaan 697,Action,Siddharth Anand,Shah Rukh Khan,151,7.9,52,149104,4277276885,1271676395,12,Flop
+Jawan 698,Action,Atlee,Shah Rukh Khan,176,8.1,83,104999,709646436,7245528826,7,Hit
+Pathaan 699,Action,Siddharth Anand,Shah Rukh Khan,171,6.5,73,454356,3332988195,14536133100,6,Hit
+Pushpa 700,Action,Sukumar,Allu Arjun,172,7.0,86,186394,718526387,2321809341,10,Hit
+Dangal 701,Drama,Nitesh Tiwari,Aamir Khan,162,7.9,52,464613,3463534957,12302122993,1,Hit
+KGF Chapter 2 702,Action,Prashanth Neel,Yash,138,7.2,56,16365,1730764016,14211158663,7,Hit
+PK 703,Comedy,Rajkumar Hirani,Aamir Khan,140,7.7,84,204218,64428368,4828411942,9,Hit
+Animal 704,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,154,8.3,85,384186,2472023137,4533631911,8,Average
+Baahubali 2 705,Fantasy,S S Rajamouli,Prabhas,169,7.4,76,370390,88466656,13842745084,3,Hit
+Kalki 2898 AD 706,Sci-Fi,Nag Ashwin,Prabhas,209,6.9,52,156944,4924640686,4535850003,7,Flop
+Bajrangi Bhaijaan 707,Drama,Kabir Khan,Salman Khan,136,7.5,71,211419,973372025,12145255154,1,Hit
+Kalki 2898 AD 708,Sci-Fi,Nag Ashwin,Prabhas,150,5.6,86,492137,3806009192,2337069068,7,Flop
+Gully Boy 709,Drama,Zoya Akhtar,Ranveer Singh,103,7.6,95,277221,2012075220,10904690867,1,Hit
+Lagaan 710,Drama,Ashutosh Gowariker,Aamir Khan,155,6.5,67,164435,2011374164,7312662867,11,Hit
+Gully Boy 711,Drama,Zoya Akhtar,Ranveer Singh,128,6.2,93,396336,5714269699,10837073269,1,Average
+KGF Chapter 2 712,Action,Prashanth Neel,Yash,176,8.8,79,243345,445914487,5423144612,4,Hit
+Animal 713,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,205,8.4,55,101287,937237557,2513276571,2,Hit
+Kalki 2898 AD 714,Sci-Fi,Nag Ashwin,Prabhas,210,7.9,63,234849,3542845126,10992169116,9,Hit
+3 Idiots 715,Comedy,Rajkumar Hirani,Aamir Khan,208,8.1,90,157323,1975585758,1977193944,10,Average
+Lagaan 716,Drama,Ashutosh Gowariker,Aamir Khan,128,8.0,71,154769,1481399330,14226468929,10,Hit
+Baahubali 2 717,Fantasy,S S Rajamouli,Prabhas,160,5.9,67,471016,943758288,5017104939,12,Hit
+Jawan 718,Action,Atlee,Shah Rukh Khan,164,7.8,80,473684,5192416404,10410018140,2,Hit
+Animal 719,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,208,6.0,90,441958,3214220055,6586461259,2,Hit
+Bajrangi Bhaijaan 720,Drama,Kabir Khan,Salman Khan,108,7.9,54,151482,1860526864,2898635036,9,Average
+KGF Chapter 2 721,Action,Prashanth Neel,Yash,204,6.5,63,302082,1150859845,1268472397,12,Average
+KGF Chapter 2 722,Action,Prashanth Neel,Yash,103,8.4,82,249915,304779161,2702820896,10,Hit
+3 Idiots 723,Comedy,Rajkumar Hirani,Aamir Khan,132,6.9,62,60000,1160374695,6604638893,1,Hit
+Bajrangi Bhaijaan 724,Drama,Kabir Khan,Salman Khan,115,8.9,88,269476,3204181702,10022956200,7,Hit
+Pushpa 725,Action,Sukumar,Allu Arjun,206,6.9,65,160401,3399226078,13262851154,7,Hit
+Bajrangi Bhaijaan 726,Drama,Kabir Khan,Salman Khan,135,6.5,70,245096,449243683,1512281285,7,Hit
+Dangal 727,Drama,Nitesh Tiwari,Aamir Khan,158,7.3,92,125166,2761658551,8932995065,7,Hit
+Drishyam 2 728,Thriller,Abhishek Pathak,Ajay Devgn,171,8.5,62,170526,4829710160,10740739588,10,Hit
+Pushpa 729,Action,Sukumar,Allu Arjun,135,5.7,67,228975,594945983,11916771235,4,Hit
+Animal 730,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,154,6.3,88,86112,2420883851,10941598502,12,Hit
+Jawan 731,Action,Atlee,Shah Rukh Khan,159,5.5,65,94396,3901365495,9860331621,1,Hit
+Bajrangi Bhaijaan 732,Drama,Kabir Khan,Salman Khan,160,7.7,81,249532,4573411033,2940124727,3,Flop
+Kalki 2898 AD 733,Sci-Fi,Nag Ashwin,Prabhas,160,7.9,73,453145,654394893,13326614482,2,Hit
+Drishyam 2 734,Thriller,Abhishek Pathak,Ajay Devgn,113,5.7,77,429249,3880463720,10888412405,8,Hit
+3 Idiots 735,Comedy,Rajkumar Hirani,Aamir Khan,193,6.6,63,265256,140331559,10092733493,9,Hit
+Lagaan 736,Drama,Ashutosh Gowariker,Aamir Khan,129,8.0,74,423813,5093270425,2167036737,12,Flop
+Pathaan 737,Action,Siddharth Anand,Shah Rukh Khan,183,6.6,75,134656,971576204,1328797905,11,Average
+Jawan 738,Action,Atlee,Shah Rukh Khan,126,7.4,56,95937,2169860005,3837380951,12,Average
+Jawan 739,Action,Atlee,Shah Rukh Khan,191,7.4,73,94051,4783639033,263507912,1,Flop
+Kalki 2898 AD 740,Sci-Fi,Nag Ashwin,Prabhas,101,6.4,89,368299,650888371,4368140577,1,Hit
+Dangal 741,Drama,Nitesh Tiwari,Aamir Khan,142,6.3,55,435340,2621887807,1999153790,9,Flop
+Lagaan 742,Drama,Ashutosh Gowariker,Aamir Khan,155,8.6,92,333873,1648930509,10024395660,6,Hit
+3 Idiots 743,Comedy,Rajkumar Hirani,Aamir Khan,200,6.2,84,92990,2612001525,500696188,4,Flop
+Jawan 744,Action,Atlee,Shah Rukh Khan,192,8.8,59,94667,2254127843,14321885921,5,Hit
+3 Idiots 745,Comedy,Rajkumar Hirani,Aamir Khan,172,5.7,85,205569,4628703519,4401718667,3,Flop
+Pushpa 746,Action,Sukumar,Allu Arjun,182,8.4,91,28718,5631642730,12798107753,3,Hit
+RRR 747,Action,S S Rajamouli,NTR Ram Charan,111,7.9,78,296016,1237183673,12555153513,12,Hit
+RRR 748,Action,S S Rajamouli,NTR Ram Charan,162,7.6,58,24485,5621619293,11734047400,3,Hit
+PK 749,Comedy,Rajkumar Hirani,Aamir Khan,179,8.9,82,470312,3887293183,14542209968,11,Hit
+Animal 750,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,185,8.2,55,225246,3367621363,11797277010,4,Hit
+3 Idiots 751,Comedy,Rajkumar Hirani,Aamir Khan,194,7.3,52,129049,744319081,3772539393,11,Hit
+Gully Boy 752,Drama,Zoya Akhtar,Ranveer Singh,123,8.6,56,223689,1103273448,10236983633,6,Hit
+Bajrangi Bhaijaan 753,Drama,Kabir Khan,Salman Khan,190,8.8,65,219623,942096408,6344703523,2,Hit
+RRR 754,Action,S S Rajamouli,NTR Ram Charan,195,6.0,94,69181,5886583477,7507032514,6,Average
+Jawan 755,Action,Atlee,Shah Rukh Khan,124,8.0,67,102219,1741529018,5191098542,3,Hit
+3 Idiots 756,Comedy,Rajkumar Hirani,Aamir Khan,131,6.3,65,431049,4604891229,7642826067,1,Average
+Dangal 757,Drama,Nitesh Tiwari,Aamir Khan,124,7.1,53,48041,5622678151,991553649,6,Flop
+Dangal 758,Drama,Nitesh Tiwari,Aamir Khan,177,6.2,54,343063,1964643270,11092672974,6,Hit
+Dangal 759,Drama,Nitesh Tiwari,Aamir Khan,199,8.2,94,61256,4967389881,10730837212,9,Hit
+Lagaan 760,Drama,Ashutosh Gowariker,Aamir Khan,112,6.4,78,259736,2974579488,10242409389,11,Hit
+KGF Chapter 2 761,Action,Prashanth Neel,Yash,182,9.0,59,40293,254730985,3931911078,2,Hit
+Gully Boy 762,Drama,Zoya Akhtar,Ranveer Singh,107,5.7,62,88542,5080816321,9197978429,4,Average
+Pathaan 763,Action,Siddharth Anand,Shah Rukh Khan,209,7.1,67,398802,3577254409,1775535971,12,Flop
+RRR 764,Action,S S Rajamouli,NTR Ram Charan,164,8.7,90,152012,2901805515,10813580573,5,Hit
+PK 765,Comedy,Rajkumar Hirani,Aamir Khan,199,6.5,77,321030,5027702942,223276796,9,Flop
+KGF Chapter 2 766,Action,Prashanth Neel,Yash,175,6.7,75,445467,5557209997,2890331882,12,Flop
+Pushpa 767,Action,Sukumar,Allu Arjun,114,6.6,64,115991,3659892104,13803656383,1,Hit
+Dangal 768,Drama,Nitesh Tiwari,Aamir Khan,137,8.9,66,295049,5410367731,3987931522,2,Flop
+RRR 769,Action,S S Rajamouli,NTR Ram Charan,198,8.1,62,208312,1379336340,5186912039,12,Hit
+Baahubali 2 770,Fantasy,S S Rajamouli,Prabhas,135,6.3,51,404752,626030082,1232783402,11,Average
+KGF Chapter 2 771,Action,Prashanth Neel,Yash,183,7.4,52,244141,3447930076,10088618351,2,Hit
+KGF Chapter 2 772,Action,Prashanth Neel,Yash,192,7.6,51,16560,2716956685,11127653636,6,Hit
+KGF Chapter 2 773,Action,Prashanth Neel,Yash,195,7.6,77,341263,1107671553,10468768952,11,Hit
+PK 774,Comedy,Rajkumar Hirani,Aamir Khan,114,5.6,81,166140,5972105113,5805672251,8,Flop
+Animal 775,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,104,5.7,65,383709,2644032335,1438696470,7,Flop
+PK 776,Comedy,Rajkumar Hirani,Aamir Khan,141,6.6,71,174815,3736131296,7730292237,5,Hit
+Lagaan 777,Drama,Ashutosh Gowariker,Aamir Khan,141,9.0,81,125605,5068626663,8140340239,1,Average
+Jawan 778,Action,Atlee,Shah Rukh Khan,189,7.9,68,384379,3689521525,6991241323,10,Average
+KGF Chapter 2 779,Action,Prashanth Neel,Yash,107,6.0,67,48312,3577620268,10356355768,1,Hit
+Baahubali 2 780,Fantasy,S S Rajamouli,Prabhas,161,7.4,91,257093,4191572052,7475978147,1,Average
+Drishyam 2 781,Thriller,Abhishek Pathak,Ajay Devgn,174,7.6,82,280013,1288365205,14533412295,7,Hit
+Kalki 2898 AD 782,Sci-Fi,Nag Ashwin,Prabhas,160,6.0,60,232777,5560642573,6715415493,9,Average
+Kalki 2898 AD 783,Sci-Fi,Nag Ashwin,Prabhas,124,6.6,60,274750,4491055993,472159622,1,Flop
+PK 784,Comedy,Rajkumar Hirani,Aamir Khan,171,8.7,51,322178,2580071936,5448117095,8,Hit
+PK 785,Comedy,Rajkumar Hirani,Aamir Khan,138,8.9,60,285838,737682974,8090356713,5,Hit
+Lagaan 786,Drama,Ashutosh Gowariker,Aamir Khan,149,6.6,55,154220,4838245702,9068272239,2,Average
+Drishyam 2 787,Thriller,Abhishek Pathak,Ajay Devgn,160,6.4,56,151364,5484518553,8922853537,6,Average
+PK 788,Comedy,Rajkumar Hirani,Aamir Khan,139,6.5,62,418121,5896524861,12499658001,8,Hit
+Pathaan 789,Action,Siddharth Anand,Shah Rukh Khan,102,7.2,84,292976,356565135,6086125125,1,Hit
+Lagaan 790,Drama,Ashutosh Gowariker,Aamir Khan,127,6.7,50,126521,3561295772,11210651326,9,Hit
+Lagaan 791,Drama,Ashutosh Gowariker,Aamir Khan,162,6.1,95,69388,626792998,8512521821,5,Hit
+PK 792,Comedy,Rajkumar Hirani,Aamir Khan,195,6.9,87,439057,1882046507,10489643027,9,Hit
+Bajrangi Bhaijaan 793,Drama,Kabir Khan,Salman Khan,127,6.8,84,382043,957878096,2792063717,7,Hit
+Pathaan 794,Action,Siddharth Anand,Shah Rukh Khan,136,7.2,93,86874,1162220396,14048534837,10,Hit
+Jawan 795,Action,Atlee,Shah Rukh Khan,108,8.6,94,67917,1209006258,3718444241,3,Hit
+RRR 796,Action,S S Rajamouli,NTR Ram Charan,200,8.8,58,186272,2209517044,1418915815,6,Flop
+Jawan 797,Action,Atlee,Shah Rukh Khan,153,7.1,81,114909,152264006,11270893459,6,Hit
+Lagaan 798,Drama,Ashutosh Gowariker,Aamir Khan,185,7.2,61,453672,3036438610,2496943085,3,Flop
+Dangal 799,Drama,Nitesh Tiwari,Aamir Khan,120,6.5,54,407222,4904462073,5904583933,10,Average
+Pushpa 800,Action,Sukumar,Allu Arjun,209,8.0,69,198451,4384757988,3216186024,5,Flop
+KGF Chapter 2 801,Action,Prashanth Neel,Yash,113,6.2,61,210201,2399559820,12266511843,3,Hit
+Dangal 802,Drama,Nitesh Tiwari,Aamir Khan,128,6.7,88,228327,2732959303,11040897920,10,Hit
+Pushpa 803,Action,Sukumar,Allu Arjun,159,7.7,67,414811,1206895493,4159681828,7,Hit
+3 Idiots 804,Comedy,Rajkumar Hirani,Aamir Khan,125,7.7,60,479530,2237176633,3566327699,6,Average
+Kalki 2898 AD 805,Sci-Fi,Nag Ashwin,Prabhas,114,7.8,59,494188,5966118144,10013822780,12,Average
+Baahubali 2 806,Fantasy,S S Rajamouli,Prabhas,154,7.9,78,140162,253198481,7951896439,12,Hit
+PK 807,Comedy,Rajkumar Hirani,Aamir Khan,189,8.2,51,333122,4213043231,12358717882,2,Hit
+Dangal 808,Drama,Nitesh Tiwari,Aamir Khan,184,7.1,56,314775,4624701166,13811448718,4,Hit
+Pathaan 809,Action,Siddharth Anand,Shah Rukh Khan,187,8.9,89,369858,2315066788,8186409056,7,Hit
+3 Idiots 810,Comedy,Rajkumar Hirani,Aamir Khan,108,7.1,52,124741,885328824,8303570662,9,Hit
+Gully Boy 811,Drama,Zoya Akhtar,Ranveer Singh,210,7.3,95,123274,5444498156,8374752137,10,Average
+Drishyam 2 812,Thriller,Abhishek Pathak,Ajay Devgn,143,5.6,94,345295,2097827743,2660301738,12,Average
+Animal 813,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,145,7.0,54,211233,3261351390,12847256081,9,Hit
+Dangal 814,Drama,Nitesh Tiwari,Aamir Khan,148,6.3,55,320864,1404608324,4947722233,5,Hit
+Gully Boy 815,Drama,Zoya Akhtar,Ranveer Singh,121,6.5,53,219334,1518956541,8397323460,8,Hit
+Lagaan 816,Drama,Ashutosh Gowariker,Aamir Khan,116,6.3,53,412021,109968890,6160046558,12,Hit
+Drishyam 2 817,Thriller,Abhishek Pathak,Ajay Devgn,112,6.7,55,171452,4002889695,3500578347,7,Flop
+Lagaan 818,Drama,Ashutosh Gowariker,Aamir Khan,108,7.5,94,241444,4232174891,1311862197,9,Flop
+Dangal 819,Drama,Nitesh Tiwari,Aamir Khan,142,8.8,90,286195,3767307574,3246566594,11,Flop
+PK 820,Comedy,Rajkumar Hirani,Aamir Khan,179,8.3,75,56727,3968824006,8591187526,2,Hit
+KGF Chapter 2 821,Action,Prashanth Neel,Yash,112,8.7,80,251248,5360735680,13460651573,10,Hit
+Pushpa 822,Action,Sukumar,Allu Arjun,168,7.0,56,372726,2684221248,9501878309,1,Hit
+Pathaan 823,Action,Siddharth Anand,Shah Rukh Khan,209,7.2,68,129166,4777018771,12233595961,5,Hit
+PK 824,Comedy,Rajkumar Hirani,Aamir Khan,109,7.3,84,394588,703208615,681501135,6,Flop
+Pathaan 825,Action,Siddharth Anand,Shah Rukh Khan,113,6.3,54,288100,3999440271,7796975091,10,Average
+Baahubali 2 826,Fantasy,S S Rajamouli,Prabhas,157,8.8,69,215435,5324503828,10825507134,7,Hit
+RRR 827,Action,S S Rajamouli,NTR Ram Charan,116,7.2,59,413126,1520864908,6353752216,9,Hit
+3 Idiots 828,Comedy,Rajkumar Hirani,Aamir Khan,163,8.9,91,487389,5479361795,5945941058,5,Average
+Pathaan 829,Action,Siddharth Anand,Shah Rukh Khan,138,8.3,62,138513,839726111,2868857821,9,Hit
+Drishyam 2 830,Thriller,Abhishek Pathak,Ajay Devgn,182,8.4,68,160285,4402878075,256671670,7,Flop
+Pathaan 831,Action,Siddharth Anand,Shah Rukh Khan,133,7.5,68,471799,4651446088,14419056473,8,Hit
+3 Idiots 832,Comedy,Rajkumar Hirani,Aamir Khan,154,8.4,73,327103,1872557628,1965007264,3,Average
+Baahubali 2 833,Fantasy,S S Rajamouli,Prabhas,144,6.9,54,252879,4002370575,10408014233,10,Hit
+Baahubali 2 834,Fantasy,S S Rajamouli,Prabhas,168,7.0,94,131266,577938635,9399377297,2,Hit
+Pathaan 835,Action,Siddharth Anand,Shah Rukh Khan,137,6.1,58,464938,2953354504,1692706305,8,Flop
+PK 836,Comedy,Rajkumar Hirani,Aamir Khan,125,8.7,86,382022,511563087,8729233160,12,Hit
+Pathaan 837,Action,Siddharth Anand,Shah Rukh Khan,160,6.9,77,405913,3437541945,5400954469,12,Average
+Baahubali 2 838,Fantasy,S S Rajamouli,Prabhas,154,5.6,82,233844,3632013096,11420752852,3,Hit
+Pathaan 839,Action,Siddharth Anand,Shah Rukh Khan,178,9.0,67,232806,2195342492,7930658571,1,Hit
+Lagaan 840,Drama,Ashutosh Gowariker,Aamir Khan,201,7.0,62,341309,4697946358,6651996108,10,Average
+Dangal 841,Drama,Nitesh Tiwari,Aamir Khan,162,5.7,78,120683,3777481532,10385938212,9,Hit
+Lagaan 842,Drama,Ashutosh Gowariker,Aamir Khan,198,7.1,66,21398,3236191689,5018742411,6,Average
+Animal 843,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,117,6.1,56,385223,1537023504,11276701786,12,Hit
+Kalki 2898 AD 844,Sci-Fi,Nag Ashwin,Prabhas,183,8.1,54,429702,4602671514,1066408319,10,Flop
+Gully Boy 845,Drama,Zoya Akhtar,Ranveer Singh,142,6.5,69,450651,2176804708,13185249666,7,Hit
+KGF Chapter 2 846,Action,Prashanth Neel,Yash,194,7.6,73,211976,2791655671,4075380489,4,Average
+Bajrangi Bhaijaan 847,Drama,Kabir Khan,Salman Khan,159,6.6,94,165715,3585454108,7758178935,5,Hit
+Jawan 848,Action,Atlee,Shah Rukh Khan,173,7.2,53,361116,1016260662,5051269911,9,Hit
+Gully Boy 849,Drama,Zoya Akhtar,Ranveer Singh,209,7.4,93,240584,2718669755,12606198449,5,Hit
+Dangal 850,Drama,Nitesh Tiwari,Aamir Khan,163,7.2,89,259163,1002526270,7930573646,11,Hit
+KGF Chapter 2 851,Action,Prashanth Neel,Yash,106,8.5,67,337287,5272296814,4846718998,8,Flop
+Gully Boy 852,Drama,Zoya Akhtar,Ranveer Singh,160,8.9,81,330822,5318894743,12761109135,9,Hit
+Bajrangi Bhaijaan 853,Drama,Kabir Khan,Salman Khan,206,6.7,91,468878,3579609517,9952867544,9,Hit
+Drishyam 2 854,Thriller,Abhishek Pathak,Ajay Devgn,174,9.0,59,236741,1975832264,13979121579,2,Hit
+Baahubali 2 855,Fantasy,S S Rajamouli,Prabhas,130,8.9,81,64334,3572164272,4231151948,11,Average
+Pushpa 856,Action,Sukumar,Allu Arjun,105,5.9,65,298405,2016059865,5001546963,7,Hit
+Lagaan 857,Drama,Ashutosh Gowariker,Aamir Khan,181,6.9,90,87739,725933089,3316301020,9,Hit
+PK 858,Comedy,Rajkumar Hirani,Aamir Khan,110,5.7,95,388618,822747966,2830729653,8,Hit
+Baahubali 2 859,Fantasy,S S Rajamouli,Prabhas,172,7.3,72,78692,2888420728,12225610854,7,Hit
+Dangal 860,Drama,Nitesh Tiwari,Aamir Khan,151,8.4,69,56533,2230735348,14151282036,2,Hit
+RRR 861,Action,S S Rajamouli,NTR Ram Charan,186,8.7,83,305007,5139793105,12357639141,2,Hit
+RRR 862,Action,S S Rajamouli,NTR Ram Charan,144,7.1,67,468855,917776507,703611921,5,Flop
+Baahubali 2 863,Fantasy,S S Rajamouli,Prabhas,172,8.7,93,272256,1691788298,9053945992,4,Hit
+RRR 864,Action,S S Rajamouli,NTR Ram Charan,142,7.4,94,65758,144416798,9262087492,9,Hit
+Bajrangi Bhaijaan 865,Drama,Kabir Khan,Salman Khan,136,7.0,82,132290,5141337707,7330050265,1,Average
+Bajrangi Bhaijaan 866,Drama,Kabir Khan,Salman Khan,111,9.0,69,241571,5616668122,5591698077,5,Flop
+Drishyam 2 867,Thriller,Abhishek Pathak,Ajay Devgn,167,5.7,79,153955,2291091024,7391631673,11,Hit
+Lagaan 868,Drama,Ashutosh Gowariker,Aamir Khan,167,7.3,95,316581,1590874490,11501113180,9,Hit
+Pathaan 869,Action,Siddharth Anand,Shah Rukh Khan,182,6.3,87,410235,1710838066,2411772028,7,Average
+Baahubali 2 870,Fantasy,S S Rajamouli,Prabhas,139,6.6,65,394174,3836723428,11251071377,5,Hit
+Pushpa 871,Action,Sukumar,Allu Arjun,146,6.2,64,317717,1668732729,13253066437,6,Hit
+Pushpa 872,Action,Sukumar,Allu Arjun,209,6.5,94,144158,631931127,9427148079,9,Hit
+Jawan 873,Action,Atlee,Shah Rukh Khan,116,8.3,61,383305,2164487146,12268039476,4,Hit
+Kalki 2898 AD 874,Sci-Fi,Nag Ashwin,Prabhas,200,6.5,92,24918,5347047455,13049558224,6,Hit
+KGF Chapter 2 875,Action,Prashanth Neel,Yash,164,7.7,50,423986,3792754684,12318663893,9,Hit
+RRR 876,Action,S S Rajamouli,NTR Ram Charan,133,7.0,88,244041,3413351993,2924640505,6,Flop
+Bajrangi Bhaijaan 877,Drama,Kabir Khan,Salman Khan,148,6.6,73,425731,125621111,5234526855,2,Hit
+Pathaan 878,Action,Siddharth Anand,Shah Rukh Khan,175,6.1,95,392986,5921554592,12568183184,12,Hit
+Kalki 2898 AD 879,Sci-Fi,Nag Ashwin,Prabhas,193,6.2,58,60527,3398638512,11750970807,12,Hit
+Bajrangi Bhaijaan 880,Drama,Kabir Khan,Salman Khan,111,6.7,92,430381,2160064724,12741030629,10,Hit
+Dangal 881,Drama,Nitesh Tiwari,Aamir Khan,189,6.5,94,275882,1085925620,12298611002,5,Hit
+3 Idiots 882,Comedy,Rajkumar Hirani,Aamir Khan,110,6.2,75,262086,3337790417,10664179272,12,Hit
+Animal 883,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,159,6.1,59,289042,447135670,3261310106,11,Hit
+Lagaan 884,Drama,Ashutosh Gowariker,Aamir Khan,150,6.5,92,493225,2154063923,11570337160,7,Hit
+Pushpa 885,Action,Sukumar,Allu Arjun,210,5.7,57,419310,5502742863,4474479999,8,Flop
+Jawan 886,Action,Atlee,Shah Rukh Khan,133,5.7,56,410743,3259630295,6066377651,10,Average
+Bajrangi Bhaijaan 887,Drama,Kabir Khan,Salman Khan,179,8.5,76,26123,709804481,3279294862,10,Hit
+RRR 888,Action,S S Rajamouli,NTR Ram Charan,110,8.5,75,78268,987848205,7961605537,7,Hit
+RRR 889,Action,S S Rajamouli,NTR Ram Charan,139,8.0,76,344546,1626496621,547092067,7,Flop
+PK 890,Comedy,Rajkumar Hirani,Aamir Khan,106,8.4,59,435226,4931471217,7739493175,3,Average
+Lagaan 891,Drama,Ashutosh Gowariker,Aamir Khan,181,8.8,64,201682,545766997,12327199220,8,Hit
+Pathaan 892,Action,Siddharth Anand,Shah Rukh Khan,166,5.9,94,384391,3883178917,6256118191,8,Average
+RRR 893,Action,S S Rajamouli,NTR Ram Charan,161,7.1,82,367738,1652349645,6758319221,11,Hit
+Lagaan 894,Drama,Ashutosh Gowariker,Aamir Khan,143,7.1,53,430809,3650055607,3658987062,2,Average
+Animal 895,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,140,6.1,81,32893,673275750,1816283616,8,Hit
+Jawan 896,Action,Atlee,Shah Rukh Khan,191,8.9,89,128345,1755291723,6031429242,9,Hit
+Pathaan 897,Action,Siddharth Anand,Shah Rukh Khan,185,8.8,72,271654,2831684268,11043714208,10,Hit
+Gully Boy 898,Drama,Zoya Akhtar,Ranveer Singh,181,9.0,55,155726,3516619227,7902380585,2,Hit
+PK 899,Comedy,Rajkumar Hirani,Aamir Khan,175,6.1,57,380323,3692482240,2242815341,10,Flop
+Gully Boy 900,Drama,Zoya Akhtar,Ranveer Singh,207,8.5,50,479434,3328134411,3327264178,1,Flop
+Baahubali 2 901,Fantasy,S S Rajamouli,Prabhas,145,6.1,54,355171,1962998407,8527552061,6,Hit
+Gully Boy 902,Drama,Zoya Akhtar,Ranveer Singh,109,8.0,71,257668,1047632628,1811501070,11,Average
+Baahubali 2 903,Fantasy,S S Rajamouli,Prabhas,181,6.5,61,411074,2757151345,13831796939,7,Hit
+KGF Chapter 2 904,Action,Prashanth Neel,Yash,113,8.1,69,170528,5436305077,5343890565,8,Flop
+RRR 905,Action,S S Rajamouli,NTR Ram Charan,157,5.5,58,159791,4510976879,6207720032,12,Average
+Pushpa 906,Action,Sukumar,Allu Arjun,166,8.6,77,409775,5450818179,1955052728,6,Flop
+3 Idiots 907,Comedy,Rajkumar Hirani,Aamir Khan,165,7.5,90,88702,3846652074,2231377087,3,Flop
+Drishyam 2 908,Thriller,Abhishek Pathak,Ajay Devgn,204,7.5,70,363485,5591157366,14083278450,10,Hit
+PK 909,Comedy,Rajkumar Hirani,Aamir Khan,100,7.7,72,439285,3615848279,10834757906,5,Hit
+Jawan 910,Action,Atlee,Shah Rukh Khan,148,5.8,68,124059,2049094310,7685764672,3,Hit
+Dangal 911,Drama,Nitesh Tiwari,Aamir Khan,134,8.9,80,281676,1114851351,7174849047,3,Hit
+Jawan 912,Action,Atlee,Shah Rukh Khan,145,5.6,87,226260,57962021,1755096558,10,Hit
+RRR 913,Action,S S Rajamouli,NTR Ram Charan,193,8.4,56,471672,4493822210,2433781139,10,Flop
+3 Idiots 914,Comedy,Rajkumar Hirani,Aamir Khan,131,8.0,68,476582,2441154779,12422490754,11,Hit
+Kalki 2898 AD 915,Sci-Fi,Nag Ashwin,Prabhas,136,6.9,63,263820,999000408,10645850326,12,Hit
+Animal 916,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,149,7.7,50,345809,5644054009,5365628666,2,Flop
+Jawan 917,Action,Atlee,Shah Rukh Khan,129,8.8,57,95550,3215130749,6270348323,11,Average
+Bajrangi Bhaijaan 918,Drama,Kabir Khan,Salman Khan,104,8.5,72,427521,671026321,4582970251,7,Hit
+Gully Boy 919,Drama,Zoya Akhtar,Ranveer Singh,151,7.6,63,379170,4223564899,4678596819,10,Average
+Pushpa 920,Action,Sukumar,Allu Arjun,208,7.4,68,446193,524622774,7524351781,5,Hit
+Drishyam 2 921,Thriller,Abhishek Pathak,Ajay Devgn,101,6.8,71,26334,4370917843,8333319792,7,Average
+Pathaan 922,Action,Siddharth Anand,Shah Rukh Khan,181,6.1,63,266372,507649652,9609514225,8,Hit
+Jawan 923,Action,Atlee,Shah Rukh Khan,154,7.8,76,23006,4611547722,2756606171,6,Flop
+Drishyam 2 924,Thriller,Abhishek Pathak,Ajay Devgn,136,7.2,65,409619,5584235525,13726577075,11,Hit
+PK 925,Comedy,Rajkumar Hirani,Aamir Khan,201,7.5,70,325809,5297520666,6015945746,5,Average
+Lagaan 926,Drama,Ashutosh Gowariker,Aamir Khan,150,6.1,93,11105,435422573,5372159209,9,Hit
+Pathaan 927,Action,Siddharth Anand,Shah Rukh Khan,199,6.2,77,132050,2832706490,13250478128,2,Hit
+Gully Boy 928,Drama,Zoya Akhtar,Ranveer Singh,194,6.4,88,287012,1114621022,14075186668,2,Hit
+3 Idiots 929,Comedy,Rajkumar Hirani,Aamir Khan,160,8.5,87,63496,2304075033,11031251256,5,Hit
+RRR 930,Action,S S Rajamouli,NTR Ram Charan,171,8.6,84,341101,3820207195,10835279132,11,Hit
+Bajrangi Bhaijaan 931,Drama,Kabir Khan,Salman Khan,142,9.0,78,142136,2529938152,6406256153,11,Hit
+Gully Boy 932,Drama,Zoya Akhtar,Ranveer Singh,168,7.9,62,222757,1116429464,6555255365,5,Hit
+Bajrangi Bhaijaan 933,Drama,Kabir Khan,Salman Khan,160,6.7,56,359644,626489383,10317752454,8,Hit
+Kalki 2898 AD 934,Sci-Fi,Nag Ashwin,Prabhas,168,8.0,55,301706,1426505984,3508492344,2,Hit
+PK 935,Comedy,Rajkumar Hirani,Aamir Khan,157,6.9,82,481028,645743815,7791841431,1,Hit
+Baahubali 2 936,Fantasy,S S Rajamouli,Prabhas,125,6.4,82,478431,5573414069,6465567725,5,Average
+Jawan 937,Action,Atlee,Shah Rukh Khan,100,6.7,83,16114,60838909,6823395135,7,Hit
+Dangal 938,Drama,Nitesh Tiwari,Aamir Khan,171,6.1,54,445943,111550589,10780527852,2,Hit
+Bajrangi Bhaijaan 939,Drama,Kabir Khan,Salman Khan,129,5.8,55,410327,1055646550,2312024882,5,Hit
+Kalki 2898 AD 940,Sci-Fi,Nag Ashwin,Prabhas,162,7.7,74,291661,3621388220,8198952478,7,Hit
+Bajrangi Bhaijaan 941,Drama,Kabir Khan,Salman Khan,128,7.1,53,328749,2412062980,5707044546,2,Hit
+Lagaan 942,Drama,Ashutosh Gowariker,Aamir Khan,133,7.3,74,437573,4813782707,14190690122,6,Hit
+Animal 943,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,102,6.9,69,389720,3684434240,14854639543,5,Hit
+Pushpa 944,Action,Sukumar,Allu Arjun,164,7.2,66,356353,562903322,1877415144,6,Hit
+Bajrangi Bhaijaan 945,Drama,Kabir Khan,Salman Khan,105,5.5,84,375591,5035039932,11093257493,7,Hit
+Drishyam 2 946,Thriller,Abhishek Pathak,Ajay Devgn,129,7.4,52,318461,5175137599,5422734584,10,Average
+Dangal 947,Drama,Nitesh Tiwari,Aamir Khan,177,7.2,59,263748,2072005410,8045398210,9,Hit
+PK 948,Comedy,Rajkumar Hirani,Aamir Khan,113,5.7,62,159359,2763821736,8667016122,1,Hit
+Lagaan 949,Drama,Ashutosh Gowariker,Aamir Khan,172,7.9,76,259706,2396492121,9095376703,7,Hit
+KGF Chapter 2 950,Action,Prashanth Neel,Yash,121,5.6,72,59414,1013283805,12424159629,8,Hit
+RRR 951,Action,S S Rajamouli,NTR Ram Charan,195,8.3,75,181567,123960955,933390964,12,Hit
+Gully Boy 952,Drama,Zoya Akhtar,Ranveer Singh,189,6.3,66,407761,283143418,11467427014,1,Hit
+Kalki 2898 AD 953,Sci-Fi,Nag Ashwin,Prabhas,109,7.7,80,121324,2971890390,11450684180,1,Hit
+Bajrangi Bhaijaan 954,Drama,Kabir Khan,Salman Khan,180,8.4,87,69747,4585169318,9053194764,11,Average
+Baahubali 2 955,Fantasy,S S Rajamouli,Prabhas,105,5.6,68,27672,4455297421,8580889425,2,Average
+RRR 956,Action,S S Rajamouli,NTR Ram Charan,204,5.9,53,30193,1899132648,6934052907,8,Hit
+Kalki 2898 AD 957,Sci-Fi,Nag Ashwin,Prabhas,107,8.2,86,193788,2107959039,2381606212,4,Average
+PK 958,Comedy,Rajkumar Hirani,Aamir Khan,142,7.3,90,487735,2545905458,14787281656,10,Hit
+Pathaan 959,Action,Siddharth Anand,Shah Rukh Khan,143,6.0,91,452727,1395915383,5034327298,3,Hit
+PK 960,Comedy,Rajkumar Hirani,Aamir Khan,114,8.9,66,240525,5253773134,13076386293,10,Hit
+Bajrangi Bhaijaan 961,Drama,Kabir Khan,Salman Khan,200,7.1,79,330373,4367983660,3453827331,9,Flop
+Pathaan 962,Action,Siddharth Anand,Shah Rukh Khan,189,8.0,64,456330,97418856,6551801335,5,Hit
+Jawan 963,Action,Atlee,Shah Rukh Khan,114,8.6,93,20388,1161596428,13917610821,6,Hit
+Baahubali 2 964,Fantasy,S S Rajamouli,Prabhas,100,8.2,73,242852,1221203502,9630810446,9,Hit
+Dangal 965,Drama,Nitesh Tiwari,Aamir Khan,160,6.4,75,187549,679136981,5044532793,8,Hit
+3 Idiots 966,Comedy,Rajkumar Hirani,Aamir Khan,101,7.6,81,338570,2775935104,1902106087,8,Flop
+Kalki 2898 AD 967,Sci-Fi,Nag Ashwin,Prabhas,177,7.5,62,151414,5580962897,7025255555,2,Average
+Gully Boy 968,Drama,Zoya Akhtar,Ranveer Singh,177,7.3,75,26418,5930581080,1591519915,7,Flop
+Kalki 2898 AD 969,Sci-Fi,Nag Ashwin,Prabhas,132,8.5,52,481370,1932186251,2681431431,3,Average
+KGF Chapter 2 970,Action,Prashanth Neel,Yash,187,8.0,58,303995,2625227516,10966157845,6,Hit
+Pathaan 971,Action,Siddharth Anand,Shah Rukh Khan,132,8.6,50,199176,2156083543,14584913910,8,Hit
+Animal 972,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,123,8.7,59,143363,503890575,8096587444,4,Hit
+Animal 973,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,123,7.8,76,39071,4024182274,4064876856,4,Average
+Lagaan 974,Drama,Ashutosh Gowariker,Aamir Khan,204,8.6,58,17240,5939891663,3511523306,6,Flop
+Lagaan 975,Drama,Ashutosh Gowariker,Aamir Khan,161,8.0,60,291178,1815993588,10017093985,2,Hit
+Drishyam 2 976,Thriller,Abhishek Pathak,Ajay Devgn,174,8.6,55,244837,4546323913,3736833794,5,Flop
+Lagaan 977,Drama,Ashutosh Gowariker,Aamir Khan,165,7.9,70,476199,4941400671,5539572175,8,Average
+Jawan 978,Action,Atlee,Shah Rukh Khan,114,7.5,64,467448,3870255088,3744911865,12,Flop
+Jawan 979,Action,Atlee,Shah Rukh Khan,166,7.6,87,464842,4111432518,7305459846,3,Average
+3 Idiots 980,Comedy,Rajkumar Hirani,Aamir Khan,210,8.2,80,197366,812631075,7902133365,1,Hit
+Lagaan 981,Drama,Ashutosh Gowariker,Aamir Khan,177,5.9,87,264599,3649668295,14304221933,10,Hit
+RRR 982,Action,S S Rajamouli,NTR Ram Charan,129,8.1,64,309384,5962690606,14375274112,5,Hit
+KGF Chapter 2 983,Action,Prashanth Neel,Yash,107,6.1,60,129401,2286999171,9715050275,10,Hit
+Dangal 984,Drama,Nitesh Tiwari,Aamir Khan,194,5.9,89,425979,3028329932,1867958582,3,Flop
+3 Idiots 985,Comedy,Rajkumar Hirani,Aamir Khan,144,5.6,84,167766,3479552869,981725670,7,Flop
+Dangal 986,Drama,Nitesh Tiwari,Aamir Khan,207,6.8,57,53014,2012023922,11900159673,8,Hit
+Jawan 987,Action,Atlee,Shah Rukh Khan,137,7.5,77,313940,4878686395,5637786832,7,Average
+Jawan 988,Action,Atlee,Shah Rukh Khan,200,6.6,90,451322,5083149271,442535868,9,Flop
+Pathaan 989,Action,Siddharth Anand,Shah Rukh Khan,101,8.6,58,41663,1520018955,13365686969,10,Hit
+Animal 990,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,168,6.7,65,210313,5880290042,2106740321,8,Flop
+3 Idiots 991,Comedy,Rajkumar Hirani,Aamir Khan,135,8.7,58,408404,1686915935,13633191579,10,Hit
+Pushpa 992,Action,Sukumar,Allu Arjun,133,8.4,89,420035,120306257,9037753256,5,Hit
+Drishyam 2 993,Thriller,Abhishek Pathak,Ajay Devgn,165,6.5,80,196399,482433785,9793093502,7,Hit
+Animal 994,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,146,8.1,77,156720,4888339986,7392499758,7,Average
+Baahubali 2 995,Fantasy,S S Rajamouli,Prabhas,187,7.5,67,433057,3807393219,3229429941,10,Flop
+Kalki 2898 AD 996,Sci-Fi,Nag Ashwin,Prabhas,119,6.7,77,193172,2806598668,10313868596,3,Hit
+Drishyam 2 997,Thriller,Abhishek Pathak,Ajay Devgn,119,8.5,65,474519,1887478548,5278703585,4,Hit
+3 Idiots 998,Comedy,Rajkumar Hirani,Aamir Khan,190,8.1,84,477605,4851356084,994808885,7,Flop
+KGF Chapter 2 999,Action,Prashanth Neel,Yash,162,6.5,56,443848,3025347878,11903623271,4,Hit
+Pathaan 1000,Action,Siddharth Anand,Shah Rukh Khan,157,8.7,76,95946,1469884336,6332784273,2,Hit
+Baahubali 2 1001,Fantasy,S S Rajamouli,Prabhas,179,7.4,61,66031,4386705401,13199632771,8,Hit
+Lagaan 1002,Drama,Ashutosh Gowariker,Aamir Khan,175,5.9,91,346626,3618044826,729903927,7,Flop
+Kalki 2898 AD 1003,Sci-Fi,Nag Ashwin,Prabhas,207,8.5,80,483752,176706026,9960146624,9,Hit
+PK 1004,Comedy,Rajkumar Hirani,Aamir Khan,133,8.0,63,253164,5667468598,4684432489,2,Flop
+Kalki 2898 AD 1005,Sci-Fi,Nag Ashwin,Prabhas,175,6.6,70,193978,3426267391,13097972917,4,Hit
+Pushpa 1006,Action,Sukumar,Allu Arjun,134,8.8,75,161268,2865185969,937903877,4,Flop
+Drishyam 2 1007,Thriller,Abhishek Pathak,Ajay Devgn,114,8.1,86,498905,2593626401,8442414927,8,Hit
+Animal 1008,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,206,8.8,86,494468,214609696,9105175387,8,Hit
+Bajrangi Bhaijaan 1009,Drama,Kabir Khan,Salman Khan,202,6.3,54,450955,2865706495,11458183667,3,Hit
+PK 1010,Comedy,Rajkumar Hirani,Aamir Khan,128,5.7,90,182449,2246582452,12810491403,4,Hit
+PK 1011,Comedy,Rajkumar Hirani,Aamir Khan,152,6.7,78,80115,3117304689,9530327853,9,Hit
+Jawan 1012,Action,Atlee,Shah Rukh Khan,200,5.8,93,219995,2460029039,5299674406,7,Hit
+Kalki 2898 AD 1013,Sci-Fi,Nag Ashwin,Prabhas,182,7.0,55,489910,3933592306,8959464394,4,Hit
+KGF Chapter 2 1014,Action,Prashanth Neel,Yash,168,7.2,92,441112,3048667577,5691816035,4,Average
+Animal 1015,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,177,8.0,53,186297,5597238700,11782989793,1,Hit
+Pushpa 1016,Action,Sukumar,Allu Arjun,169,6.6,70,241457,246064323,13198284330,8,Hit
+Kalki 2898 AD 1017,Sci-Fi,Nag Ashwin,Prabhas,149,5.8,60,314574,1168966167,9046338364,9,Hit
+Pathaan 1018,Action,Siddharth Anand,Shah Rukh Khan,180,6.2,56,314059,2851722863,8905889092,8,Hit
+3 Idiots 1019,Comedy,Rajkumar Hirani,Aamir Khan,130,8.6,82,62959,3220870473,9646527814,11,Hit
+3 Idiots 1020,Comedy,Rajkumar Hirani,Aamir Khan,103,8.2,89,67110,1856959306,967314135,8,Flop
+Jawan 1021,Action,Atlee,Shah Rukh Khan,135,8.0,55,242569,3017317708,14250958423,7,Hit
+Dangal 1022,Drama,Nitesh Tiwari,Aamir Khan,192,8.1,75,445478,2257100997,14662619782,4,Hit
+Drishyam 2 1023,Thriller,Abhishek Pathak,Ajay Devgn,199,7.1,76,36393,1774810252,8991908663,10,Hit
+Dangal 1024,Drama,Nitesh Tiwari,Aamir Khan,124,6.3,56,464461,3107321213,13181871824,2,Hit
+Drishyam 2 1025,Thriller,Abhishek Pathak,Ajay Devgn,165,8.8,66,18285,3264635361,3409361943,10,Average
+Pushpa 1026,Action,Sukumar,Allu Arjun,115,6.3,73,378597,3763088973,13667604495,11,Hit
+Pushpa 1027,Action,Sukumar,Allu Arjun,135,7.4,56,317347,3085005341,6895110286,8,Hit
+KGF Chapter 2 1028,Action,Prashanth Neel,Yash,130,7.1,70,259079,1785762056,10309579627,6,Hit
+RRR 1029,Action,S S Rajamouli,NTR Ram Charan,135,6.1,66,68947,3491320518,8083207050,6,Hit
+KGF Chapter 2 1030,Action,Prashanth Neel,Yash,181,8.2,92,360158,713060895,4508796770,4,Hit
+Jawan 1031,Action,Atlee,Shah Rukh Khan,100,8.2,60,50219,5933543180,270336325,10,Flop
+Bajrangi Bhaijaan 1032,Drama,Kabir Khan,Salman Khan,188,5.7,58,260417,5761601773,1552565935,7,Flop
+Bajrangi Bhaijaan 1033,Drama,Kabir Khan,Salman Khan,125,8.1,60,181122,4991789489,1585441015,11,Flop
+Pathaan 1034,Action,Siddharth Anand,Shah Rukh Khan,133,8.8,84,266596,4129378539,14205209432,8,Hit
+Jawan 1035,Action,Atlee,Shah Rukh Khan,189,8.5,59,160724,3375073425,8320952727,7,Hit
+3 Idiots 1036,Comedy,Rajkumar Hirani,Aamir Khan,160,8.4,93,174363,4144448580,7666427493,8,Average
+KGF Chapter 2 1037,Action,Prashanth Neel,Yash,146,7.7,56,497876,5222998369,14885630299,11,Hit
+KGF Chapter 2 1038,Action,Prashanth Neel,Yash,179,8.9,54,326525,5111860728,8741501722,5,Average
+Kalki 2898 AD 1039,Sci-Fi,Nag Ashwin,Prabhas,156,7.4,68,499428,1572784438,8195032881,2,Hit
+RRR 1040,Action,S S Rajamouli,NTR Ram Charan,152,5.7,88,420910,1273724190,206899407,9,Flop
+Pushpa 1041,Action,Sukumar,Allu Arjun,129,7.3,62,368617,4107997703,8146190169,2,Average
+Bajrangi Bhaijaan 1042,Drama,Kabir Khan,Salman Khan,146,9.0,59,482155,1278742834,2408885992,12,Average
+3 Idiots 1043,Comedy,Rajkumar Hirani,Aamir Khan,192,5.7,65,80171,5245097558,3898656175,3,Flop
+KGF Chapter 2 1044,Action,Prashanth Neel,Yash,208,7.2,73,117951,2356589824,10583665491,1,Hit
+Kalki 2898 AD 1045,Sci-Fi,Nag Ashwin,Prabhas,133,7.7,60,71556,4313273858,8843464298,11,Hit
+3 Idiots 1046,Comedy,Rajkumar Hirani,Aamir Khan,176,8.0,67,412920,1092040107,11020136311,8,Hit
+PK 1047,Comedy,Rajkumar Hirani,Aamir Khan,209,8.0,70,382306,3858058789,1282347711,12,Flop
+Bajrangi Bhaijaan 1048,Drama,Kabir Khan,Salman Khan,167,6.3,67,469645,5886025309,10167721675,1,Average
+PK 1049,Comedy,Rajkumar Hirani,Aamir Khan,182,7.9,84,423077,2050034015,8178162885,5,Hit
+Lagaan 1050,Drama,Ashutosh Gowariker,Aamir Khan,111,6.7,65,460244,3529555403,13354854793,2,Hit
+Jawan 1051,Action,Atlee,Shah Rukh Khan,176,8.4,83,269481,2356907704,7130636990,7,Hit
+Gully Boy 1052,Drama,Zoya Akhtar,Ranveer Singh,206,6.3,86,26430,5395385235,12324101613,3,Hit
+Pathaan 1053,Action,Siddharth Anand,Shah Rukh Khan,114,9.0,66,155250,2956569326,5038966612,2,Average
+Drishyam 2 1054,Thriller,Abhishek Pathak,Ajay Devgn,134,5.5,57,187067,691270675,14243616917,5,Hit
+PK 1055,Comedy,Rajkumar Hirani,Aamir Khan,114,8.5,72,360188,196394179,12322758935,9,Hit
+RRR 1056,Action,S S Rajamouli,NTR Ram Charan,176,7.1,58,479331,3455874302,6589837528,5,Average
+Jawan 1057,Action,Atlee,Shah Rukh Khan,165,7.5,69,327813,4685910540,12361236024,3,Hit
+Gully Boy 1058,Drama,Zoya Akhtar,Ranveer Singh,199,7.4,72,192336,5762898130,11168757418,6,Average
+RRR 1059,Action,S S Rajamouli,NTR Ram Charan,101,9.0,66,454521,2962471393,10198433328,5,Hit
+Dangal 1060,Drama,Nitesh Tiwari,Aamir Khan,166,5.6,53,250719,2938370352,13807642178,1,Hit
+Dangal 1061,Drama,Nitesh Tiwari,Aamir Khan,178,8.6,79,302560,2825161226,8763672201,7,Hit
+Pathaan 1062,Action,Siddharth Anand,Shah Rukh Khan,102,8.3,68,178500,5164867167,2037533278,4,Flop
+PK 1063,Comedy,Rajkumar Hirani,Aamir Khan,170,7.4,93,331156,3800511317,8159877612,5,Hit
+Pushpa 1064,Action,Sukumar,Allu Arjun,188,8.8,94,401756,4433073381,6785563387,7,Average
+PK 1065,Comedy,Rajkumar Hirani,Aamir Khan,139,5.6,83,15886,2678228737,799593394,9,Flop
+Pushpa 1066,Action,Sukumar,Allu Arjun,105,8.6,79,462516,5694324363,10546600728,4,Average
+Pushpa 1067,Action,Sukumar,Allu Arjun,107,7.2,74,378366,2420297416,11427199039,7,Hit
+Animal 1068,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,171,6.1,95,359257,5620552630,588668762,6,Flop
+Pathaan 1069,Action,Siddharth Anand,Shah Rukh Khan,107,7.8,60,55543,708694732,1238217408,3,Average
+Pathaan 1070,Action,Siddharth Anand,Shah Rukh Khan,204,8.1,69,396770,3945210576,1669078799,11,Flop
+Bajrangi Bhaijaan 1071,Drama,Kabir Khan,Salman Khan,205,5.8,94,437244,1458626079,2932615736,8,Hit
+Pushpa 1072,Action,Sukumar,Allu Arjun,198,8.3,75,327682,849065756,7004322087,1,Hit
+Jawan 1073,Action,Atlee,Shah Rukh Khan,176,6.0,73,233080,5365553953,5063521579,3,Flop
+Kalki 2898 AD 1074,Sci-Fi,Nag Ashwin,Prabhas,205,8.9,54,98859,3667988079,1849549998,12,Flop
+Lagaan 1075,Drama,Ashutosh Gowariker,Aamir Khan,119,5.8,89,462484,3826264346,875017919,11,Flop
+3 Idiots 1076,Comedy,Rajkumar Hirani,Aamir Khan,194,6.1,92,369582,3776066662,11439179194,11,Hit
+Lagaan 1077,Drama,Ashutosh Gowariker,Aamir Khan,189,6.7,95,141089,4956064529,5248033910,8,Average
+Jawan 1078,Action,Atlee,Shah Rukh Khan,134,8.8,93,320977,209660298,9574643639,9,Hit
+Gully Boy 1079,Drama,Zoya Akhtar,Ranveer Singh,138,7.5,78,46156,3370663972,9214946191,9,Hit
+Drishyam 2 1080,Thriller,Abhishek Pathak,Ajay Devgn,118,5.8,95,495175,1746797735,12839997425,1,Hit
+KGF Chapter 2 1081,Action,Prashanth Neel,Yash,148,6.7,53,19264,1709293053,12506274974,5,Hit
+Drishyam 2 1082,Thriller,Abhishek Pathak,Ajay Devgn,200,7.7,77,432288,3162829300,632684134,9,Flop
+Dangal 1083,Drama,Nitesh Tiwari,Aamir Khan,157,8.1,95,172633,4640541766,3078015008,4,Flop
+Drishyam 2 1084,Thriller,Abhishek Pathak,Ajay Devgn,103,7.3,56,193557,3476739824,12709403713,5,Hit
+Jawan 1085,Action,Atlee,Shah Rukh Khan,131,7.5,64,70517,416455201,13276026462,2,Hit
+Dangal 1086,Drama,Nitesh Tiwari,Aamir Khan,169,8.1,69,461611,1342729324,13607303864,10,Hit
+Animal 1087,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,107,8.6,91,420198,3614340362,2221211587,8,Flop
+Kalki 2898 AD 1088,Sci-Fi,Nag Ashwin,Prabhas,130,8.1,58,199519,1649772071,10392498690,9,Hit
+PK 1089,Comedy,Rajkumar Hirani,Aamir Khan,120,6.1,73,383218,783339829,3936698135,7,Hit
+Jawan 1090,Action,Atlee,Shah Rukh Khan,188,8.0,88,286692,4700978630,10153489334,3,Hit
+PK 1091,Comedy,Rajkumar Hirani,Aamir Khan,182,7.1,69,236871,1633273332,11340938951,4,Hit
+Kalki 2898 AD 1092,Sci-Fi,Nag Ashwin,Prabhas,114,7.9,59,229376,5269202102,2305706709,12,Flop
+KGF Chapter 2 1093,Action,Prashanth Neel,Yash,154,8.6,62,469489,5178535731,9072285486,4,Average
+Kalki 2898 AD 1094,Sci-Fi,Nag Ashwin,Prabhas,152,6.6,68,465882,5617595319,7412500465,11,Average
+Drishyam 2 1095,Thriller,Abhishek Pathak,Ajay Devgn,116,7.6,59,137179,4417176622,9339882081,7,Hit
+Pushpa 1096,Action,Sukumar,Allu Arjun,194,8.5,52,266755,2118667894,10776504008,6,Hit
+PK 1097,Comedy,Rajkumar Hirani,Aamir Khan,122,8.9,69,361594,2534525514,12223100600,1,Hit
+Bajrangi Bhaijaan 1098,Drama,Kabir Khan,Salman Khan,205,8.9,54,495253,3645427750,9438189108,9,Hit
+3 Idiots 1099,Comedy,Rajkumar Hirani,Aamir Khan,184,6.5,59,218583,1692407484,6286582166,5,Hit
+Bajrangi Bhaijaan 1100,Drama,Kabir Khan,Salman Khan,153,6.6,70,76705,3310630655,2900468633,8,Flop
+Dangal 1101,Drama,Nitesh Tiwari,Aamir Khan,154,8.5,95,23831,3725424021,2348908861,9,Flop
+PK 1102,Comedy,Rajkumar Hirani,Aamir Khan,197,7.7,67,322614,3847304081,9642591557,4,Hit
+RRR 1103,Action,S S Rajamouli,NTR Ram Charan,193,7.5,73,377500,2783414876,8281948184,12,Hit
+PK 1104,Comedy,Rajkumar Hirani,Aamir Khan,187,8.4,77,132245,3105550681,3485861039,8,Average
+Dangal 1105,Drama,Nitesh Tiwari,Aamir Khan,181,5.6,64,202277,4492226056,4280858798,5,Flop
+Jawan 1106,Action,Atlee,Shah Rukh Khan,166,6.1,62,112038,4326062559,8247042502,6,Average
+Drishyam 2 1107,Thriller,Abhishek Pathak,Ajay Devgn,171,5.7,78,31466,2700769015,8787789830,1,Hit
+Pushpa 1108,Action,Sukumar,Allu Arjun,200,6.1,94,230972,5629243417,14704870643,7,Hit
+Kalki 2898 AD 1109,Sci-Fi,Nag Ashwin,Prabhas,137,7.2,52,440787,1008849321,10533980727,1,Hit
+Pathaan 1110,Action,Siddharth Anand,Shah Rukh Khan,194,7.5,75,145397,3252560774,912265240,3,Flop
+Animal 1111,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,187,6.2,95,167989,591091653,7564334415,4,Hit
+Lagaan 1112,Drama,Ashutosh Gowariker,Aamir Khan,173,7.3,71,354606,3651830815,2008237849,6,Flop
+Kalki 2898 AD 1113,Sci-Fi,Nag Ashwin,Prabhas,162,8.1,57,81496,1646903648,11521815828,6,Hit
+Lagaan 1114,Drama,Ashutosh Gowariker,Aamir Khan,202,8.0,86,87496,1947995180,14493683684,10,Hit
+Baahubali 2 1115,Fantasy,S S Rajamouli,Prabhas,118,6.3,83,196735,2760772051,14784811546,11,Hit
+3 Idiots 1116,Comedy,Rajkumar Hirani,Aamir Khan,195,7.1,61,315486,3561073271,7425814478,6,Hit
+Drishyam 2 1117,Thriller,Abhishek Pathak,Ajay Devgn,137,8.8,70,433667,5532037010,14114929896,3,Hit
+3 Idiots 1118,Comedy,Rajkumar Hirani,Aamir Khan,158,6.2,53,109295,3677095135,2151187058,3,Flop
+Pathaan 1119,Action,Siddharth Anand,Shah Rukh Khan,209,8.7,52,433062,1795228406,12293541609,2,Hit
+Dangal 1120,Drama,Nitesh Tiwari,Aamir Khan,175,5.7,74,410677,4758729956,11477167098,2,Hit
+PK 1121,Comedy,Rajkumar Hirani,Aamir Khan,103,6.0,85,44309,4491673674,12727543590,12,Hit
+Pathaan 1122,Action,Siddharth Anand,Shah Rukh Khan,105,8.9,74,300311,5818571320,13021134361,10,Hit
+Kalki 2898 AD 1123,Sci-Fi,Nag Ashwin,Prabhas,143,8.6,84,111625,4391815637,12851014097,3,Hit
+KGF Chapter 2 1124,Action,Prashanth Neel,Yash,180,8.9,82,271408,4073201881,5908781093,11,Average
+Kalki 2898 AD 1125,Sci-Fi,Nag Ashwin,Prabhas,188,6.1,86,353625,347889181,13200834166,9,Hit
+KGF Chapter 2 1126,Action,Prashanth Neel,Yash,198,7.1,56,239679,4621914182,1218483964,2,Flop
+KGF Chapter 2 1127,Action,Prashanth Neel,Yash,153,5.6,85,204166,1676927177,10907256680,7,Hit
+KGF Chapter 2 1128,Action,Prashanth Neel,Yash,132,7.4,69,165388,1969710744,13239258833,11,Hit
+Pushpa 1129,Action,Sukumar,Allu Arjun,145,7.2,74,339536,1916152659,2461224289,12,Average
+Dangal 1130,Drama,Nitesh Tiwari,Aamir Khan,133,7.6,70,414815,5599792623,4128472268,1,Flop
+Bajrangi Bhaijaan 1131,Drama,Kabir Khan,Salman Khan,188,5.6,88,264276,5014581559,10146594789,10,Hit
+PK 1132,Comedy,Rajkumar Hirani,Aamir Khan,196,8.9,78,199713,5835629051,2324822738,9,Flop
+Pushpa 1133,Action,Sukumar,Allu Arjun,206,6.3,75,85886,4511884849,14110450040,11,Hit
+Gully Boy 1134,Drama,Zoya Akhtar,Ranveer Singh,205,6.5,75,162287,536857589,3860811737,4,Hit
+Jawan 1135,Action,Atlee,Shah Rukh Khan,159,8.3,68,41846,835686257,13129770294,10,Hit
+Baahubali 2 1136,Fantasy,S S Rajamouli,Prabhas,203,6.0,78,432214,3427475912,14951092638,3,Hit
+Dangal 1137,Drama,Nitesh Tiwari,Aamir Khan,118,7.7,80,292782,2864116116,6006912815,10,Hit
+Jawan 1138,Action,Atlee,Shah Rukh Khan,166,6.5,81,44410,2212032938,5342591473,10,Hit
+Bajrangi Bhaijaan 1139,Drama,Kabir Khan,Salman Khan,168,5.6,64,180781,4423780187,9272669518,12,Hit
+Bajrangi Bhaijaan 1140,Drama,Kabir Khan,Salman Khan,124,6.0,65,87911,5578411381,7433726008,5,Average
+Dangal 1141,Drama,Nitesh Tiwari,Aamir Khan,165,7.1,72,434769,5127678961,6418470584,8,Average
+RRR 1142,Action,S S Rajamouli,NTR Ram Charan,195,8.2,67,389022,5498394825,12440634012,9,Hit
+RRR 1143,Action,S S Rajamouli,NTR Ram Charan,182,8.2,63,24150,298100550,11167939484,12,Hit
+KGF Chapter 2 1144,Action,Prashanth Neel,Yash,131,8.2,88,320603,1491156190,10518019204,4,Hit
+Lagaan 1145,Drama,Ashutosh Gowariker,Aamir Khan,163,6.8,68,144290,5946145876,14606654521,7,Hit
+Gully Boy 1146,Drama,Zoya Akhtar,Ranveer Singh,140,8.6,72,43223,400987322,13389934507,11,Hit
+Baahubali 2 1147,Fantasy,S S Rajamouli,Prabhas,175,6.8,85,450798,5929303809,6742586850,4,Average
+KGF Chapter 2 1148,Action,Prashanth Neel,Yash,183,7.9,89,171645,4646699118,6466102854,12,Average
+Lagaan 1149,Drama,Ashutosh Gowariker,Aamir Khan,163,8.9,52,297329,5717055560,10097608911,3,Average
+Baahubali 2 1150,Fantasy,S S Rajamouli,Prabhas,105,6.5,55,312898,4266685211,7692213209,8,Average
+Baahubali 2 1151,Fantasy,S S Rajamouli,Prabhas,110,5.9,81,129110,4631170875,613229826,10,Flop
+KGF Chapter 2 1152,Action,Prashanth Neel,Yash,144,7.2,71,496580,1765436954,10872159161,8,Hit
+Jawan 1153,Action,Atlee,Shah Rukh Khan,159,7.9,84,470252,2673004724,10441079516,8,Hit
+Lagaan 1154,Drama,Ashutosh Gowariker,Aamir Khan,108,8.1,84,266278,2847399403,13989803224,11,Hit
+Drishyam 2 1155,Thriller,Abhishek Pathak,Ajay Devgn,135,7.4,53,129253,981997739,14066413492,9,Hit
+Baahubali 2 1156,Fantasy,S S Rajamouli,Prabhas,191,8.8,89,34575,5084799201,14150121205,4,Hit
+PK 1157,Comedy,Rajkumar Hirani,Aamir Khan,139,7.8,63,206711,2410580590,4480354502,5,Average
+Lagaan 1158,Drama,Ashutosh Gowariker,Aamir Khan,177,8.7,52,373141,4213169750,13587655217,2,Hit
+Bajrangi Bhaijaan 1159,Drama,Kabir Khan,Salman Khan,158,6.6,70,58027,4907532588,9436342231,12,Average
+Lagaan 1160,Drama,Ashutosh Gowariker,Aamir Khan,104,8.2,64,436866,2584028906,11371792040,5,Hit
+Pathaan 1161,Action,Siddharth Anand,Shah Rukh Khan,174,8.4,60,326188,5382627882,11907312005,12,Hit
+Drishyam 2 1162,Thriller,Abhishek Pathak,Ajay Devgn,120,5.9,71,87763,2005717557,474099429,9,Flop
+Kalki 2898 AD 1163,Sci-Fi,Nag Ashwin,Prabhas,102,5.5,80,478994,3331724988,271304671,8,Flop
+3 Idiots 1164,Comedy,Rajkumar Hirani,Aamir Khan,113,6.4,72,389559,3137638118,2906858239,3,Flop
+Baahubali 2 1165,Fantasy,S S Rajamouli,Prabhas,173,6.4,81,465547,3775591447,13299138909,7,Hit
+Gully Boy 1166,Drama,Zoya Akhtar,Ranveer Singh,187,8.3,81,225266,4707640976,13134165994,5,Hit
+Pathaan 1167,Action,Siddharth Anand,Shah Rukh Khan,154,6.7,79,19998,4306214151,12510593029,2,Hit
+Gully Boy 1168,Drama,Zoya Akhtar,Ranveer Singh,158,7.7,69,159315,2156231411,14194425618,8,Hit
+RRR 1169,Action,S S Rajamouli,NTR Ram Charan,188,5.7,78,51425,3101558528,13077425872,10,Hit
+KGF Chapter 2 1170,Action,Prashanth Neel,Yash,100,7.9,86,96150,2464331880,14115798430,10,Hit
+Pathaan 1171,Action,Siddharth Anand,Shah Rukh Khan,157,7.4,89,270602,94924799,11691454823,3,Hit
+Gully Boy 1172,Drama,Zoya Akhtar,Ranveer Singh,139,8.7,60,26518,2611159288,7371503458,8,Hit
+Baahubali 2 1173,Fantasy,S S Rajamouli,Prabhas,165,8.0,85,96438,5964506610,6122400701,4,Average
+PK 1174,Comedy,Rajkumar Hirani,Aamir Khan,125,6.7,57,206659,471262307,2549822104,10,Hit
+Lagaan 1175,Drama,Ashutosh Gowariker,Aamir Khan,139,6.3,91,428229,5965673930,8395309267,9,Average
+Drishyam 2 1176,Thriller,Abhishek Pathak,Ajay Devgn,146,6.4,81,38358,3118380338,8281527898,2,Hit
+Jawan 1177,Action,Atlee,Shah Rukh Khan,175,6.8,74,61634,1583056926,2031069060,5,Average
+Animal 1178,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,117,8.5,56,55789,3804057220,11919450186,8,Hit
+Pushpa 1179,Action,Sukumar,Allu Arjun,202,8.2,58,441014,802161205,12897006821,9,Hit
+Baahubali 2 1180,Fantasy,S S Rajamouli,Prabhas,190,5.8,77,24591,3970232507,4920587696,7,Average
+Bajrangi Bhaijaan 1181,Drama,Kabir Khan,Salman Khan,208,5.9,82,158641,886095740,12878535762,9,Hit
+Animal 1182,Drama,Sandeep Reddy Vanga,Ranbir Kapoor,139,5.5,78,218079,5392964672,13877300787,10,Hit
+3 Idiots 1183,Comedy,Rajkumar Hirani,Aamir Khan,182,8.6,70,348584,2237393545,13018385620,6,Hit
+Lagaan 1184,Drama,Ashutosh Gowariker,Aamir Khan,174,8.7,56,19355,2191193019,1864728102,11,Flop
+Gully Boy 1185,Drama,Zoya Akhtar,Ranveer Singh,129,5.8,55,420854,2122834018,4704756528,2,Hit
+Jawan 1186,Action,Atlee,Shah Rukh Khan,156,6.4,84,408312,3313634511,8617522246,5,Hit
+Gully Boy 1187,Drama,Zoya Akhtar,Ranveer Singh,159,8.9,67,308990,4703203265,12523538392,2,Hit
+Dangal 1188,Drama,Nitesh Tiwari,Aamir Khan,121,6.8,63,485116,878405844,8939262268,7,Hit
+PK 1189,Comedy,Rajkumar Hirani,Aamir Khan,140,7.2,82,53799,5910917878,3317444567,10,Flop
+Jawan 1190,Action,Atlee,Shah Rukh Khan,108,8.6,70,463149,4394528140,4254014491,7,Flop
+RRR 1191,Action,S S Rajamouli,NTR Ram Charan,111,7.9,84,296073,4020971100,6216013904,9,Average
+Drishyam 2 1192,Thriller,Abhishek Pathak,Ajay Devgn,126,5.9,72,168949,4541219196,14985397837,10,Hit
+Bajrangi Bhaijaan 1193,Drama,Kabir Khan,Salman Khan,124,7.9,67,15113,3788874983,12900937313,3,Hit
+Pathaan 1194,Action,Siddharth Anand,Shah Rukh Khan,143,7.2,51,386087,1387065977,12740936221,6,Hit
+Dangal 1195,Drama,Nitesh Tiwari,Aamir Khan,207,9.0,66,128697,2827718241,3689681013,1,Average
+KGF Chapter 2 1196,Action,Prashanth Neel,Yash,132,8.6,83,419154,722286966,8503328871,7,Hit
+Baahubali 2 1197,Fantasy,S S Rajamouli,Prabhas,151,6.7,63,262221,3954886207,10468782798,6,Hit
+PK 1198,Comedy,Rajkumar Hirani,Aamir Khan,116,7.1,70,418560,3552705964,6402552243,12,Average
+3 Idiots 1199,Comedy,Rajkumar Hirani,Aamir Khan,114,7.5,83,67823,4501182726,10255268944,6,Hit
+Gully Boy 1200,Drama,Zoya Akhtar,Ranveer Singh,120,7.2,54,298962,3864175036,7268048334,2,Average
+Pushpa 3,Action,Sukumar,Allu Arjun,185,8.2,72.0,600000,3000000000.0,0,12,Hit
+Singham Returns 3,Action,Rohit Shetty,Ajay Devgn,155,7.2,60.0,180000,1500000000.0,0,10,Hit
+Kallu,Drama,Rajkumar Hirani,Aamir Khan,180,7.5,65.0,250000,2500000000.0,0,10,Hit
+Kallu,Drama,Rajkumar Hirani,Aamir Khan,180,7.5,65.0,250000,2500000000.0,0,5,Hit
+Bahubali,Drama,Rajkumar Hirani,Prabhas,180,7.5,65.0,250000,7000000000.0,0,5,Hit
+,Drama,Unknown,Unknown,120,7.2,65.0,250000,80000000.0,0,6,Average
+Untitled,Drama,Unknown,Unknown,130,7.5,65.0,250000,500000000.0,0,6,Average
